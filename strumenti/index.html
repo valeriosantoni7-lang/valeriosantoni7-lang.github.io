@@ -32,7 +32,7 @@
     .hub-hero h1{font-size:clamp(30px,5vw,48px);font-weight:800;line-height:1.1;letter-spacing:-.02em;margin-bottom:14px}
     .hub-hero h1 em{color:var(--red);font-style:italic}
     .hub-hero p{color:var(--text2);max-width:620px;margin:0 auto;font-size:17px;line-height:1.55}
-    .tools{max-width:860px;margin:0 auto;padding:36px 24px 80px;display:grid;gap:18px}
+    .tools{max-width:860px;margin:0 auto;padding:36px 24px 40px;display:grid;gap:18px}
     .tool-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);
       padding:26px;text-decoration:none;color:var(--text);transition:var(--tr)}
     .tool-card:hover{background:var(--surface-h);transform:translateY(-2px)}
@@ -43,6 +43,11 @@
     .soon{opacity:.62;cursor:default}
     .soon .tag{color:var(--text3)}
     .note{max-width:860px;margin:0 auto;padding:0 24px 70px;font-size:13px;color:var(--text3);line-height:1.6}
+    .cta-box{max-width:860px;margin:0 auto 40px;padding:28px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-sizing:border-box}
+    .cta-wrap{padding:0 24px}
+    .cta-box h3{font-size:20px;margin:0 0 10px}
+    .cta-box p{color:var(--text2);margin:0 0 16px;line-height:1.55}
+    .cta-box a{display:inline-block;background:var(--red);color:#fff;padding:11px 24px;border-radius:999px;font-weight:600;text-decoration:none}
   </style>
 </head>
 <body>
@@ -134,6 +139,20 @@
     <span class="go" data-en="Open the tool →">Apri lo strumento →</span>
   </a>
 </section>
+
+<div class="cta-wrap">
+  <div class="l-it cta-box near">
+    <h3>Ti trasferisci in Svizzera per lavoro?</h3>
+    <p>Nella guida gratuita trovi lavoro, permesso, cassa malati e i primi 30 giorni in 16 pagine, senza giri di parole.</p>
+    <a href="/negozio/guida">Scarica la guida gratuita</a>
+  </div>
+
+  <div class="cta-box near l-en" lang="en">
+    <h3>Moving to Switzerland for work?</h3>
+    <p>The free guide (in Italian) covers work, permits, health insurance and your first 30 days in 16 pages, straight to the point.</p>
+    <a href="/negozio/guida">Download the free guide</a>
+  </div>
+</div>
 
 <p class="note" data-en="These tools are for information only and do not replace professional advice. Opinions are my own and do not represent those of my employer.">Gli strumenti sono informativi e non sostituiscono una consulenza professionale. Le opinioni sono personali e non rappresentano quelle del mio datore di lavoro.</p>
 
