@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="it" data-default-lang="it" data-theme="light" data-title-en="The year's deadlines in Switzerland, in your phone's calendar | Valerio Santoni">
+<head>
+  <meta charset="UTF-8"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://assets.mailerlite.com https://cloudflareinsights.com https://formsubmit.co; form-action 'self' https://formsubmit.co; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'"/>
+  <script>/* lingua prima del primo disegno: niente lampo di italiano per chi ha scelto EN */try{var l=localStorage.getItem("lang");document.documentElement.dataset.lang=l==="en"?"en":"it";if(l==="en")document.documentElement.lang="en"}catch(e){}</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+
+  <title>Le scadenze dell'anno in Svizzera, nel calendario del telefono</title>
+  <meta name="description" content="Dichiarazione dei redditi del tuo Cantone, cassa malati, 3° pilastro, vignetta e scadenze del primo anno: la lista dei prossimi 12 mesi e un file .ics per il calendario. Gratis."/>
+  <meta name="author" content="Valerio Santoni"/>
+
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://valerioswiss.com/strumenti/calendario-scadenze-svizzera"/>
+  <meta property="og:title" content="Le scadenze dell'anno in Svizzera, nel calendario del telefono"/>
+  <meta property="og:description" content="Tasse, cassa malati, 3° pilastro e primo anno in Svizzera: le date dei prossimi 12 mesi nel calendario del telefono."/>
+  <meta property="og:image" content="https://valerioswiss.com/assets/og-image.png?v=2"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:locale" content="it_IT"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:image" content="https://valerioswiss.com/assets/og-image.png?v=2"/>
+
+  <link rel="canonical" href="https://valerioswiss.com/strumenti/calendario-scadenze-svizzera"/>
+  <meta name="robots" content="index, follow, max-image-preview:large"/>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg"/>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Calendario delle scadenze in Svizzera",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "url": "https://valerioswiss.com/strumenti/calendario-scadenze-svizzera",
+        "description": "Le scadenze dei prossimi 12 mesi per chi vive in Svizzera, per Cantone e situazione, con il file .ics per il calendario.",
+        "inLanguage": "it",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF"},
+        "author": {"@type": "Person", "name": "Valerio Santoni", "url": "https://valerioswiss.com/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://valerioswiss.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Strumenti", "item": "https://valerioswiss.com/strumenti/"},
+          {"@type": "ListItem", "position": 3, "name": "Calendario delle scadenze", "item": "https://valerioswiss.com/strumenti/calendario-scadenze-svizzera"}
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="/assets/fonts/fonts.css"/>
+  <link rel="stylesheet" href="../style.css?v=38"/>
+
+  <style>
+    .tool-hero{padding:calc(var(--nav-h) + 56px) 24px 34px;background:linear-gradient(180deg,var(--bg2),var(--bg));text-align:center}
+    .tool-hero .pill{display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:700;letter-spacing:2px;
+      text-transform:uppercase;padding:7px 16px;border-radius:999px;margin-bottom:18px}
+    .tool-hero h1{font-size:clamp(29px,5vw,48px);font-weight:800;line-height:1.08;letter-spacing:-.02em;max-width:820px;margin:0 auto 16px}
+    .tool-hero h1 em{color:var(--red);font-style:italic}
+    .tool-hero p{font-size:clamp(15px,2vw,18px);color:var(--text2);max-width:660px;margin:0 auto;line-height:1.55}
+    .privacy{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:13px;color:var(--text3);
+      background:var(--surface);border:1px solid var(--border);padding:8px 14px;border-radius:999px}
+
+    .tool{max-width:900px;margin:0 auto;padding:10px 24px 70px}
+    .card-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:26px;margin-bottom:22px}
+    .card-box h2{font-size:18px;font-weight:700;margin:0 0 4px}
+    .card-box .sub{font-size:14px;color:var(--text3);margin-bottom:18px;line-height:1.5}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .field{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}
+    .field label,.field .lbl{font-size:13px;font-weight:600;color:var(--text2)}
+    .field .hint{font-size:12.5px;color:var(--text3);line-height:1.45}
+    input[type=number],select{font-family:var(--font);font-size:15px;color:var(--text);background:var(--bg);
+      border:1px solid var(--border);border-radius:12px;padding:12px 14px;width:100%}
+    select{appearance:none;-webkit-appearance:none;cursor:pointer;
+      background-image:linear-gradient(45deg,transparent 50%,var(--text3) 50%),linear-gradient(135deg,var(--text3) 50%,transparent 50%);
+      background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}
+    input:focus,select:focus{outline:none;border-color:var(--red)}
+    .seg{display:inline-flex;align-self:flex-start;border:1px solid var(--border);border-radius:999px;overflow:hidden;background:var(--bg)}
+    .seg button{font-family:var(--font);font-size:14px;border:0;background:transparent;color:var(--text2);padding:10px 18px;cursor:pointer}
+    .seg button.on{background:var(--red);color:#fff;font-weight:600}
+    .quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+    .quick button{background:var(--surface-h);border:1px solid var(--border);color:var(--text2);font-family:var(--font);
+      font-size:13px;padding:7px 14px;border-radius:999px;cursor:pointer}
+    .quick button:hover{border-color:var(--red);color:var(--red)}
+    .check{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--text2);cursor:pointer;line-height:1.45}
+    .check input{width:18px;height:18px;accent-color:var(--red);margin-top:1px;flex:none}
+    .more{margin-top:4px}
+    .more summary{cursor:pointer;font-size:14px;color:var(--red);font-weight:600;list-style:none}
+    .more summary::-webkit-details-marker{display:none}
+    .more[open] summary{margin-bottom:14px}
+
+    .result{background:linear-gradient(135deg,var(--red),var(--red-d));color:#fff;border-radius:var(--r-lg);padding:28px;margin-bottom:22px}
+    .result .lead{font-size:15px;font-weight:700;color:#fff}
+    .result .big{font-size:clamp(34px,6vw,52px);font-weight:800;line-height:1.1;margin:8px 0 10px}
+    .result .big small{font-size:.42em;font-weight:600;opacity:.9}
+    .result .det{font-size:16px;line-height:1.6;color:rgba(255,255,255,.94)}
+    .result .det b{color:#fff}
+
+    .bar{display:flex;height:22px;border-radius:999px;overflow:hidden;margin:6px 0 12px;background:var(--bg2)}
+    .bar span{display:block;height:100%}
+    .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--text2)}
+    .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+    table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+    table.cmp th,table.cmp td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:right;white-space:nowrap}
+    table.cmp th:first-child,table.cmp td:first-child{text-align:left;white-space:normal}
+    table.cmp th{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--text3);font-weight:600}
+    table.cmp td .p{font-size:12.5px;color:var(--text3);font-weight:400}
+    table.cmp td .d{display:block;margin-top:2px;white-space:nowrap}
+    table.cmp td .d.pos{color:#15803D}table.cmp td .d.neg{color:var(--red)}
+    table.cmp tr.tot td{font-weight:800;border-bottom:0}
+    table.cmp tr.tot td:first-child{color:#15803D}
+    table.cmp tr.me td{background:rgba(200,30,40,.08);font-weight:700}
+    .table-wrap{overflow-x:auto}
+    .btn{display:inline-block;background:var(--red);color:#fff;border:0;font-family:var(--font);font-size:15px;font-weight:600;
+      padding:11px 24px;border-radius:999px;cursor:pointer;text-decoration:none}
+    .btn:disabled{opacity:.6;cursor:wait}
+    .pos{color:#15803D}.neg{color:var(--red)}
+
+    .note-box{background:var(--surface);border-left:4px solid var(--red);border-radius:0 12px 12px 0;padding:18px 22px;margin:24px 0;font-size:15px;line-height:1.6;color:var(--text2)}
+    .note-box b{color:var(--text)}
+    .guide h2{font-size:20px;margin:34px 0 8px}
+    .guide p{color:var(--text2);line-height:1.65;margin:0 0 12px}
+    .cta-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:28px;margin-top:26px}
+    .cta-box h3{font-size:20px;margin:0 0 10px}
+    .cta-box p{color:var(--text2);margin:0 0 16px;line-height:1.55}
+    .cta-box a{display:inline-block;background:var(--red);color:#fff;padding:11px 24px;border-radius:999px;font-weight:600;text-decoration:none;margin:0 10px 8px 0}
+    .cta-box a.sec{background:transparent;color:var(--red);border:1px solid var(--red)}
+    .cta-box.near{padding:20px 24px;margin:0 0 22px}
+    .cta-box.near h3{font-size:17px;margin:0 0 6px}
+    .cta-box.near p{margin:0 0 12px}
+    .fonti{font-size:13.5px;color:var(--text3);line-height:1.7}
+    .fonti a{color:var(--text2)}
+    .foot-note{font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:18px;margin-top:34px;line-height:1.6}
+    .err{color:var(--red);font-weight:600}
+    @media(max-width:700px){
+      .grid2{grid-template-columns:1fr}
+      .tool{padding:10px 16px 60px}
+      .card-box{padding:18px}
+      table.cmp{font-size:13px}
+      table.cmp th,table.cmp td{padding:8px 4px}
+      table.cmp th{font-size:10.5px;letter-spacing:.5px}
+      #cmpTab th:nth-child(4),#cmpTab td:nth-child(4){display:none}
+      .seg button{padding:10px 14px}
+    }
+    input[type=date]{font-family:var(--font);font-size:15px;color:var(--text);background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:11px 14px;width:100%}
+    .checks{display:grid;gap:10px;margin-top:6px}
+    .scad{list-style:none;margin:0;padding:0}
+    .scad li{display:grid;grid-template-columns:118px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--border)}
+    .scad li:last-child{border-bottom:0}
+    .scad .q{font-weight:800;color:var(--red-ink,var(--red));font-size:15px;line-height:1.35}
+    .scad b{display:block;font-size:15.5px;margin-bottom:3px}
+    .scad p{margin:0;font-size:14px;color:var(--text2);line-height:1.5}
+    .scad p a{color:var(--text2)}
+    html[data-theme="dark"] .scad .q{color:var(--red-ink)}
+    @media(max-width:700px){.scad li{grid-template-columns:1fr;gap:4px}}
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar--solid" id="navbar">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">VS</a>
+    <button class="hamburger" id="hamburger" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/" class="nav-home" data-i18n="cnav.home">Home</a></li>
+      <li><a href="/#services" data-i18n="nav.services">Servizi</a></li>
+      <li><a href="/#chi-sono" data-i18n="cnav.about">Chi sono</a></li>
+      <li><a href="../blog/" data-i18n="nav.blog">Blog</a></li>
+      <li><a href="/#faq" data-i18n="cnav.faq">FAQ</a></li>
+      <li><a href="./" class="active" data-i18n="cnav.tools">Strumenti</a></li>
+      <li><a href="/cv" data-i18n="cnav.cv">CV</a></li>
+      <li><a href="/#contact" class="nav-cta" data-i18n="nav.contact">Contatti</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <!-- Social icons -->
+      <div class="nav-social">
+        <a href="https://www.linkedin.com/in/valeriosantoni" target="_blank" rel="noopener" class="nav-icon" title="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/valerio.swiss/" target="_blank" rel="noopener" class="nav-icon" title="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@valerio.swiss" target="_blank" rel="noopener" class="nav-icon" title="TikTok">
+          <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.84 4.84 0 01-1.01-.07z"/></svg>
+        </a>
+      </div>
+      <!-- Language toggle -->
+      <div class="lang-toggle">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')" aria-label="Switch to English">EN</button>
+        <button class="lang-btn" id="btn-it" onclick="setLang('it')" aria-label="Passa all'italiano">IT</button>
+      </div>
+      <!-- Theme toggle -->
+      <button class="theme-btn" id="theme-btn" onclick="toggleTheme()" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="#F59E0B"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0-5a1 1 0 011 1v1a1 1 0 01-2 0V3a1 1 0 011-1zm0 18a1 1 0 011 1v1a1 1 0 01-2 0v-1a1 1 0 011-1zM5.64 5.64a1 1 0 011.41 0l.71.71a1 1 0 01-1.41 1.41l-.71-.71a1 1 0 010-1.41zm12.02 12.02a1 1 0 011.41 0l.71.71a1 1 0 01-1.41 1.41l-.71-.71a1 1 0 010-1.41zM2 12a1 1 0 011-1h1a1 1 0 010 2H3a1 1 0 01-1-1zm18 0a1 1 0 011-1h1a1 1 0 010 2h-1a1 1 0 01-1-1zM5.64 18.36a1 1 0 010-1.41l.71-.71a1 1 0 011.41 1.41l-.71.71a1 1 0 01-1.41 0zm12.02-12.02a1 1 0 010-1.41l.71-.71a1 1 0 011.41 1.41l-.71.71a1 1 0 01-1.41 0z"/></svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M21.64 13a1 1 0 00-1.05-.14 8.05 8.05 0 01-3.37.73A8.15 8.15 0 019.08 5.49a8.59 8.59 0 01.25-2 1 1 0 00-1.28-1.18A10 10 0 1021.78 14.05a1 1 0 00-.14-1.05z"/></svg>
+      </button>
+    </div>
+
+  </div>
+</nav>
+<header class="tool-hero">
+  <span class="pill" data-en="Free tool">Strumento gratuito</span>
+  <h1 data-en-html="The year's deadlines in Switzerland, &lt;em&gt;in your phone's calendar.&lt;/em&gt;">Le scadenze dell'anno in Svizzera, <em>nel calendario del telefono.</em></h1>
+  <p data-en="Choose your canton and situation: see the dates that cost you if you forget them (taxes, health insurance, pillar 3a, vignette, first year) and add them to your calendar in one click.">Scegli Cantone e situazione: vedi le date che costano se le dimentichi (tasse, cassa malati, 3° pilastro, vignetta, primo anno) e le aggiungi al calendario con un clic.</p>
+  <div class="privacy" data-en="Everything stays in your browser: no data sent, no sign-up.">Tutto nel tuo browser: nessun dato inviato, nessuna registrazione.</div>
+</header>
+
+<main class="tool">
+
+  <div class="card-box">
+    <h2 data-en="1 · Your situation">1 · La tua situazione</h2>
+    <div class="grid2">
+      <div class="field">
+        <label for="kt" data-en="Canton">Cantone</label>
+        <select id="kt">
+          <option value="ZH" data-en="Zurich">Zurigo</option>
+          <option value="GE" data-en="Geneva">Ginevra</option>
+          <option value="VD">Vaud</option>
+          <option value="TI">Ticino</option>
+          <option value="XX" data-en="Another canton">Un altro Cantone</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="fisco" data-en="Taxes">Tasse</label>
+        <select id="fisco">
+          <option value="fonte" data-en="B permit, tax at source (under CHF 120,000)">Permesso B, imposta alla fonte (sotto 120.000 CHF)</option>
+          <option value="dich" data-en="Tax return (C permit, or B from CHF 120,000)">Dichiarazione dei redditi (permesso C, o B da 120.000 CHF)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="arrivo" data-en="Arrival date in Switzerland (if you have just arrived)">Data di arrivo in Svizzera (se sei appena arrivato)</label>
+        <input type="date" id="arrivo" aria-describedby="arrivoHint"/>
+        <span class="hint" id="arrivoHint" data-en="Optional: it adds the deadlines of your first year.">Facoltativa: aggiunge le scadenze del primo anno.</span>
+      </div>
+    </div>
+    <div class="checks">
+      <label class="check"><input type="checkbox" id="c3a" checked/> <span data-en="You pay into a pillar 3a account">Versi nel 3° pilastro (3a)</span></label>
+      <label class="check"><input type="checkbox" id="cAuto"/> <span data-en="You drive on Swiss motorways">Guidi in autostrada in Svizzera</span></label>
+      <label class="check"><input type="checkbox" id="cFr"/> <span data-en="Health insurance with the ordinary CHF 300 deductible and the standard model">Cassa malati con la franchigia ordinaria di 300 CHF e il modello standard</span></label>
+    </div>
+  </div>
+
+  <div class="result" id="res" aria-live="polite">
+    <div class="lead" data-en="Next deadline">La prossima scadenza</div>
+    <div class="big" id="resBig">…</div>
+    <div class="det" id="resDet"></div>
+  </div>
+
+  <div class="card-box">
+    <h2 data-en="Your next 12 months">I tuoi prossimi 12 mesi</h2>
+    <p class="sub" data-en="The file adds each date to your phone's calendar with a reminder 7 days before. Nothing is sent: it is created in your browser.">Il file mette ogni data nel calendario del telefono con un promemoria 7 giorni prima. Non viene inviato niente: lo crea il tuo browser.</p>
+    <ul class="scad" id="lista"></ul>
+    <button type="button" class="btn" id="scarica" style="margin-top:12px" data-en="Add to my calendar (.ics)">Aggiungi al mio calendario (.ics)</button>
+  </div>
+
+  <div class="l-it cta-box near">
+    <h3>Appena arrivato, o in partenza?</h3>
+    <p>Nella guida gratuita trovi lavoro, permesso, cassa malati e i primi 30 giorni in 16 pagine. Se hai un caso preciso, c'è la call 1:1.</p>
+    <a href="/negozio/guida">Scarica la guida gratuita</a>
+    <a class="sec" href="/negozio/call">Vedi la call 1:1</a>
+  </div>
+
+  <div class="cta-box near l-en" lang="en">
+    <h3>Just arrived, or about to leave?</h3>
+    <p>The free guide (in Italian) covers work, permits, health insurance and your first 30 days in 16 pages. If you have a specific case, there is the 1:1 call.</p>
+    <a href="/negozio/guida">Download the free guide</a>
+    <a class="sec" href="/negozio/call">See the 1:1 call</a>
+  </div>
+
+  <div class="l-it note-box">
+    <b>Le date sono quelle abituali.</b> La scadenza vera della dichiarazione è quella scritta sul modulo che ti manda il Comune o il Cantone, e quasi sempre si può chiedere una proroga, ma prima che scada. Per gli altri Cantoni la data più comune è il 31 marzo: controlla sul sito della tua amministrazione fiscale.
+  </div>
+
+  <div class="note-box l-en" lang="en">
+    <b>These are the usual dates.</b> The real tax return deadline is the one printed on the form your municipality or canton sends you, and you can almost always ask for an extension, but before it expires. For other cantons the most common date is 31 March: check your tax administration's website.
+  </div>
+
+  <h2 style="font-size:18px;margin:36px 0 10px" data-en="Sources">Fonti</h2>
+  <p class="fonti l-it">
+    <a href="https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/it#art_89_a" target="_blank" rel="noopener">LIFD art. 89a (tassazione ordinaria ulteriore)</a> ·
+    <a href="https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/steuern-finanzen/steuern/vertreter/steuerbuch/zstb-nr-133-1/ZStB-Nr-133-1_Aufforderung-2027.pdf" target="_blank" rel="noopener">Zurigo, termini 2027 (PDF)</a> ·
+    <a href="https://www.ge.ch/remplir-ma-declaration-impot-tant-que-particulier" target="_blank" rel="noopener">Ginevra</a> ·
+    <a href="https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/demander-un-delai-pour-deposer-ma-declaration-dimpot" target="_blank" rel="noopener">Vaud</a> ·
+    <a href="https://www4.ti.ch/tich/area-media/comunicati/dettaglio-comunicato?NEWS_ID=257983&amp;cHash=155880c40e5f8328a3c7c401c6afa133" target="_blank" rel="noopener">Ticino</a> ·
+    <a href="https://www.bag.admin.ch/it/assicurazione-malattie-premi-e-partecipazione-ai-costi" target="_blank" rel="noopener">UFSP</a> ·
+    <a href="https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/it#art_7" target="_blank" rel="noopener">LAMal art. 7</a> ·
+    <a href="https://www.fedlex.admin.ch/eli/cc/1985/1778_1778_1778/it" target="_blank" rel="noopener">OPP 3 (3° pilastro)</a> ·
+    <a href="https://via.admin.ch" target="_blank" rel="noopener">UDSC, e-vignetta</a> ·
+    <a href="https://www.esteri.it/it/servizi-consolari-e-visti/italiani-all-estero/aire_0/" target="_blank" rel="noopener">AIRE</a> ·
+    <a href="https://blog.astra.admin.ch/it/conversione-patente-estera/" target="_blank" rel="noopener">USTRA, patente estera</a>
+  </p>
+  <p class="fonti l-en" lang="en">
+    <a href="https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/en#art_89_a" target="_blank" rel="noopener">DBG/LIFD art. 89a (subsequent ordinary assessment)</a> ·
+    <a href="https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/steuern-finanzen/steuern/vertreter/steuerbuch/zstb-nr-133-1/ZStB-Nr-133-1_Aufforderung-2027.pdf" target="_blank" rel="noopener">Zurich, 2027 deadlines (PDF, German)</a> ·
+    <a href="https://www.ge.ch/remplir-ma-declaration-impot-tant-que-particulier" target="_blank" rel="noopener">Geneva (French)</a> ·
+    <a href="https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/demander-un-delai-pour-deposer-ma-declaration-dimpot" target="_blank" rel="noopener">Vaud (French)</a> ·
+    <a href="https://www4.ti.ch/tich/area-media/comunicati/dettaglio-comunicato?NEWS_ID=257983&amp;cHash=155880c40e5f8328a3c7c401c6afa133" target="_blank" rel="noopener">Ticino (Italian)</a> ·
+    <a href="https://www.bag.admin.ch/en/health-insurance" target="_blank" rel="noopener">FOPH</a> ·
+    <a href="https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/en#art_7" target="_blank" rel="noopener">KVG/LAMal art. 7</a> ·
+    <a href="https://www.fedlex.admin.ch/eli/cc/1985/1778_1778_1778/it" target="_blank" rel="noopener">BVV 3 (pillar 3a)</a> ·
+    <a href="https://via.admin.ch" target="_blank" rel="noopener">FOCBS, e-vignette</a> ·
+    <a href="https://www.esteri.it/it/servizi-consolari-e-visti/italiani-all-estero/aire_0/" target="_blank" rel="noopener">AIRE (Italian)</a> ·
+    <a href="https://blog.astra.admin.ch/it/conversione-patente-estera/" target="_blank" rel="noopener">FEDRO, foreign licence</a>
+  </p>
+
+  <p class="l-it foot-note">Informazioni generali con i dati che inserisci tu, non consulenza. Il sito è un'attività a titolo personale: le opinioni sono mie e non rappresentano quelle del mio datore di lavoro.</p>
+
+  <p class="foot-note l-en" lang="en">General information based on the data you enter, not advice. This site is a personal project: the opinions are my own and do not represent those of my employer.</p>
+</main>
+
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var EN = function(){ return document.documentElement.dataset.lang === "en"; };
+  var L = function(it, en){ return EN() ? en : it; };
+  var loc = function(){ return EN() ? "en-US" : "it-IT"; };
+  var fmt = function(n){ return Math.round(n).toLocaleString(loc(), {useGrouping: "always"}); };
+  var chf = function(n){ return fmt(Math.abs(n) < 0.5 ? 0 : n) + " CHF"; };
+  var num = function(id, def){ var v = parseFloat(String($(id).value).replace(",", ".")); return isFinite(v) ? v : def; };
+
+  var DICH = {ZH: [2, 31], GE: [2, 31], VD: [2, 15], TI: [3, 30], XX: [2, 31]};
+  var NOMI = {ZH: ["Zurigo", "Zurich"], GE: ["Ginevra", "Geneva"], VD: ["Vaud", "Vaud"], TI: ["Ticino", "Ticino"], XX: ["il tuo Cantone", "your canton"]};
+  var oggi = new Date(); oggi = new Date(oggi.getFullYear(), oggi.getMonth(), oggi.getDate());
+  var data = function(d){ return d.toLocaleDateString(loc(), {day: "numeric", month: "long", year: "numeric"}); };
+  var prossima = function(m, g){ var d = new Date(oggi.getFullYear(), m, g); return d < oggi ? new Date(oggi.getFullYear() + 1, m, g) : d; };
+  var piuGiorni = function(d, n){ return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); };
+  var piuMesi = function(d, n){ return new Date(d.getFullYear(), d.getMonth() + n, d.getDate()); };
+  var eventi = [];
+  function elenco(){
+    var kt = $("kt").value, ev = [], nk = NOMI[kt][EN() ? 1 : 0];
+    var add = function(d, t, p, fonte){ ev.push({d: d, t: t, p: p, f: fonte}); };
+    if ($("fisco").value === "fonte")
+      add(prossima(2, 31), L("Tassazione ordinaria ulteriore: ultimo giorno per chiederla", "Subsequent ordinary assessment: last day to request it"),
+        L("Con l'imposta alla fonte puoi chiederla per dedurre 3° pilastro, riscatti o spese professionali. Una volta chiesta vale anche per gli anni dopo.",
+          "With tax at source you can request it to deduct pillar 3a, pension buy-ins or work expenses. Once requested, it also applies to the following years."), "LIFD 89a");
+    else
+      add(prossima(DICH[kt][0], DICH[kt][1]), L("Dichiarazione dei redditi: " + nk, "Tax return: " + nk),
+        L((kt === "XX" ? "La data più comune; quella vera è sul tuo modulo. " : "") + "Se non ce la fai, chiedi la proroga prima di questa data.",
+          (kt === "XX" ? "The most common date; the real one is on your form. " : "") + "If you cannot make it, ask for an extension before this date."), kt === "XX" ? "" : nk);
+    if ($("cFr").checked)
+      add(prossima(2, 31), L("Cassa malati: disdetta per cambiare dal 1° luglio", "Health insurance: notice to switch from 1 July"),
+        L("Solo con la franchigia ordinaria e il modello standard: la lettera deve arrivare alla cassa entro oggi.", "Only with the ordinary deductible and the standard model: the letter must reach the insurer by today."), "LAMal 7");
+    add(prossima(9, 1), L("Cassa malati: confronta i premi dell'anno dopo", "Health insurance: compare next year's premiums"),
+      L("I nuovi premi escono a fine settembre e la tua cassa ti manda la polizza: confrontali su priminfo.admin.ch.", "New premiums come out at the end of September and your insurer sends your policy: compare them on priminfo.admin.ch."), "UFSP");
+    add(prossima(10, 30), L("Cassa malati: cambio di cassa o franchigia più bassa", "Health insurance: change insurer or lower your deductible"),
+      L("La richiesta scritta deve arrivare alla cassa entro oggi, per l'anno dopo.", "Your written request must reach the insurer by today, for the following year."), "LAMal 7");
+    add(prossima(11, 15), L("Cassa malati: franchigia più alta", "Health insurance: raise your deductible"),
+      L("C'è tempo fino al 31 dicembre, ma l'UFSP consiglia di scrivere alla cassa entro metà dicembre.", "You have until 31 December, but the FOPH recommends writing to your insurer by mid-December."), "UFSP");
+    if ($("c3a").checked)
+      add(prossima(11, 31), L("3° pilastro: ultimo giorno per il versamento dell'anno", "Pillar 3a: last day for this year's payment"),
+        L("Per dedurlo nell'anno il versamento deve arrivare entro il 31 dicembre: molte banche chiedono di farlo qualche giorno prima.", "To deduct it this year the payment must arrive by 31 December: many banks ask you to pay a few days earlier."), "OPP 3");
+    if ($("cAuto").checked){
+      add(prossima(11, 1), L("Vignetta: vale quella dell'anno dopo", "Vignette: next year's is valid from today"),
+        L("La nuova vignetta vale da oggi fino al 31 gennaio dell'anno successivo.", "The new vignette is valid from today until 31 January of the following year."), "UDSC");
+      add(prossima(0, 31), L("Vignetta: ultimo giorno di quella vecchia", "Vignette: last day of the old one"),
+        L("Da domani in autostrada serve la vignetta dell'anno in corso.", "From tomorrow you need the current year's vignette on motorways."), "UDSC");
+    }
+    var arr = $("arrivo").value ? (function(p){ return new Date(+p[0], +p[1] - 1, +p[2]); })($("arrivo").value.split("-")) : null;
+    if (arr){
+      [[piuGiorni(arr, 14), L("Annuncio al Comune", "Register with your municipality"), L("Entro 14 giorni dall'arrivo, con passaporto e contratto di lavoro: è il primo passo per il permesso.", "Within 14 days of arrival, with passport and employment contract: it is the first step towards your permit."), "SEM"],
+       [piuMesi(arr, 3), L("Cassa malati di base", "Basic health insurance"), L("Entro 3 mesi dall'arrivo; se la fai entro questa data, la copertura parte dal giorno dell'arrivo.", "Within 3 months of arrival; if you take it out by this date, cover starts from the day you arrived."), "UFSP"],
+       [piuGiorni(arr, 90), L("Iscrizione all'AIRE", "Register with AIRE"), L("Entro 90 giorni dal trasferimento, dal sito Fast It del consolato.", "Within 90 days of moving, on the consulate's Fast It website."), "AIRE"],
+       [piuMesi(arr, 12), L("Patente: ultimo giorno per convertirla", "Driving licence: last day to convert it"), L("Dopo 12 mesi in Svizzera la patente italiana non vale più per guidare qui: convertila prima.", "After 12 months in Switzerland your Italian licence is no longer valid here: convert it before then."), "USTRA"]
+      ].forEach(function(e){ if (e[0] >= oggi) add(e[0], e[1], e[2], e[3]); });
+    }
+    var limite = piuMesi(oggi, 12);
+    return ev.filter(function(e){ return e.d <= limite; }).sort(function(a, b){ return a.d - b.d; });
+  }
+  function aggiorna(){
+    eventi = elenco();
+    var ul = $("lista"); ul.innerHTML = "";
+    eventi.forEach(function(e){
+      var li = document.createElement("li");
+      li.innerHTML = '<span class="q">' + data(e.d) + '</span><div><b>' + e.t + '</b><p>' + e.p + (e.f ? ' <span class="p">(' + e.f + ')</span>' : '') + '</p></div>';
+      ul.appendChild(li);
+    });
+    var p = eventi[0];
+    if (!p){ $("resBig").textContent = "—"; $("resDet").textContent = ""; return; }
+    var gg = Math.round((p.d - oggi) / 864e5);
+    $("resBig").textContent = data(p.d);
+    $("resDet").innerHTML = "<b>" + p.t + "</b>. " + (gg === 0 ? L("È oggi.", "It is today.") : L((gg === 1 ? "Manca 1 giorno" : "Mancano " + gg + " giorni") + ".", gg + (gg === 1 ? " day" : " days") + " to go.")) +
+      " " + L("In tutto " + eventi.length + " scadenze nei prossimi 12 mesi.", eventi.length + " deadlines in the next 12 months in total.");
+  }
+  // File .ics: eventi di un giorno intero con promemoria 7 giorni prima (RFC 5545, righe piegate a 74 caratteri)
+  function ics(){
+    var z = function(n){ return String(n).padStart(2, "0"); };
+    var g = function(d){ return d.getFullYear() + z(d.getMonth() + 1) + z(d.getDate()); };
+    var esc = function(s){ return String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n"); };
+    var piega = function(r){ var out = [], s = r; while (s.length > 74){ out.push(s.slice(0, 74)); s = " " + s.slice(74); } out.push(s); return out.join("\r\n"); };
+    var now = new Date(), st = now.getUTCFullYear() + z(now.getUTCMonth() + 1) + z(now.getUTCDate()) + "T" + z(now.getUTCHours()) + z(now.getUTCMinutes()) + "00Z";
+    var r = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//valerioswiss.com//Scadenze//IT", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
+    eventi.forEach(function(e, i){
+      r.push("BEGIN:VEVENT", "UID:" + g(e.d) + "-" + i + "-" + st + "@valerioswiss.com", "DTSTAMP:" + st,
+        "DTSTART;VALUE=DATE:" + g(e.d), "DTEND;VALUE=DATE:" + g(piuGiorni(e.d, 1)),
+        "SUMMARY:" + esc(e.t), "DESCRIPTION:" + esc(e.p + "\nvalerioswiss.com/strumenti/calendario-scadenze-svizzera"),
+        "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc(e.t), "TRIGGER:-P7D", "END:VALARM", "END:VEVENT");
+    });
+    r.push("END:VCALENDAR");
+    return r.map(piega).join("\r\n") + "\r\n";
+  }
+  window.__ics = ics;
+  $("scarica").addEventListener("click", function(){
+    var url = URL.createObjectURL(new Blob([ics()], {type: "text/calendar;charset=utf-8"}));
+    var a = document.createElement("a"); a.href = url; a.download = L("scadenze-svizzera.ics", "swiss-deadlines.ics");
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){ URL.revokeObjectURL(url); }, 2000);
+  });
+  ["kt", "fisco", "c3a", "cAuto", "cFr", "arrivo"].forEach(function(id){ $(id).addEventListener("change", aggiorna); });
+  document.addEventListener("langchange", aggiorna);
+  aggiorna();
+
+})();
+</script>
+<script src="../script.js?v=53"></script>
+<!-- Statistiche senza cookie (Cloudflare Web Analytics, dal 26/10/2026; vedi /privacy) -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "af2e90f55a5d426983c303538f4f463f"}'></script>
+</body>
+</html>
