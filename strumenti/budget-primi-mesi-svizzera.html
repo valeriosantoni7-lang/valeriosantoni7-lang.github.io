@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="it" data-default-lang="it" data-theme="light" data-title-en="How much do I need to move? Your first months' budget in Switzerland | Valerio Santoni">
+<head>
+  <meta charset="UTF-8"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://assets.mailerlite.com https://cloudflareinsights.com https://formsubmit.co; form-action 'self' https://formsubmit.co; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'"/>
+  <script>/* lingua prima del primo disegno: niente lampo di italiano per chi ha scelto EN */try{var l=localStorage.getItem("lang");document.documentElement.dataset.lang=l==="en"?"en":"it";if(l==="en")document.documentElement.lang="en"}catch(e){}</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+
+  <title>Quanto mi serve per partire? Il budget dei primi mesi in Svizzera</title>
+  <meta name="description" content="Cauzione, primo affitto, spese e mesi prima del primo stipendio: calcola quanti franchi devi avere da parte quando arrivi in Svizzera. Gratis, nel tuo browser."/>
+  <meta name="author" content="Valerio Santoni"/>
+
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://valerioswiss.com/strumenti/budget-primi-mesi-svizzera"/>
+  <meta property="og:title" content="Quanto mi serve per partire? Il budget dei primi mesi in Svizzera"/>
+  <meta property="og:description" content="Cauzione, affitto e spese fino al primo stipendio: quanto devi avere da parte quando arrivi. Gratis."/>
+  <meta property="og:image" content="https://valerioswiss.com/assets/og-image.png?v=2"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:locale" content="it_IT"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:image" content="https://valerioswiss.com/assets/og-image.png?v=2"/>
+
+  <link rel="canonical" href="https://valerioswiss.com/strumenti/budget-primi-mesi-svizzera"/>
+  <meta name="robots" content="index, follow, max-image-preview:large"/>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg"/>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Budget dei primi mesi in Svizzera",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "url": "https://valerioswiss.com/strumenti/budget-primi-mesi-svizzera",
+        "description": "Calcolo dei soldi da avere da parte per trasferirsi in Svizzera: cauzione, affitto, spese fino al primo stipendio, costi una tantum.",
+        "inLanguage": "it",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF"},
+        "author": {"@type": "Person", "name": "Valerio Santoni", "url": "https://valerioswiss.com/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://valerioswiss.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Strumenti", "item": "https://valerioswiss.com/strumenti/"},
+          {"@type": "ListItem", "position": 3, "name": "Budget dei primi mesi", "item": "https://valerioswiss.com/strumenti/budget-primi-mesi-svizzera"}
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="/assets/fonts/fonts.css"/>
+  <link rel="stylesheet" href="../style.css?v=38"/>
+
+  <style>
+    .tool-hero{padding:calc(var(--nav-h) + 56px) 24px 34px;background:linear-gradient(180deg,var(--bg2),var(--bg));text-align:center}
+    .tool-hero .pill{display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:700;letter-spacing:2px;
+      text-transform:uppercase;padding:7px 16px;border-radius:999px;margin-bottom:18px}
+    .tool-hero h1{font-size:clamp(29px,5vw,48px);font-weight:800;line-height:1.08;letter-spacing:-.02em;max-width:820px;margin:0 auto 16px}
+    .tool-hero h1 em{color:var(--red);font-style:italic}
+    .tool-hero p{font-size:clamp(15px,2vw,18px);color:var(--text2);max-width:660px;margin:0 auto;line-height:1.55}
+    .privacy{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:13px;color:var(--text3);
+      background:var(--surface);border:1px solid var(--border);padding:8px 14px;border-radius:999px}
+
+    .tool{max-width:900px;margin:0 auto;padding:10px 24px 70px}
+    .card-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:26px;margin-bottom:22px}
+    .card-box h2{font-size:18px;font-weight:700;margin:0 0 4px}
+    .card-box .sub{font-size:14px;color:var(--text3);margin-bottom:18px;line-height:1.5}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .field{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}
+    .field label,.field .lbl{font-size:13px;font-weight:600;color:var(--text2)}
+    .field .hint{font-size:12.5px;color:var(--text3);line-height:1.45}
+    input[type=number],select{font-family:var(--font);font-size:15px;color:var(--text);background:var(--bg);
+      border:1px solid var(--border);border-radius:12px;padding:12px 14px;width:100%}
+    select{appearance:none;-webkit-appearance:none;cursor:pointer;
+      background-image:linear-gradient(45deg,transparent 50%,var(--text3) 50%),linear-gradient(135deg,var(--text3) 50%,transparent 50%);
+      background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}
+    input:focus,select:focus{outline:none;border-color:var(--red)}
+    .seg{display:inline-flex;align-self:flex-start;border:1px solid var(--border);border-radius:999px;overflow:hidden;background:var(--bg)}
+    .seg button{font-family:var(--font);font-size:14px;border:0;background:transparent;color:var(--text2);padding:10px 18px;cursor:pointer}
+    .seg button.on{background:var(--red);color:#fff;font-weight:600}
+    .quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+    .quick button{background:var(--surface-h);border:1px solid var(--border);color:var(--text2);font-family:var(--font);
+      font-size:13px;padding:7px 14px;border-radius:999px;cursor:pointer}
+    .quick button:hover{border-color:var(--red);color:var(--red)}
+    .check{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--text2);cursor:pointer;line-height:1.45}
+    .check input{width:18px;height:18px;accent-color:var(--red);margin-top:1px;flex:none}
+    .more{margin-top:4px}
+    .more summary{cursor:pointer;font-size:14px;color:var(--red);font-weight:600;list-style:none}
+    .more summary::-webkit-details-marker{display:none}
+    .more[open] summary{margin-bottom:14px}
+
+    .result{background:linear-gradient(135deg,var(--red),var(--red-d));color:#fff;border-radius:var(--r-lg);padding:28px;margin-bottom:22px}
+    .result .lead{font-size:15px;font-weight:700;color:#fff}
+    .result .big{font-size:clamp(34px,6vw,52px);font-weight:800;line-height:1.1;margin:8px 0 10px}
+    .result .big small{font-size:.42em;font-weight:600;opacity:.9}
+    .result .det{font-size:16px;line-height:1.6;color:rgba(255,255,255,.94)}
+    .result .det b{color:#fff}
+
+    .bar{display:flex;height:22px;border-radius:999px;overflow:hidden;margin:6px 0 12px;background:var(--bg2)}
+    .bar span{display:block;height:100%}
+    .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--text2)}
+    .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+    table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+    table.cmp th,table.cmp td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:right;white-space:nowrap}
+    table.cmp th:first-child,table.cmp td:first-child{text-align:left;white-space:normal}
+    table.cmp th{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--text3);font-weight:600}
+    table.cmp td .p{font-size:12.5px;color:var(--text3);font-weight:400}
+    table.cmp td .d{display:block;margin-top:2px;white-space:nowrap}
+    table.cmp td .d.pos{color:#15803D}table.cmp td .d.neg{color:var(--red)}
+    table.cmp tr.tot td{font-weight:800;border-bottom:0}
+    table.cmp tr.tot td:first-child{color:#15803D}
+    table.cmp tr.me td{background:rgba(200,30,40,.08);font-weight:700}
+    .table-wrap{overflow-x:auto}
+    .btn{display:inline-block;background:var(--red);color:#fff;border:0;font-family:var(--font);font-size:15px;font-weight:600;
+      padding:11px 24px;border-radius:999px;cursor:pointer;text-decoration:none}
+    .btn:disabled{opacity:.6;cursor:wait}
+    .pos{color:#15803D}.neg{color:var(--red)}
+
+    .note-box{background:var(--surface);border-left:4px solid var(--red);border-radius:0 12px 12px 0;padding:18px 22px;margin:24px 0;font-size:15px;line-height:1.6;color:var(--text2)}
+    .note-box b{color:var(--text)}
+    .guide h2{font-size:20px;margin:34px 0 8px}
+    .guide p{color:var(--text2);line-height:1.65;margin:0 0 12px}
+    .cta-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:28px;margin-top:26px}
+    .cta-box h3{font-size:20px;margin:0 0 10px}
+    .cta-box p{color:var(--text2);margin:0 0 16px;line-height:1.55}
+    .cta-box a{display:inline-block;background:var(--red);color:#fff;padding:11px 24px;border-radius:999px;font-weight:600;text-decoration:none;margin:0 10px 8px 0}
+    .cta-box a.sec{background:transparent;color:var(--red);border:1px solid var(--red)}
+    .cta-box.near{padding:20px 24px;margin:0 0 22px}
+    .cta-box.near h3{font-size:17px;margin:0 0 6px}
+    .cta-box.near p{margin:0 0 12px}
+    .fonti{font-size:13.5px;color:var(--text3);line-height:1.7}
+    .fonti a{color:var(--text2)}
+    .foot-note{font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:18px;margin-top:34px;line-height:1.6}
+    .err{color:var(--red);font-weight:600}
+    @media(max-width:700px){
+      .grid2{grid-template-columns:1fr}
+      .tool{padding:10px 16px 60px}
+      .card-box{padding:18px}
+      table.cmp{font-size:13px}
+      table.cmp th,table.cmp td{padding:8px 4px}
+      table.cmp th{font-size:10.5px;letter-spacing:.5px}
+      #cmpTab th:nth-child(4),#cmpTab td:nth-child(4){display:none}
+      .seg button{padding:10px 14px}
+    }
+    table.cmp tr.tot td:first-child{color:inherit}
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar--solid" id="navbar">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">VS</a>
+    <button class="hamburger" id="hamburger" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/" class="nav-home" data-i18n="cnav.home">Home</a></li>
+      <li><a href="/#services" data-i18n="nav.services">Servizi</a></li>
+      <li><a href="/#chi-sono" data-i18n="cnav.about">Chi sono</a></li>
+      <li><a href="../blog/" data-i18n="nav.blog">Blog</a></li>
+      <li><a href="/#faq" data-i18n="cnav.faq">FAQ</a></li>
+      <li><a href="./" class="active" data-i18n="cnav.tools">Strumenti</a></li>
+      <li><a href="/cv" data-i18n="cnav.cv">CV</a></li>
+      <li><a href="/#contact" class="nav-cta" data-i18n="nav.contact">Contatti</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <!-- Social icons -->
+      <div class="nav-social">
+        <a href="https://www.linkedin.com/in/valeriosantoni" target="_blank" rel="noopener" class="nav-icon" title="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/valerio.swiss/" target="_blank" rel="noopener" class="nav-icon" title="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@valerio.swiss" target="_blank" rel="noopener" class="nav-icon" title="TikTok">
+          <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.84 4.84 0 01-1.01-.07z"/></svg>
+        </a>
+      </div>
+      <!-- Language toggle -->
+      <div class="lang-toggle">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')" aria-label="Switch to English">EN</button>
+        <button class="lang-btn" id="btn-it" onclick="setLang('it')" aria-label="Passa all'italiano">IT</button>
+      </div>
+      <!-- Theme toggle -->
+      <button class="theme-btn" id="theme-btn" onclick="toggleTheme()" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="#F59E0B"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0-5a1 1 0 011 1v1a1 1 0 01-2 0V3a1 1 0 011-1zm0 18a1 1 0 011 1v1a1 1 0 01-2 0v-1a1 1 0 011-1zM5.64 5.64a1 1 0 011.41 0l.71.71a1 1 0 01-1.41 1.41l-.71-.71a1 1 0 010-1.41zm12.02 12.02a1 1 0 011.41 0l.71.71a1 1 0 01-1.41 1.41l-.71-.71a1 1 0 010-1.41zM2 12a1 1 0 011-1h1a1 1 0 010 2H3a1 1 0 01-1-1zm18 0a1 1 0 011-1h1a1 1 0 010 2h-1a1 1 0 01-1-1zM5.64 18.36a1 1 0 010-1.41l.71-.71a1 1 0 011.41 1.41l-.71.71a1 1 0 01-1.41 0zm12.02-12.02a1 1 0 010-1.41l.71-.71a1 1 0 011.41 1.41l-.71.71a1 1 0 01-1.41 0z"/></svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M21.64 13a1 1 0 00-1.05-.14 8.05 8.05 0 01-3.37.73A8.15 8.15 0 019.08 5.49a8.59 8.59 0 01.25-2 1 1 0 00-1.28-1.18A10 10 0 1021.78 14.05a1 1 0 00-.14-1.05z"/></svg>
+      </button>
+    </div>
+
+  </div>
+</nav>
+<header class="tool-hero">
+  <span class="pill" data-en="Free tool">Strumento gratuito</span>
+  <h1 data-en-html="How much do you need to move? &lt;em&gt;Your budget until the first salary.&lt;/em&gt;">Quanto ti serve per partire? <em>Il budget fino al primo stipendio.</em></h1>
+  <p data-en="Deposit, first rent, everyday costs and one-off expenses: you will see how many francs to have set aside on the day you arrive in Switzerland.">Cauzione, primo affitto, spese di tutti i giorni e i costi una tantum: ti dico quanti franchi devi avere da parte il giorno in cui arrivi in Svizzera.</p>
+  <div class="privacy" data-en="Everything stays in your browser: no data sent, no sign-up.">Tutto nel tuo browser: nessun dato inviato, nessuna registrazione.</div>
+</header>
+
+<main class="tool">
+
+  <div class="card-box">
+    <h2 data-en="1 · Rent and deposit">1 · Affitto e cauzione</h2>
+    <p class="sub" data-en="The monthly rent of the flat you are looking for, service charges included.">L'affitto al mese dell'appartamento che cerchi, spese accessorie comprese.</p>
+    <div class="grid2">
+      <div class="field">
+        <label for="affitto" data-en="Rent per month (CHF)">Affitto al mese (CHF)</label>
+        <input type="number" id="affitto" value="1750" min="0" step="50" inputmode="numeric" aria-describedby="affittoHint"/>
+        <span class="hint" id="affittoHint" data-en="In Zurich a one-bedroom flat is typically CHF 1,500–2,000.">A Zurigo per un bilocale di solito 1.500-2.000 CHF.</span>
+      </div>
+      <div class="field">
+        <label for="cauzione" data-en="Deposit (months of rent)">Cauzione (mesi di affitto)</label>
+        <select id="cauzione" aria-describedby="cauzioneHint">
+          <option value="0" data-en="None (shared flat or deposit insurance)">Nessuna (stanza o garanzia senza deposito)</option>
+          <option value="1" data-en="1 month">1 mese</option>
+          <option value="2" data-en="2 months">2 mesi</option>
+          <option value="3" selected data-en="3 months (legal maximum)">3 mesi (massimo di legge)</option>
+        </select>
+        <span class="hint" id="cauzioneHint" data-en="It goes into a bank account in your name and comes back when you leave.">Va su un conto in banca a tuo nome e la riprendi quando lasci l'appartamento.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-box">
+    <h2 data-en="2 · Until your first salary">2 · Fino al primo stipendio</h2>
+    <p class="sub" data-en="Unless agreed otherwise, salary is paid at the end of each month: count the months you have to cover on your own.">Se il contratto non dice altro, lo stipendio si paga alla fine di ogni mese: conta i mesi che devi coprire da solo.</p>
+    <div class="grid2">
+      <div class="field">
+        <label for="mesi" data-en="Months to cover">Mesi da coprire</label>
+        <select id="mesi" aria-describedby="mesiHint">
+          <option value="1" data-en="1 month">1 mese</option>
+          <option value="2" selected data-en="2 months">2 mesi</option>
+          <option value="3" data-en="3 months">3 mesi</option>
+        </select>
+        <span class="hint" id="mesiHint" data-en="2 if you start mid-month or arrive before your contract starts.">2 se inizi a metà mese o arrivi prima dell'inizio del contratto.</span>
+      </div>
+      <div class="field">
+        <label for="spese" data-en="Monthly costs, rent excluded (CHF)">Spese al mese senza l'affitto (CHF)</label>
+        <input type="number" id="spese" value="1450" min="0" step="50" inputmode="numeric" aria-describedby="speseHint"/>
+        <span class="hint" id="speseHint" data-en="In Zurich about CHF 1,150–1,750: health insurance, groceries, transport, utilities, leisure.">A Zurigo circa 1.150-1.750 CHF: cassa malati, spesa, trasporti, utenze, svago.</span>
+      </div>
+      <div class="field">
+        <label for="unaTantum" data-en="One-off costs (CHF)">Costi una tantum (CHF)</label>
+        <input type="number" id="unaTantum" value="1500" min="0" step="50" inputmode="numeric" aria-describedby="utHint"/>
+        <span class="hint" id="utHint" data-en="Move, furniture, permit and municipal fees, SIM card, first kit for the flat.">Trasloco, mobili, permesso e Comune, SIM, il necessario per la casa.</span>
+      </div>
+      <div class="field">
+        <label for="margine" data-en="Safety margin">Margine di sicurezza</label>
+        <select id="margine">
+          <option value="0" data-en="None">Nessuno</option>
+          <option value="10" selected>10%</option>
+          <option value="20">20%</option>
+        </select>
+      </div>
+    </div>
+    <label class="check"><input type="checkbox" id="auto"/> <span data-en="You bring a car (motorway vignette CHF 40 a year)">Porti l'auto (vignetta autostradale 40 CHF all'anno)</span></label>
+  </div>
+
+  <div class="result" id="res" aria-live="polite">
+    <div class="lead" data-en="To have set aside on the day you arrive">Da avere da parte il giorno in cui arrivi</div>
+    <div class="big" id="resBig">…</div>
+    <div class="det" id="resDet"></div>
+  </div>
+
+  <div class="l-it cta-box near">
+    <h3>Hai già un'offerta?</h3>
+    <p>In un'ora guardiamo insieme contratto, Cantone e netto: è la call 1:1. Se sei all'inizio, parti dalla guida gratuita.</p>
+    <a href="/negozio/call">Vedi la call 1:1</a>
+    <a href="/negozio/guida">Scarica la guida gratuita</a>
+  </div>
+
+  <div class="cta-box near l-en" lang="en">
+    <h3>Already have an offer?</h3>
+    <p>In one hour we go through the contract, the canton and your net pay together: that's the 1:1 call. If you're just starting out, begin with the free guide (in Italian).</p>
+    <a href="/negozio/call">See the 1:1 call</a>
+    <a href="/negozio/guida">Download the free guide</a>
+  </div>
+
+  <div class="card-box">
+    <h2 data-en="Item by item">Voce per voce</h2>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Budget voce per voce" data-en-aria="Budget item by item">
+      <table class="cmp" id="tab">
+        <thead><tr><th data-en="Item">Voce</th><th>CHF</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="l-it note-box">
+    <b>La cauzione.</b> Per un appartamento può arrivare al massimo a <b>3 mesi di affitto</b> e va depositata su un conto a nome dell'inquilino (CO art. 257e). Esistono anche le garanzie d'affitto senza deposito: paghi un premio all'anno a un'assicurazione invece di bloccare i soldi, ma quel premio non lo riprendi.<br/><br/>
+    <b>Cosa non è incluso.</b> Il canone radiotelevisivo (Serafe), che arriva con una fattura all'anno, le tasse, che con il permesso B vengono trattenute dallo stipendio, e le spese per l'Italia (affitto da disdire, viaggi). Le cifre di Zurigo sono una media, non una regola: metti le tue.
+  </div>
+
+  <div class="note-box l-en" lang="en">
+    <b>The deposit.</b> For a flat it can be at most <b>3 months' rent</b> and must be paid into an account in the tenant's name (Swiss Code of Obligations, art. 257e). There are also deposit-free rental guarantees: you pay a yearly premium to an insurer instead of locking up the money, but you do not get that premium back.<br/><br/>
+    <b>What is not included.</b> The radio and TV licence fee (Serafe), which comes as a yearly bill, taxes, which are deducted from your salary with a B permit, and costs back in Italy (ending your lease, travel). The Zurich figures are an average, not a rule: enter your own.
+  </div>
+
+  <div class="l-it cta-box">
+    <h3>Prima di partire, i conti del primo mese</h3>
+    <p>Nella guida gratuita trovi la checklist del primo mese: Comune, permesso, cassa malati entro 3 mesi e conto in banca. Per sapere quanto ti resta dello stipendio c'è il calcolatore del netto.</p>
+    <a href="/negozio/guida">Scarica la guida gratuita</a>
+    <a class="sec" href="calcolatore-stipendio-netto">Calcola il tuo stipendio netto</a>
+  </div>
+
+  <div class="cta-box l-en" lang="en">
+    <h3>Before you leave, the first month's sums</h3>
+    <p>The free guide (in Italian) has the first-month checklist: municipality, permit, health insurance within 3 months and a bank account. To see how much of your salary you keep, there is the net salary calculator.</p>
+    <a href="/negozio/guida">Download the free guide</a>
+    <a class="sec" href="calcolatore-stipendio-netto">Work out your net salary</a>
+  </div>
+
+  <h2 style="font-size:18px;margin:36px 0 10px" data-en="Sources">Fonti</h2>
+  <p class="fonti l-it">
+    <a href="https://www.fedlex.admin.ch/eli/cc/27/317_321_377/it#art_257_e" target="_blank" rel="noopener">Codice delle obbligazioni, art. 257e (cauzione)</a> ·
+    <a href="https://www.fedlex.admin.ch/eli/cc/27/317_321_377/it#art_323" target="_blank" rel="noopener">art. 323 (pagamento del salario)</a> ·
+    <a href="https://via.admin.ch" target="_blank" rel="noopener">UDSC, e-vignetta</a>
+  </p>
+  <p class="fonti l-en" lang="en">
+    <a href="https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_257_e" target="_blank" rel="noopener">Swiss Code of Obligations, art. 257e (deposit)</a> ·
+    <a href="https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_323" target="_blank" rel="noopener">art. 323 (payment of salary)</a> ·
+    <a href="https://via.admin.ch" target="_blank" rel="noopener">FOCBS, e-vignette</a>
+  </p>
+
+  <p class="l-it foot-note">Informazioni generali con i dati che inserisci tu, non consulenza. Il sito è un'attività a titolo personale: le opinioni sono mie e non rappresentano quelle del mio datore di lavoro.</p>
+
+  <p class="foot-note l-en" lang="en">General information based on the data you enter, not advice. This site is a personal project: the opinions are my own and do not represent those of my employer.</p>
+</main>
+
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var EN = function(){ return document.documentElement.dataset.lang === "en"; };
+  var L = function(it, en){ return EN() ? en : it; };
+  var loc = function(){ return EN() ? "en-US" : "it-IT"; };
+  var fmt = function(n){ return Math.round(n).toLocaleString(loc(), {useGrouping: "always"}); };
+  var chf = function(n){ return fmt(Math.abs(n) < 0.5 ? 0 : n) + " CHF"; };
+  var num = function(id, def){ var v = parseFloat(String($(id).value).replace(",", ".")); return isFinite(v) ? v : def; };
+
+  function aggiorna(){
+    var aff = Math.max(0, num("affitto", 0)), mesi = +$("mesi").value, spese = Math.max(0, num("spese", 0));
+    var cauz = aff * +$("cauzione").value, ut = Math.max(0, num("unaTantum", 0)), vign = $("auto").checked ? 40 : 0;
+    var parz = cauz + aff * mesi + spese * mesi + ut + vign, marg = parz * +$("margine").value / 100, tot = parz + marg;
+    var m = function(n){ return n + " " + L(n === 1 ? "mese" : "mesi", n === 1 ? "month" : "months"); };
+    $("resBig").textContent = chf(Math.ceil(tot / 100) * 100);
+    $("resDet").innerHTML = L("Di cui <b>" + chf(cauz) + "</b> di cauzione, che riavrai, e <b>" + chf(aff * mesi + spese * mesi) + "</b> per vivere " + m(mesi) + " prima del primo stipendio. Arrotondato alle centinaia.",
+      "Of which <b>" + chf(cauz) + "</b> is the deposit, which you will get back, and <b>" + chf(aff * mesi + spese * mesi) + "</b> to live on for " + m(mesi) + " before your first salary. Rounded to the hundred.");
+    var righe = [
+      [L("Cauzione", "Deposit"), cauz],
+      [L("Affitto", "Rent") + " (" + m(mesi) + ")", aff * mesi],
+      [L("Spese senza affitto", "Costs excluding rent") + " (" + m(mesi) + ")", spese * mesi],
+      [L("Costi una tantum", "One-off costs"), ut]
+    ];
+    if (vign) righe.push([L("Vignetta autostradale", "Motorway vignette"), vign]);
+    if (marg) righe.push([L("Margine di sicurezza", "Safety margin") + " (" + $("margine").value + "%)", marg]);
+    righe.push([L("Totale", "Total"), tot, "tot"]);
+    var tb = $("tab").querySelector("tbody"); tb.innerHTML = "";
+    righe.forEach(function(r){ var tr = document.createElement("tr"); if (r[2]) tr.className = r[2]; tr.innerHTML = "<td>" + r[0] + "</td><td>" + chf(r[1]) + "</td>"; tb.appendChild(tr); });
+  }
+  ["affitto", "spese", "unaTantum"].forEach(function(id){ $(id).addEventListener("input", aggiorna); });
+  ["cauzione", "mesi", "margine", "auto"].forEach(function(id){ $(id).addEventListener("change", aggiorna); });
+  document.addEventListener("langchange", aggiorna);
+  aggiorna();
+
+})();
+</script>
+<script src="../script.js?v=53"></script>
+<!-- Statistiche senza cookie (Cloudflare Web Analytics, dal 26/10/2026; vedi /privacy) -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "af2e90f55a5d426983c303538f4f463f"}'></script>
+</body>
+</html>
