@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="it" data-default-lang="it" data-theme="light" data-title-en="Compare two job offers in Switzerland: which one leaves you more | Valerio Santoni">
+<head>
+  <meta charset="UTF-8"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://assets.mailerlite.com https://cloudflareinsights.com https://formsubmit.co; form-action 'self' https://formsubmit.co; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'"/>
+  <script>/* lingua prima del primo disegno: niente lampo di italiano per chi ha scelto EN */try{var l=localStorage.getItem("lang");document.documentElement.dataset.lang=l==="en"?"en":"it";if(l==="en")document.documentElement.lang="en"}catch(e){}</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+
+  <title>Due offerte di lavoro in Svizzera: quale ti lascia di più</title>
+  <meta name="description" content="Confronta due offerte di lavoro in Svizzera: netto con le tabelle ufficiali 2026 dell'imposta alla fonte, tredicesima, Cantone in cui vivresti e abbonamento. Gratis, nel tuo browser."/>
+  <meta name="author" content="Valerio Santoni"/>
+
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://valerioswiss.com/strumenti/confronto-offerte-lavoro"/>
+  <meta property="og:title" content="Due offerte di lavoro in Svizzera: quale ti lascia di più"/>
+  <meta property="og:description" content="Netto, tredicesima, Cantone e abbonamento, una offerta accanto all'altra. Gratis, nel tuo browser."/>
+  <meta property="og:image" content="https://valerioswiss.com/assets/og-image.png?v=2"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:locale" content="it_IT"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:image" content="https://valerioswiss.com/assets/og-image.png?v=2"/>
+
+  <link rel="canonical" href="https://valerioswiss.com/strumenti/confronto-offerte-lavoro"/>
+  <meta name="robots" content="index, follow, max-image-preview:large"/>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg"/>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Confronto tra due offerte di lavoro in Svizzera",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "url": "https://valerioswiss.com/strumenti/confronto-offerte-lavoro",
+        "description": "Strumento gratuito per confrontare due offerte di lavoro in Svizzera: netto con l'imposta alla fonte 2026 dei 26 Cantoni, tredicesima e abbonamento.",
+        "inLanguage": "it",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF"},
+        "author": {"@type": "Person", "name": "Valerio Santoni", "url": "https://valerioswiss.com/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://valerioswiss.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Strumenti", "item": "https://valerioswiss.com/strumenti/"},
+          {"@type": "ListItem", "position": 3, "name": "Confronto tra due offerte di lavoro", "item": "https://valerioswiss.com/strumenti/confronto-offerte-lavoro"}
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="/assets/fonts/fonts.css"/>
+  <link rel="stylesheet" href="../style.css?v=38"/>
+
+  <style>
+    .tool-hero{padding:calc(var(--nav-h) + 56px) 24px 34px;background:linear-gradient(180deg,var(--bg2),var(--bg));text-align:center}
+    .tool-hero .pill{display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:700;letter-spacing:2px;
+      text-transform:uppercase;padding:7px 16px;border-radius:999px;margin-bottom:18px}
+    .tool-hero h1{font-size:clamp(29px,5vw,48px);font-weight:800;line-height:1.08;letter-spacing:-.02em;max-width:820px;margin:0 auto 16px}
+    .tool-hero h1 em{color:var(--red);font-style:italic}
+    .tool-hero p{font-size:clamp(15px,2vw,18px);color:var(--text2);max-width:660px;margin:0 auto;line-height:1.55}
+    .privacy{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:13px;color:var(--text3);
+      background:var(--surface);border:1px solid var(--border);padding:8px 14px;border-radius:999px}
+
+    .tool{max-width:900px;margin:0 auto;padding:10px 24px 70px}
+    .card-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:26px;margin-bottom:22px}
+    .card-box h2{font-size:18px;font-weight:700;margin:0 0 4px}
+    .card-box .sub{font-size:14px;color:var(--text3);margin-bottom:18px;line-height:1.5}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .field{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}
+    .field label,.field .lbl{font-size:13px;font-weight:600;color:var(--text2)}
+    .field .hint{font-size:12.5px;color:var(--text3);line-height:1.45}
+    input[type=number],select{font-family:var(--font);font-size:15px;color:var(--text);background:var(--bg);
+      border:1px solid var(--border);border-radius:12px;padding:12px 14px;width:100%}
+    select{appearance:none;-webkit-appearance:none;cursor:pointer;
+      background-image:linear-gradient(45deg,transparent 50%,var(--text3) 50%),linear-gradient(135deg,var(--text3) 50%,transparent 50%);
+      background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}
+    input:focus,select:focus{outline:none;border-color:var(--red)}
+    .seg{display:inline-flex;align-self:flex-start;border:1px solid var(--border);border-radius:999px;overflow:hidden;background:var(--bg)}
+    .seg button{font-family:var(--font);font-size:14px;border:0;background:transparent;color:var(--text2);padding:10px 18px;cursor:pointer}
+    .seg button.on{background:var(--red);color:#fff;font-weight:600}
+    .quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+    .quick button{background:var(--surface-h);border:1px solid var(--border);color:var(--text2);font-family:var(--font);
+      font-size:13px;padding:7px 14px;border-radius:999px;cursor:pointer}
+    .quick button:hover{border-color:var(--red);color:var(--red)}
+    .check{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--text2);cursor:pointer;line-height:1.45}
+    .check input{width:18px;height:18px;accent-color:var(--red);margin-top:1px;flex:none}
+    .more{margin-top:4px}
+    .more summary{cursor:pointer;font-size:14px;color:var(--red);font-weight:600;list-style:none}
+    .more summary::-webkit-details-marker{display:none}
+    .more[open] summary{margin-bottom:14px}
+
+    .result{background:linear-gradient(135deg,var(--red),var(--red-d));color:#fff;border-radius:var(--r-lg);padding:28px;margin-bottom:22px}
+    .result .lead{font-size:15px;font-weight:700;color:#fff}
+    .result .big{font-size:clamp(34px,6vw,52px);font-weight:800;line-height:1.1;margin:8px 0 10px}
+    .result .big small{font-size:.42em;font-weight:600;opacity:.9}
+    .result .det{font-size:16px;line-height:1.6;color:rgba(255,255,255,.94)}
+    .result .det b{color:#fff}
+
+    .bar{display:flex;height:22px;border-radius:999px;overflow:hidden;margin:6px 0 12px;background:var(--bg2)}
+    .bar span{display:block;height:100%}
+    .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--text2)}
+    .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+    table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+    table.cmp th,table.cmp td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:right;white-space:nowrap}
+    table.cmp th:first-child,table.cmp td:first-child{text-align:left;white-space:normal}
+    table.cmp th{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--text3);font-weight:600}
+    table.cmp td .p{font-size:12.5px;color:var(--text3);font-weight:400}
+    table.cmp td .d{display:block;margin-top:2px;white-space:nowrap}
+    table.cmp td .d.pos{color:#15803D}table.cmp td .d.neg{color:var(--red)}
+    table.cmp tr.tot td{font-weight:800;border-bottom:0}
+    table.cmp tr.tot td:first-child{color:#15803D}
+    table.cmp tr.me td{background:rgba(200,30,40,.08);font-weight:700}
+    .table-wrap{overflow-x:auto}
+    .btn{display:inline-block;background:var(--red);color:#fff;border:0;font-family:var(--font);font-size:15px;font-weight:600;
+      padding:11px 24px;border-radius:999px;cursor:pointer;text-decoration:none}
+    .btn:disabled{opacity:.6;cursor:wait}
+    .pos{color:#15803D}.neg{color:var(--red)}
+
+    .note-box{background:var(--surface);border-left:4px solid var(--red);border-radius:0 12px 12px 0;padding:18px 22px;margin:24px 0;font-size:15px;line-height:1.6;color:var(--text2)}
+    .note-box b{color:var(--text)}
+    .guide h2{font-size:20px;margin:34px 0 8px}
+    .guide p{color:var(--text2);line-height:1.65;margin:0 0 12px}
+    .cta-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:28px;margin-top:26px}
+    .cta-box h3{font-size:20px;margin:0 0 10px}
+    .cta-box p{color:var(--text2);margin:0 0 16px;line-height:1.55}
+    .cta-box a{display:inline-block;background:var(--red);color:#fff;padding:11px 24px;border-radius:999px;font-weight:600;text-decoration:none;margin:0 10px 8px 0}
+    .cta-box a.sec{background:transparent;color:var(--red);border:1px solid var(--red)}
+    .cta-box.near{padding:20px 24px;margin:0 0 22px}
+    .cta-box.near h3{font-size:17px;margin:0 0 6px}
+    .cta-box.near p{margin:0 0 12px}
+    .fonti{font-size:13.5px;color:var(--text3);line-height:1.7}
+    .fonti a{color:var(--text2)}
+    .foot-note{font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:18px;margin-top:34px;line-height:1.6}
+    .err{color:var(--red);font-weight:600}
+    @media(max-width:700px){
+      .grid2{grid-template-columns:1fr}
+      .tool{padding:10px 16px 60px}
+      .card-box{padding:18px}
+      table.cmp{font-size:13px}
+      table.cmp th,table.cmp td{padding:8px 4px}
+      table.cmp th{font-size:10.5px;letter-spacing:.5px}
+      #cmpTab th:nth-child(4),#cmpTab td:nth-child(4){display:none}
+      .seg button{padding:10px 14px}
+    }
+    .offerte{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .offerta{border:1px solid var(--border);border-radius:var(--r-md,14px);padding:18px;background:var(--bg)}
+    .offerta h3{font-size:16px;margin:0 0 12px;display:flex;align-items:center;gap:8px}
+    .offerta h3 .tag{display:inline-block;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font-size:13px;line-height:26px;text-align:center}
+    table.cmp tr.resta td{font-weight:800}
+    table.cmp tr.resta td.win{color:#15803D}
+    html[data-theme="dark"] table.cmp tr.resta td.win{color:#4ADE80}
+    @media(max-width:700px){.offerte{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar--solid" id="navbar">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">VS</a>
+    <button class="hamburger" id="hamburger" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/" class="nav-home" data-i18n="cnav.home">Home</a></li>
+      <li><a href="/#services" data-i18n="nav.services">Servizi</a></li>
+      <li><a href="/#chi-sono" data-i18n="cnav.about">Chi sono</a></li>
+      <li><a href="../blog/" data-i18n="nav.blog">Blog</a></li>
+      <li><a href="/#faq" data-i18n="cnav.faq">FAQ</a></li>
+      <li><a href="./" class="active" data-i18n="cnav.tools">Strumenti</a></li>
+      <li><a href="/cv" data-i18n="cnav.cv">CV</a></li>
+      <li><a href="/#contact" class="nav-cta" data-i18n="nav.contact">Contatti</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <!-- Social icons -->
+      <div class="nav-social">
+        <a href="https://www.linkedin.com/in/valeriosantoni" target="_blank" rel="noopener" class="nav-icon" title="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/valerio.swiss/" target="_blank" rel="noopener" class="nav-icon" title="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@valerio.swiss" target="_blank" rel="noopener" class="nav-icon" title="TikTok">
+          <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.84 4.84 0 01-1.01-.07z"/></svg>
+        </a>
+      </div>
+      <!-- Language toggle -->
+      <div class="lang-toggle">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')" aria-label="Switch to English">EN</button>
+        <button class="lang-btn" id="btn-it" onclick="setLang('it')" aria-label="Passa all'italiano">IT</button>
+      </div>
+      <!-- Theme toggle -->
+      <button class="theme-btn" id="theme-btn" onclick="toggleTheme()" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="#F59E0B"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0-5a1 1 0 011 1v1a1 1 0 01-2 0V3a1 1 0 011-1zm0 18a1 1 0 011 1v1a1 1 0 01-2 0v-1a1 1 0 011-1zM5.64 5.64a1 1 0 011.41 0l.71.71a1 1 0 01-1.41 1.41l-.71-.71a1 1 0 010-1.41zm12.02 12.02a1 1 0 011.41 0l.71.71a1 1 0 01-1.41 1.41l-.71-.71a1 1 0 010-1.41zM2 12a1 1 0 011-1h1a1 1 0 010 2H3a1 1 0 01-1-1zm18 0a1 1 0 011-1h1a1 1 0 010 2h-1a1 1 0 01-1-1zM5.64 18.36a1 1 0 010-1.41l.71-.71a1 1 0 011.41 1.41l-.71.71a1 1 0 01-1.41 0zm12.02-12.02a1 1 0 010-1.41l.71-.71a1 1 0 011.41 1.41l-.71.71a1 1 0 01-1.41 0z"/></svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M21.64 13a1 1 0 00-1.05-.14 8.05 8.05 0 01-3.37.73A8.15 8.15 0 019.08 5.49a8.59 8.59 0 01.25-2 1 1 0 00-1.28-1.18A10 10 0 1021.78 14.05a1 1 0 00-.14-1.05z"/></svg>
+      </button>
+    </div>
+
+  </div>
+</nav>
+<header class="tool-hero">
+  <span class="pill" data-en="Free tool · 2026">Strumento gratuito · 2026</span>
+  <h1 data-en-html="Two job offers? &lt;em&gt;See which one really leaves you more.&lt;/em&gt;">Due offerte di lavoro? <em>Guarda quale ti lascia di più.</em></h1>
+  <p data-en="Put two offers in Switzerland side by side: gross salary, 13th salary, the canton you would live in and the cost of your commuting pass. Net pay uses the official 2026 withholding tax tables.">Metti due offerte in Svizzera una accanto all'altra: lordo, tredicesima, Cantone in cui vivresti e costo dell'abbonamento per andare al lavoro. Il netto usa le tabelle ufficiali 2026 dell'imposta alla fonte.</p>
+  <div class="privacy" data-en="Everything stays in your browser: no data sent, no sign-up.">Tutto nel tuo browser: nessun dato inviato, nessuna registrazione.</div>
+</header>
+
+<main class="tool">
+
+  <div class="card-box">
+    <h2 data-en="1 · Your situation">1 · La tua situazione</h2>
+    <p class="sub" data-en="The same for both offers: with a B permit, withholding tax depends on your marital status and children.">Vale per tutte e due le offerte: con il permesso B l'imposta alla fonte dipende da stato civile e figli.</p>
+    <div class="grid2">
+      <div class="field">
+        <label for="eta" data-en="Age">Età</label>
+        <select id="eta">
+          <option value="18" data-en="Under 25">Sotto i 25 anni</option>
+          <option value="25" selected data-en="25–34">25–34 anni</option>
+          <option value="35" data-en="35–44">35–44 anni</option>
+          <option value="45" data-en="45–54">45–54 anni</option>
+          <option value="55" data-en="55–65">55–65 anni</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sit" data-en="Situation">Situazione</label>
+        <select id="sit">
+          <option value="A" data-en="Single, no children">Single, senza figli</option>
+          <option value="B" data-en="Married, one income">Sposato/a, lavora solo uno dei due</option>
+          <option value="C" data-en="Married, both working">Sposato/a, lavorate entrambi</option>
+          <option value="H" data-en="Single parent">Genitore solo, con figli</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="figli" data-en="Children">Figli</label>
+        <select id="figli">
+          <option value="0" data-en="None">Nessuno</option>
+          <option value="1" data-en="1 child">1 figlio</option>
+          <option value="2" data-en="2 children">2 figli</option>
+          <option value="3" data-en="3 children">3 figli</option>
+          <option value="4" data-en="4 children">4 figli</option>
+          <option value="5" data-en="5 children">5 figli</option>
+        </select>
+      </div>
+    </div>
+    <label class="check"><input type="checkbox" id="chiesa"/> <span data-en="You pay church tax (if you registered as Catholic or Protestant with your municipality)">Paghi l'imposta di culto (se al Comune ti sei registrato come cattolico o protestante)</span></label>
+  </div>
+
+  <div class="card-box">
+    <h2 data-en="2 · The two offers">2 · Le due offerte</h2>
+    <p class="sub" data-en="The gross salary written in each offer, before any deductions.">Il lordo scritto in ogni offerta, prima di qualsiasi trattenuta.</p>
+    <div class="offerte">
+      <div class="offerta">
+        <h3><span class="tag" aria-hidden="true">A</span><span data-en="Offer A">Offerta A</span></h3>
+        <div class="field">
+          <label for="lordoA" data-en="Gross per year (CHF)">Lordo annuo (CHF)</label>
+          <input type="number" id="lordoA" value="80000" min="0" step="500" inputmode="numeric"/>
+        </div>
+        <div class="field">
+          <label for="mensA" data-en="Monthly payments">Mensilità</label>
+          <select id="mensA"><option value="12" selected>12</option><option value="13" data-en="13 (with a 13th salary)">13 (con tredicesima)</option></select>
+        </div>
+        <div class="field">
+          <label for="ktA" data-en="Canton you would live in">Cantone in cui vivresti</label>
+          <select id="ktA" data-v="ZH"></select>
+        </div>
+        <div class="field">
+          <label for="abboA" data-en="Commuting pass per month (CHF)">Abbonamento al mese (CHF)</label>
+          <input type="number" id="abboA" value="0" min="0" step="5" inputmode="numeric" aria-describedby="abboHint"/>
+        </div>
+      </div>
+      <div class="offerta">
+        <h3><span class="tag" aria-hidden="true">B</span><span data-en="Offer B">Offerta B</span></h3>
+        <div class="field">
+          <label for="lordoB" data-en="Gross per year (CHF)">Lordo annuo (CHF)</label>
+          <input type="number" id="lordoB" value="85000" min="0" step="500" inputmode="numeric"/>
+        </div>
+        <div class="field">
+          <label for="mensB" data-en="Monthly payments">Mensilità</label>
+          <select id="mensB"><option value="12">12</option><option value="13" selected data-en="13 (with a 13th salary)">13 (con tredicesima)</option></select>
+        </div>
+        <div class="field">
+          <label for="ktB" data-en="Canton you would live in">Cantone in cui vivresti</label>
+          <select id="ktB" data-v="GE"></select>
+        </div>
+        <div class="field">
+          <label for="abboB" data-en="Commuting pass per month (CHF)">Abbonamento al mese (CHF)</label>
+          <input type="number" id="abboB" value="0" min="0" step="5" inputmode="numeric" aria-describedby="abboHint"/>
+        </div>
+      </div>
+    </div>
+    <p class="field hint" id="abboHint" style="margin:12px 0 0" data-en="Pass: the monthly price of the public transport pass you would need to get to work. You will find it on the website of the local fare network or of SBB. Leave 0 if you walk or cycle.">Abbonamento: il prezzo al mese dell'abbonamento ai mezzi pubblici che ti servirebbe per andare al lavoro. Lo trovi sul sito della comunità tariffale della zona o delle FFS. Lascia 0 se vai a piedi o in bici.</p>
+  </div>
+
+  <div class="result" id="res" aria-live="polite">
+    <div class="lead" id="resLead" data-en="Which one leaves you more">Quale ti lascia di più</div>
+    <div class="big" id="resBig">…</div>
+    <div class="det" id="resDet">Carico le tabelle dei Cantoni…</div>
+  </div>
+
+  <div class="l-it cta-box near">
+    <h3>Hai due offerte in mano?</h3>
+    <p>In un'ora guardiamo insieme contratto, Cantone e stipendio da chiedere: è la call 1:1. Se sei all'inizio, parti dalla guida gratuita.</p>
+    <a href="/negozio/call">Vedi la call 1:1</a>
+    <a href="/negozio/guida">Scarica la guida gratuita</a>
+  </div>
+
+  <div class="cta-box near l-en" lang="en">
+    <h3>Two offers on the table?</h3>
+    <p>In one hour we go through the contract, the canton and the salary to ask for together: that's the 1:1 call. If you're just starting out, begin with the free guide (in Italian).</p>
+    <a href="/negozio/call">See the 1:1 call</a>
+    <a href="/negozio/guida">Download the free guide</a>
+  </div>
+
+  <div class="card-box">
+    <h2 data-en="Line by line">Voce per voce</h2>
+    <p class="sub" data-en="Per year. Contributions: AHV/IV/EO 5.3%, unemployment insurance 1.1%, non-occupational accident insurance 1.2%; 2nd pillar at the legal minimum.">All'anno. Contributi: AVS/AI/IPG 5,3%, disoccupazione 1,1%, infortuni non professionali 1,2%; 2° pilastro al minimo di legge.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Confronto voce per voce" data-en-aria="Line-by-line comparison">
+      <table class="cmp" id="tab">
+        <thead><tr><th data-en="Item">Voce</th><th data-en="Offer A">Offerta A</th><th data-en="Offer B">Offerta B</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="l-it note-box">
+    <b>Cosa non entra nel conto.</b> La cassa malati, che paghi a parte e costa diversamente da un Cantone all'altro (confronta i premi su <a href="https://www.priminfo.admin.ch/it/praemien" target="_blank" rel="noopener">priminfo.admin.ch</a>), l'affitto, i bonus non garantiti e la cassa pensione vera dell'azienda: molte trattengono più del minimo di legge, ma versano anche di più per te.<br/><br/>
+    <b>Oltre al netto.</b> Prima di scegliere guarda anche il periodo di prova, il preavviso, le settimane di ferie, se la tredicesima è scritta nel contratto e il tempo di viaggio. Il calcolo vale per chi paga l'imposta alla fonte (per esempio con il permesso B), non per i frontalieri.
+  </div>
+
+  <div class="note-box l-en" lang="en">
+    <b>What the calculation leaves out.</b> Health insurance, which you pay separately and which costs differently from one canton to another (compare premiums on <a href="https://www.priminfo.admin.ch/en/praemien" target="_blank" rel="noopener">priminfo.admin.ch</a>), rent, non-guaranteed bonuses and the employer's actual pension fund: many deduct more than the legal minimum, but they also pay in more for you.<br/><br/>
+    <b>Beyond net pay.</b> Before choosing, also look at the probation period, the notice period, weeks of holiday, whether the 13th salary is written in the contract and the commute. The calculation applies to people taxed at source (for example with a B permit), not to cross-border commuters.
+  </div>
+
+  <div class="l-it cta-box">
+    <h3>Stai per firmare?</h3>
+    <p>Nella guida gratuita trovi cosa controllare prima di firmare, il permesso, la cassa malati e i primi 30 giorni. Per una sola offerta, con tutte le voci della busta paga, c'è il calcolatore del netto.</p>
+    <a href="/negozio/guida">Scarica la guida gratuita</a>
+    <a class="sec" href="calcolatore-stipendio-netto">Apri il calcolatore del netto</a>
+  </div>
+
+  <div class="cta-box l-en" lang="en">
+    <h3>About to sign?</h3>
+    <p>The free guide (in Italian) covers what to check before signing, permits, health insurance and your first 30 days. For a single offer, with every line of the payslip, there is the net salary calculator.</p>
+    <a href="/negozio/guida">Download the free guide</a>
+    <a class="sec" href="calcolatore-stipendio-netto">Open the net salary calculator</a>
+  </div>
+
+  <h2 style="font-size:18px;margin:36px 0 10px" data-en="Sources">Fonti</h2>
+  <p class="fonti l-it">
+    <a href="https://www.estv.admin.ch/de/quellensteuertarife-import-in-lohnbuchhaltungssysteme" target="_blank" rel="noopener">AFC, tabelle ufficiali dell'imposta alla fonte 2026 per tutti i Cantoni</a> ·
+    <a href="https://www.ahv-iv.ch/p/2.01.i" target="_blank" rel="noopener">Centro d'informazione AVS/AI, opuscolo 2.01</a> ·
+    <a href="https://www.ahv-iv.ch/p/2.08.i" target="_blank" rel="noopener">opuscolo 2.08 (disoccupazione)</a> ·
+    <a href="https://www.bsv.admin.ch/dam/de/sd-web/sAgdISSXenMT/d_Betr%C3%A4ge%202026.pdf" target="_blank" rel="noopener">UFAS, importi 2026 del 2° pilastro (PDF)</a>
+  </p>
+  <p class="fonti l-en" lang="en">
+    <a href="https://www.estv.admin.ch/de/quellensteuertarife-import-in-lohnbuchhaltungssysteme" target="_blank" rel="noopener">FTA, official 2026 withholding tax tables for all cantons</a> ·
+    <a href="https://www.ahv-iv.ch/p/2.01.e" target="_blank" rel="noopener">AHV/IV information centre, leaflet 2.01</a> ·
+    <a href="https://www.ahv-iv.ch/p/2.08.d" target="_blank" rel="noopener">leaflet 2.08 (unemployment, in German)</a> ·
+    <a href="https://www.bsv.admin.ch/dam/de/sd-web/sAgdISSXenMT/d_Betr%C3%A4ge%202026.pdf" target="_blank" rel="noopener">FSIO, 2026 2nd pillar amounts (PDF)</a>
+  </p>
+
+  <p class="l-it foot-note">Stima informativa con i dati che inserisci tu e le tabelle ufficiali 2026, non consulenza fiscale. Il sito è un'attività a titolo personale: le opinioni sono mie e non rappresentano quelle del mio datore di lavoro.</p>
+
+  <p class="foot-note l-en" lang="en">An information-only estimate based on the data you enter and the official 2026 tables, not tax advice. This site is a personal project: the opinions are my own and do not represent those of my employer.</p>
+</main>
+
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  // Lingua: la sceglie script.js (html data-lang); i testi scritti qui seguono con L(italiano, inglese)
+  var EN = function(){ return document.documentElement.dataset.lang === "en"; };
+  var L = function(it, en){ return EN() ? en : it; };
+  // ---- motore copiato dal calcolatore del netto (stessi valori 2026: a gennaio si aggiornano tutte e due le pagine)
+  var CANTONI = [["AR","Appenzello Esterno","Appenzell Ausserrhoden"],["AI","Appenzello Interno","Appenzell Innerrhoden"],["AG","Argovia","Aargau"],
+    ["BL","Basilea Campagna","Basel-Landschaft"],["BS","Basilea Città","Basel-Stadt"],["BE","Berna","Bern"],["FR","Friburgo","Fribourg"],
+    ["GE","Ginevra","Geneva"],["JU","Giura","Jura"],["GL","Glarona","Glarus"],["GR","Grigioni","Graubünden"],["LU","Lucerna","Lucerne"],
+    ["NE","Neuchâtel","Neuchâtel"],["NW","Nidvaldo","Nidwalden"],["OW","Obvaldo","Obwalden"],["SG","San Gallo","St. Gallen"],
+    ["SH","Sciaffusa","Schaffhausen"],["SO","Soletta","Solothurn"],["SZ","Svitto","Schwyz"],["TI","Ticino","Ticino"],["TG","Turgovia","Thurgau"],
+    ["UR","Uri","Uri"],["VS","Vallese","Valais"],["VD","Vaud","Vaud"],["ZG","Zugo","Zug"],["ZH","Zurigo","Zurich"]];
+  var NOMI = {}; CANTONI.forEach(function(c){ NOMI[c[0]] = c; });
+  var nome = function(kt){ return NOMI[kt][EN() ? 2 : 1]; };
+  // Valori 2026: Centro d'informazione AVS/AI (opuscoli 2.01 e 2.08) e UFAS (importi validi dal 1° gennaio 2026).
+  var AVS = 0.053, AD = 0.011, TETTO_AD = 148200;
+  var LPP_SOGLIA = 22680, LPP_COORD = 26460, LPP_MAX = 90720, LPP_MIN_COORD = 3780;
+  var ACCREDITI = {"18": 0, "25": 0.07, "35": 0.10, "45": 0.15, "55": 0.18};
+
+  // Numeri all'italiana (5.507 CHF · 7,46%) o all'inglese (5,507 CHF · 7.46%)
+  var loc = function(){ return EN() ? "en-US" : "it-IT"; };
+  var chf = function(n){ return Math.round(n).toLocaleString(loc(), {useGrouping: "always"}) + " CHF"; };
+  var pct = function(x, d){ return (x * 100).toLocaleString(loc(), {minimumFractionDigits: d, maximumFractionDigits: d}) + "%"; };
+  var dec = function(v){ return EN() ? String(v) : String(v).replace(".", ","); };
+  var num = function(id, def){ var v = parseFloat(String($(id).value).replace(",", ".")); return isFinite(v) ? v : def; };
+
+  // ---- tabelle dell'imposta alla fonte (una per Cantone, caricate quando servono)
+  // Da 3 a 5 figli le tabelle stanno in un file a parte (<cantone>-figli.json), caricato solo quando serve.
+  var cache = {}, cacheFigli = {};
+  function prepara(t){
+    var f = [];
+    t.f.forEach(function(s){ for (var i = 0; i < s[2]; i++) f.push(Math.round((s[0] + s[1] * i) * 100) / 100); });
+    t.da = f;
+  }
+  function json(url){ return fetch(url).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  function serveFigli(x){ return x.sit !== "A" && x.figli > 2; }
+  function carica(kt, figli){
+    var base = "/strumenti/dati/qst-2026/" + kt.toLowerCase();
+    if (!cache[kt]){
+      cache[kt] = json(base + ".json")
+        .then(function(d){ Object.keys(d.t).forEach(function(c){ prepara(d.t[c]); }); return d; })
+        .catch(function(e){ delete cache[kt]; throw e; });
+    }
+    if (!figli) return cache[kt];
+    if (!cacheFigli[kt]){
+      cacheFigli[kt] = cache[kt].then(function(d){
+        return json(base + "-figli.json").then(function(e){
+          Object.keys(e.t).forEach(function(c){ prepara(e.t[c]); d.t[c] = e.t[c]; });
+          return d;
+        });
+      }).catch(function(e){ delete cacheFigli[kt]; throw e; });
+    }
+    return cacheFigli[kt];
+  }
+  function aliquota(t, reddito){
+    var f = t.da, lo = 0, hi = f.length - 1, k = 0;
+    while (lo <= hi){ var m = (lo + hi) >> 1; if (f[m] <= reddito){ k = m; lo = m + 1; } else hi = m - 1; }
+    return t.r[k] / 10000;
+  }
+  function imposta(t, reddito, r){ return Math.max(t.m || 0, reddito * r); }
+  function codice(d, x){
+    var base = x.sit === "A" ? "A0" : x.sit === "H" ? "H" + Math.max(1, x.figli) : x.sit + x.figli;
+    var c = base + (x.chiesa ? "Y" : "N");
+    if (!d.t[c]) c = base + (x.chiesa ? "N" : "Y");
+    return d.t[c] ? c : null;
+  }
+
+  function lppMinimo(lordo, eta){
+    if (lordo < LPP_SOGLIA) return 0;
+    var coord = Math.max(Math.min(lordo, LPP_MAX) - LPP_COORD, LPP_MIN_COORD);
+    return coord * ACCREDITI[eta] / 2;
+  }
+
+  function calcola(d, x){
+    var c = codice(d, x); if (!c) return null;
+    var t = d.t[c], S = x.lordo, n = x.n, m = S / n;
+    var base = Math.min(S, TETTO_AD);
+    var anno = {avs: AVS * S, ad: AD * base, nbu: x.nbu / 100 * base, altre: x.altre / 100 * S,
+                lpp: x.lpp === null ? lppMinimo(S, x.eta) : x.lpp / 100 * S};
+    var rN, rD, qN, qD = 0;
+    if (d.annuale){ rN = rD = aliquota(t, S / 12); qN = imposta(t, m, rN); qD = imposta(t, 2 * m, rD); }
+    else { rN = aliquota(t, m); qN = imposta(t, m, rN); if (n === 13){ rD = aliquota(t, 2 * m); qD = imposta(t, 2 * m, rD); } }
+    function mese(g, q){
+      var v = {lordo: g, avs: anno.avs * g / S, ad: anno.ad * g / S, nbu: anno.nbu * g / S, altre: anno.altre * g / S, lpp: anno.lpp / 12, qst: q};
+      v.netto = g - v.avs - v.ad - v.nbu - v.altre - v.lpp - v.qst; return v;
+    }
+    var mN = mese(m, qN), mD = n === 13 ? mese(2 * m, qD) : null;
+    anno.lordo = S; anno.qst = n === 13 ? 11 * qN + qD : 12 * qN;
+    anno.netto = S - anno.avs - anno.ad - anno.nbu - anno.altre - anno.lpp - anno.qst;
+    return {codice: c, rN: rN, rD: rD, mese: mN, dic: mD, anno: anno, annuale: d.annuale};
+  }
+
+  // ---- input
+  function riempi(id){
+    var sel = $(id), v = sel.value || sel.dataset.v, i = EN() ? 2 : 1;
+    sel.innerHTML = "";
+    CANTONI.slice().sort(function(p, q){ return p[i].localeCompare(q[i], loc()); }).forEach(function(c){
+      var o = document.createElement("option"); o.value = c[0]; o.textContent = c[i]; sel.appendChild(o);
+    });
+    sel.value = v;
+  }
+  function offerta(k){
+    return {lordo: Math.max(0, num("lordo" + k, 0)), n: +$("mens" + k).value, kt: $("kt" + k).value,
+            eta: $("eta").value, sit: $("sit").value, figli: +$("figli").value, chiesa: $("chiesa").checked,
+            nbu: 1.2, altre: 0, lpp: null, abbo: Math.max(0, num("abbo" + k, 0)) * 12};
+  }
+  var giro = 0;
+  function aggiorna(){
+    var a = offerta("A"), b = offerta("B"), mio = ++giro;
+    Promise.all([carica(a.kt, serveFigli(a)), carica(b.kt, serveFigli(b))]).then(function(d){
+      if (mio !== giro) return;
+      var ra = a.lordo ? calcola(d[0], a) : null, rb = b.lordo ? calcola(d[1], b) : null;
+      if (!ra || !rb){
+        $("resBig").textContent = "—";
+        $("resDet").textContent = L("Inserisci il lordo di tutte e due le offerte.", "Enter the gross salary of both offers.");
+        $("tab").querySelector("tbody").innerHTML = ""; return;
+      }
+      mostra(a, b, ra, rb);
+    }).catch(function(){
+      if (mio !== giro) return;
+      $("resBig").textContent = "—";
+      $("resDet").innerHTML = '<span class="err">' + L("Non riesco a caricare le tabelle. Controlla la connessione e riprova.",
+        "The tables could not be loaded. Check your connection and try again.") + '</span>';
+    });
+  }
+  function mostra(a, b, ra, rb){
+    var restaA = ra.anno.netto - a.abbo, restaB = rb.anno.netto - b.abbo, diff = restaB - restaA;
+    var meglio = diff > 0 ? "B" : "A", d = Math.abs(diff);
+    if (Math.round(d) < 12){
+      $("resBig").textContent = L("Si equivalgono", "They are about equal");
+      $("resDet").innerHTML = L("Dopo imposta alla fonte, contributi e abbonamento la differenza è di <b>" + chf(d) + "</b> all'anno: conta il resto (contratto, crescita, tempo di viaggio).",
+        "After withholding tax, contributions and the commuting pass the difference is <b>" + chf(d) + "</b> a year: what matters is the rest (contract, growth, commute).");
+    } else {
+      $("resBig").innerHTML = L("Offerta " + meglio + ": +" + chf(d) + " <small>all'anno</small>", "Offer " + meglio + ": +" + chf(d) + " <small>a year</small>");
+      $("resDet").innerHTML = L("Cioè <b>" + chf(d / 12) + "</b> in più al mese, dopo imposta alla fonte, contributi e abbonamento. " +
+        "Ti restano <b>" + chf(restaA) + "</b> con l'offerta A (" + nome(a.kt) + ") e <b>" + chf(restaB) + "</b> con l'offerta B (" + nome(b.kt) + ").",
+        "That is <b>" + chf(d / 12) + "</b> more a month, after withholding tax, contributions and the commuting pass. " +
+        "You keep <b>" + chf(restaA) + "</b> with offer A (" + nome(a.kt) + ") and <b>" + chf(restaB) + "</b> with offer B (" + nome(b.kt) + ").");
+    }
+    var righe = [
+      [L("Lordo annuo", "Gross per year"), ra.anno.lordo, rb.anno.lordo, ""],
+      [L("Contributi sociali", "Social contributions"), -(ra.anno.avs + ra.anno.ad + ra.anno.nbu), -(rb.anno.avs + rb.anno.ad + rb.anno.nbu), ""],
+      [L("2° pilastro (minimo di legge)", "2nd pillar (legal minimum)"), -ra.anno.lpp, -rb.anno.lpp, ""],
+      [L("Imposta alla fonte", "Withholding tax"), -ra.anno.qst, -rb.anno.qst, ""],
+      [L("Netto annuo", "Net per year"), ra.anno.netto, rb.anno.netto, "tot"],
+      [L("Abbonamento (12 mesi)", "Commuting pass (12 months)"), -a.abbo, -b.abbo, ""],
+      [L("Ti resta all'anno", "You keep per year"), restaA, restaB, "resta"],
+      [L("Ti resta al mese, in media", "You keep per month, on average"), restaA / 12, restaB / 12, "resta"]
+    ];
+    var tb = $("tab").querySelector("tbody"); tb.innerHTML = "";
+    righe.forEach(function(r){
+      var tr = document.createElement("tr"); if (r[3]) tr.className = r[3];
+      var wa = r[3] === "resta" && Math.round(Math.abs(diff)) >= 12 && meglio === "A", wb = r[3] === "resta" && Math.round(Math.abs(diff)) >= 12 && meglio === "B";
+      var cella = function(v, w){ return '<td' + (w ? ' class="win"' : '') + '>' + (v < -0.5 ? "−" + chf(-v) : chf(Math.abs(v) < 0.5 ? 0 : v)) + '</td>'; };
+      var sub = r[0] === L("Imposta alla fonte", "Withholding tax") ? ['<span class="p"> (' + pct(ra.rN, 2) + ')</span>', '<span class="p"> (' + pct(rb.rN, 2) + ')</span>'] : ["", ""];
+      tr.innerHTML = '<td>' + r[0] + '</td>' + cella(r[1], wa).replace('</td>', sub[0] + '</td>') + cella(r[2], wb).replace('</td>', sub[1] + '</td>');
+      tb.appendChild(tr);
+    });
+  }
+  ["A", "B"].forEach(function(k){ riempi("kt" + k); });
+  ["lordoA", "lordoB", "abboA", "abboB"].forEach(function(id){ $(id).addEventListener("input", aggiorna); });
+  ["mensA", "mensB", "ktA", "ktB", "eta", "sit", "figli", "chiesa"].forEach(function(id){ $(id).addEventListener("change", aggiorna); });
+  document.addEventListener("langchange", function(){ riempi("ktA"); riempi("ktB"); aggiorna(); });
+  aggiorna();
+})();
+</script>
+<script src="../script.js?v=53"></script>
+<!-- Statistiche senza cookie (Cloudflare Web Analytics, dal 26/10/2026; vedi /privacy) -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "af2e90f55a5d426983c303538f4f463f"}'></script>
+</body>
+</html>
