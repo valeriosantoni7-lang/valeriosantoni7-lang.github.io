@@ -2130,6 +2130,10 @@ html .note-box{border-left:0;background:var(--red-soft);border-radius:14px}
 /* Pagine degli strumenti: la sezione <section class="tool"> non è una scheda della home (lo stile della home ci finiva dentro) */
 html section.tool{display:block;background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}
 html section.tool:hover,html section.tool:active{transform:none;box-shadow:none}
+/* 11/12/2026: anche <main class="tool"> (netto, checklist, confronto offerte, PAC). Con il clic fisico del trackpad
+   la pressione dura di più e tutta la pagina si rimpiccioliva (scale .97 delle schede della home): cursori e
+   pulsanti si spostavano sotto il dito e il clic finiva altrove. Con il "tocco per fare clic" non si vedeva. */
+html main.tool:hover,html main.tool:active{transform:none;box-shadow:none}
 html .tool-hero .pill{background:var(--red-soft);color:var(--red-ink);text-transform:none;letter-spacing:0;font-size:13.5px;font-weight:700}
 html .card-box,html .prompt-card,html .item,html .cta-box:not(.red),html .progress{background:var(--card);border-color:transparent;box-shadow:var(--shadow)}
 html .result{background:var(--red)}
