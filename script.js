@@ -3,7 +3,7 @@
    ============================================= */
 const T = {
   en: {
-    "legal.privacy":"Privacy","legal.terms":"Legal notice and terms","legal.withdraw":"Withdraw from a contract",
+    "legal.privacy":"Privacy","legal.terms":"Legal notice and terms","legal.withdraw":"Withdraw from a contract","legal.funding":"How this site is funded",
     "a11y.skip":"Skip to content",
     "chero.f1":"Countries lived in","chero.f2":"First job in Switzerland","chero.f3":"Languages","chero.bio":"Italian in Geneva · background in banking, data and AI · double degree between Italy and France",
     "chero.leap":"I made the move","chero.where":"Italian in Geneva · work and career in Switzerland","chero.gt":"Free guide","chero.gs":"16 pages · PDF (in Italian)",
@@ -277,7 +277,7 @@ const T = {
     "footer.cv":"CV →"
   },
   it: {
-    "legal.privacy":"Privacy","legal.terms":"Note legali e condizioni","legal.withdraw":"Recedi dal contratto",
+    "legal.privacy":"Privacy","legal.terms":"Note legali e condizioni","legal.withdraw":"Recedi dal contratto","legal.funding":"Come si finanzia il sito",
     "a11y.skip":"Salta al contenuto",
     "chero.f1":"Paesi in cui ho vissuto","chero.f2":"Primo lavoro in Svizzera","chero.f3":"Lingue","chero.bio":"Italiano a Ginevra · esperienza in banca, dati e AI · doppia laurea tra Italia e Francia",
     "chero.leap":"Ho fatto il salto","chero.where":"Italiano a Ginevra · lavoro e carriera in Svizzera","chero.gt":"Guida gratuita","chero.gs":"16 pagine · PDF",
@@ -747,12 +747,12 @@ if (navLinks && !navLinks.querySelector('.menu-extra')) {
   navLinks.appendChild(li);
 }
 
-/* Privacy, note legali e recesso in fondo a ogni pagina (01/10/2026; recesso dal 3/11/2026,
+/* Privacy, note legali, recesso e "Come si finanzia il sito" (dal 13/12/2026) in fondo a ogni pagina (01/10/2026; recesso dal 3/11/2026,
    funzione di recesso online chiesta dalla direttiva UE 2023/2673 dal 19/06/2026) */
 if (!document.querySelector('.legal-links')) {
   const ll = document.createElement('p');
   ll.className = 'legal-links';
-  ll.innerHTML = '<a href="/privacy" data-i18n="legal.privacy">Privacy</a> · <a href="/note-legali" data-i18n="legal.terms">Note legali e condizioni</a> · <a href="/negozio/recesso" data-i18n="legal.withdraw">Recedi dal contratto</a>';
+  ll.innerHTML = '<a href="/privacy" data-i18n="legal.privacy">Privacy</a> · <a href="/note-legali" data-i18n="legal.terms">Note legali e condizioni</a> · <a href="/negozio/recesso" data-i18n="legal.withdraw">Recedi dal contratto</a> · <a href="/come-si-finanzia" data-i18n="legal.funding">Come si finanzia il sito</a>';
   const footer = document.querySelector('.footer .footer-inner') || document.querySelector('footer');
   if (footer) footer.appendChild(ll);
   else (document.querySelector('main') || document.body).appendChild(ll);

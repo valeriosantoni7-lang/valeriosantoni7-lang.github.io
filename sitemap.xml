@@ -165,4 +165,10 @@
     <loc>https://valerioswiss.com/negozio/call</loc>
     <lastmod>2026-11-11</lastmod>
   </url>
+  <url>
+    <loc>https://valerioswiss.com/come-si-finanzia</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>
