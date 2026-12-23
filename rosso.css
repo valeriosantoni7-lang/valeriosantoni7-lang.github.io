@@ -1,0 +1,97 @@
+/* =============================================
+   ROSSO (23/12/2026): lo stile comune delle pagine con l'apertura rossa.
+   Colori, menu chiaro sopra il rosso (body.su-rosso), testate rosse, contatti sul rosso.
+   ============================================= */
+
+:root{--rs:#C81E28;--rs-scuro:#A3161F;--crema:#FFE9D2}
+[data-theme="dark"]{--rs:#A81821;--rs-scuro:#870F17}
+
+/* ---------- Menu sopra il rosso ---------- */
+.su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)){background:none;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;border-bottom-color:transparent}
+.su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)) .nav-logo{background:#fff;color:#A3161F;box-shadow:none}
+.su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)) .nav-icon,.su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)) .lang-toggle,.su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)) .theme-btn{background:rgba(70,0,5,.28);border-color:transparent}
+.su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)) .nav-icon svg{fill:#fff}
+.su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)) .lang-btn{color:#fff}
+.su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)) .lang-btn.active{background:#fff;color:#A3161F}
+.su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)) .theme-icon-moon{fill:#fff}
+.su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)) .hamburger:not(.open) span{background:#fff}
+@media(min-width:769px){
+  .su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)) .nav-links a{color:#fff}
+  .su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)) .nav-links a.active:not(.nav-cta)::after{background:#fff}
+  .su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)) .nav-links a:hover{background:rgba(70,0,5,.28);color:#fff}
+  .su-rosso .navbar:not(.scrolled):not(:has(.hamburger.open)) .nav-links .nav-cta{background:#fff;color:#A3161F!important;box-shadow:none}
+}
+
+/* ---------- Testate delle altre pagine ---------- */
+.su-rosso :is(.blog-hero,.hub-hero,.tool-hero,.shop-hero,.pd-hero,.article-hero,.ty-hero){background:var(--rs) url(assets/ch-ombra.svg) no-repeat calc(50% + 330px) 44%/860px auto;color:#fff}
+.su-rosso :is(.blog-hero,.hub-hero,.tool-hero,.shop-hero,.pd-hero,.article-hero,.ty-hero) h1{color:#fff;text-wrap:balance}
+.su-rosso :is(.blog-hero,.hub-hero,.tool-hero,.shop-hero,.pd-hero,.article-hero,.ty-hero) h1 em{color:var(--crema)!important;font-family:var(--serif);font-style:italic;font-weight:700}
+.su-rosso :is(.blog-hero,.hub-hero,.tool-hero,.shop-hero,.pd-hero,.article-hero,.ty-hero) :is(.article-subtitle,.article-meta,.pd-lead,.pd-rating,.pd-back),.su-rosso :is(.blog-hero,.hub-hero,.tool-hero,.shop-hero,.ty-hero)>p{color:#fff}
+.su-rosso .article-hero .article-meta .dot{width:auto;height:auto;border:0;background:none;color:var(--crema)}
+.su-rosso .tool-hero .pill{background:#fff;color:#A3161F}
+.su-rosso .tool-hero .privacy{background:rgba(70,0,5,.28);border-color:transparent;color:#fff}
+
+.su-rosso .ty-hero{padding-bottom:52px}
+.su-rosso .ty-hero :is(.ty-check,.pd-pill){background:#fff;color:#A3161F}
+
+/* La prima scheda sale sul rosso (main.tool prendeva per sbaglio il riquadro delle schede della home) */
+.su-rosso main.tool{display:block;background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}
+.su-rosso .tool-hero{padding-bottom:88px}
+.su-rosso .tool-hero+.tool{position:relative;margin-top:-62px}
+.su-rosso .shop-hero{padding-bottom:100px}
+.su-rosso .shop-hero+.shop-grid{position:relative;margin-top:-94px}
+.su-rosso .shop-card{background:var(--card);border-color:transparent;box-shadow:var(--shadow)}
+.su-rosso .article-hero{padding-bottom:92px}
+.su-rosso .article-body{padding-top:0}
+.su-rosso .article-body>.toc:first-child{position:relative;margin-top:-52px}
+.su-rosso .hub-hero{padding-bottom:52px}
+
+/* Blog: i filtri stanno sul rosso */
+.su-rosso .blog-hero{position:relative;padding-bottom:30px;background-image:none}
+.su-rosso .blog-hero::before{content:"";position:absolute;inset:0;background:url(assets/ch-ombra.svg) no-repeat calc(50% + 330px) 20%/860px auto;-webkit-mask-image:linear-gradient(#000 45%,transparent);mask-image:linear-gradient(#000 45%,transparent)}
+.su-rosso .blog-hero>*{position:relative}
+.su-rosso .cat-filter{position:relative;max-width:none;margin:-1px 0 0;padding:0 24px 44px;background:var(--rs)}
+.su-rosso .cat-pill{background:rgba(70,0,5,.28);border-color:transparent;color:#fff}
+.su-rosso .cat-pill[aria-pressed="true"],.su-rosso .cat-pill[aria-pressed="true"]:hover{background:#fff;border-color:#fff;color:#A3161F}
+.su-rosso .cat-pill:focus-visible{outline-color:#fff}
+
+/* Negozio: riquadro bianco con prezzo o modulo, copertina con il bordo bianco come in home */
+.su-rosso .pd-hero{padding-bottom:64px}
+.su-rosso .pd-rating .stars{color:#FFC93C}
+.su-rosso .pd-box{background:var(--card);border-color:transparent;color:var(--text);box-shadow:0 18px 44px rgba(60,0,4,.32)}
+.su-rosso .pd-hero .pd-cover{outline:5px solid #fff;box-shadow:0 24px 54px rgba(60,0,4,.45);transform:rotate(2deg)}
+
+@media(hover:hover) and (pointer:fine){
+  .su-rosso .cat-pill:not([aria-pressed="true"]):hover{background:rgba(70,0,5,.45);color:#fff}
+  .su-rosso .pd-back:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+}
+@media(max-width:768px){
+  html:not([data-theme="dark"]) .navbar.scrolled{background:var(--bg)}
+  .su-rosso :is(.blog-hero,.hub-hero,.tool-hero,.shop-hero,.pd-hero,.article-hero,.ty-hero){background-size:620px auto;background-position:calc(50% + 120px) 40%}
+  .su-rosso :is(.blog-hero,.hub-hero,.tool-hero,.shop-hero,.article-hero,.pd-hero){padding-top:calc(var(--nav-h) + 24px);padding-inline:20px}
+  .su-rosso .blog-hero::before{background-size:620px auto;background-position:calc(50% + 120px) 40%}
+  .su-rosso .cat-filter{padding:0 16px 30px}
+  .su-rosso .pd-hero .pd-cover{width:calc(100% - 26px);transform:rotate(1.5deg)}
+}
+
+/* ---------- Recensioni e contatti sul rosso ---------- */
+html #recensioni,html #contact.section-alt{background:var(--rs);border-top:0;color:#fff}
+html #recensioni::before,html #recensioni + .section::before{display:none}
+:is(#recensioni,#contact) :is(.section-title,.section-desc,.rv-score){color:#fff}
+:is(#recensioni,#contact) .section-title em{color:var(--crema);background-image:linear-gradient(rgba(255,255,255,.2),rgba(255,255,255,.2))}
+#recensioni .rv-score i{color:#FFC93C}
+#recensioni .rv-card{background:var(--card);border-color:transparent;box-shadow:0 14px 34px rgba(60,0,4,.24)}
+#recensioni .rv-marquee:focus-visible,#contact :focus-visible{outline-color:#fff}
+#contact .form-group label,#contact .form-privacy,#contact .form-note{color:#fff!important}
+#contact .form-group :is(input,textarea){border-color:transparent}
+#contact .form-group :is(input,textarea):focus{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.45)}
+#contact .btn-primary{justify-content:center;text-align:center}
+#contact .btn-primary,#contact .book-cta{background:#fff;color:#A3161F;box-shadow:0 10px 24px rgba(60,0,4,.24)}
+#contact .book-cta :is(.book-label,.book-val,.book-ico){color:#A3161F}
+@media(hover:hover) and (pointer:fine){#contact .btn-primary:hover{background:var(--crema);color:#A3161F}}
+
+/* Telefoni stretti: le tabelle degli articoli non escono più dallo schermo */
+@media(max-width:389px){.su-rosso .article-body :is(th,td){padding-inline:8px;font-size:.82rem;overflow-wrap:anywhere;hyphens:auto}}
+.su-rosso .article-body code{overflow-wrap:anywhere}
+/* Passando il mouse la scheda resta piena: quella trasparente lasciava vedere il rosso */
+.su-rosso a.shop-card:hover{background:var(--card)}

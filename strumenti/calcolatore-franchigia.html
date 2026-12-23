@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="it" data-default-lang="it" data-theme="light" data-title-en="Swiss health insurance deductible calculator | Valerio Santoni">
+<head>
+  <meta charset="UTF-8"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://assets.mailerlite.com https://cloudflareinsights.com https://formsubmit.co; form-action 'self' https://formsubmit.co; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'"/>
+  <script>/* lingua prima del primo disegno: niente lampo di italiano per chi ha scelto EN */try{var l=localStorage.getItem("lang");document.documentElement.dataset.lang=l==="en"?"en":"it";if(l==="en")document.documentElement.lang="en"}catch(e){}</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+
+  <title>Calcolatore franchigia cassa malati Svizzera, gratis</title>
+  <meta name="description" content="Quale franchigia ti conviene? Inserisci i premi e le spese mediche previste: vedi il costo annuo di ogni opzione e il punto di pareggio. Gratis, senza registrazione."/>
+  <meta name="author" content="Valerio Santoni"/>
+  <meta name="keywords" content="franchigia cassa malati, quale franchigia scegliere, calcolatore franchigia svizzera, premi cassa malati, cambiare cassa malati, assicurazione malattia svizzera"/>
+
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://valerioswiss.com/strumenti/calcolatore-franchigia"/>
+  <meta property="og:title" content="Calcolatore della franchigia della cassa malati"/>
+  <meta property="og:description" content="Quale franchigia conviene davvero, in base ai tuoi premi e alle spese che prevedi. Gratis, nel tuo browser."/>
+  <meta property="og:image" content="https://valerioswiss.com/assets/og-image.png?v=2"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:locale" content="it_IT"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:image" content="https://valerioswiss.com/assets/og-image.png?v=2"/>
+
+  <link rel="canonical" href="https://valerioswiss.com/strumenti/calcolatore-franchigia"/>
+  <meta name="robots" content="index, follow, max-image-preview:large"/>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg"/>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Calcolatore della franchigia della cassa malati",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "url": "https://valerioswiss.com/strumenti/calcolatore-franchigia",
+        "description": "Calcolatore gratuito che confronta il costo annuo delle franchigie della cassa malati svizzera in base ai premi e alle spese mediche previste.",
+        "inLanguage": "it",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF"},
+        "author": {"@type": "Person", "name": "Valerio Santoni", "url": "https://valerioswiss.com/"}
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type":"Question","name":"Quale franchigia conviene in Svizzera?","acceptedAnswer":{"@type":"Answer","text":"Dipende da quanto spendi in cure durante l'anno. Se le spese sono basse conviene la franchigia massima, perché il premio è più basso; se prevedi spese importanti conviene la franchigia minima. Il punto di pareggio si calcola confrontando il premio annuo più la franchigia più il 10% di partecipazione, che per gli adulti si ferma a 700 franchi all'anno."}},
+          {"@type":"Question","name":"Entro quando si può cambiare cassa malati?","acceptedAnswer":{"@type":"Answer","text":"La disdetta dell'assicurazione di base per la fine dell'anno deve arrivare alla cassa entro il 30 novembre. Entro la stessa data va chiesta una franchigia più bassa; per una franchigia più alta c'è tempo fino al 31 dicembre, ma l'UFSP consiglia di avvisare la cassa per scritto entro metà dicembre."}},
+          {"@type":"Question","name":"Come funziona la partecipazione del 10%?","acceptedAnswer":{"@type":"Answer","text":"Superata la franchigia, paghi il 10% delle spese successive fino a un massimo di 700 franchi all'anno per gli adulti. Oltre quel tetto le cure coperte dall'assicurazione di base sono a carico della cassa."}}
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preload" href="/assets/fonts/Inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/assets/fonts/PlayfairDisplay-italic-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css"/>
+  <link rel="stylesheet" href="../style.css?v=41"/>
+  <link rel="stylesheet" href="/rosso.css?v=1"/>
+
+  <style>
+    .tool-hero{padding:calc(var(--nav-h) + 56px) 24px 34px;background:linear-gradient(180deg,var(--bg2),var(--bg));text-align:center}
+    .tool-hero .pill{display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:700;letter-spacing:2px;
+      text-transform:uppercase;padding:7px 16px;border-radius:999px;margin-bottom:18px}
+    .tool-hero h1{font-size:clamp(29px,5vw,48px);font-weight:800;line-height:1.08;letter-spacing:-.02em;max-width:820px;margin:0 auto 16px}
+    .tool-hero h1 em{color:var(--red);font-style:italic}
+    .tool-hero p{font-size:clamp(15px,2vw,18px);color:var(--text2);max-width:640px;margin:0 auto;line-height:1.55}
+    .privacy{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:13px;color:var(--text3);
+      background:var(--surface);border:1px solid var(--border);padding:8px 14px;border-radius:999px}
+
+    .tool{max-width:900px;margin:0 auto;padding:10px 24px 70px}
+    .card-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:26px;margin-bottom:22px}
+    .card-box h2{font-size:18px;font-weight:700;margin:0 0 4px}
+    .card-box .sub{font-size:14px;color:var(--text3);margin-bottom:18px;line-height:1.5}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .field{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}
+    .field label{font-size:13px;font-weight:600;color:var(--text2)}
+    input[type=number],input[type=range]{font-family:var(--font);font-size:15px;color:var(--text);background:var(--bg);
+      border:1px solid var(--border);border-radius:12px;padding:12px 14px;width:100%}
+    input[type=range]{padding:0;accent-color:var(--red);border:none;background:transparent}
+    input:focus{outline:none;border-color:var(--red)}
+    .more{margin-top:6px}
+    .more summary{cursor:pointer;font-size:14px;color:var(--red);font-weight:600;list-style:none}
+    .more summary::-webkit-details-marker{display:none}
+    .more[open] summary{margin-bottom:14px}
+    .spesa-val{font-size:26px;font-weight:800;color:var(--red);line-height:1}
+    .spesa-row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+    .spesa-row span{font-size:13px;color:var(--text3)}
+    .quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+    .quick button{background:var(--surface-h);border:1px solid var(--border);color:var(--text2);font-family:var(--font);
+      font-size:13px;padding:7px 14px;border-radius:999px;cursor:pointer}
+    .quick button:hover{border-color:var(--red);color:var(--red)}
+
+    .result{background:linear-gradient(135deg,var(--red),var(--red-d));color:#fff;border-radius:var(--r-lg);padding:28px;margin-bottom:22px}
+    .result .lead{font-size:15px;font-weight:700;color:#fff}
+    .result .big{font-size:clamp(28px,5vw,40px);font-weight:800;line-height:1.15;margin:8px 0 10px}
+    .result .det{font-size:16px;line-height:1.6;color:rgba(255,255,255,.94)}
+    .result .det b{color:#fff}
+
+    table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+    table.cmp th,table.cmp td{padding:11px 12px;border-bottom:1px solid var(--border);text-align:right}
+    table.cmp th:first-child,table.cmp td:first-child{text-align:left}
+    table.cmp th{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--text3);font-weight:600}
+    table.cmp tr.best td{background:rgba(22,163,74,.10);font-weight:700}
+    table.cmp tr.best td:first-child:before{content:"✓ ";color:#16A34A}
+    .chart-wrap{overflow-x:auto}
+    svg.chart{width:100%;height:auto;display:block}
+    .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--text2);margin-top:10px}
+    .legend i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+    .note-box{background:var(--surface);border-left:4px solid var(--red);border-radius:0 12px 12px 0;padding:18px 22px;margin:24px 0;font-size:15px;line-height:1.6;color:var(--text2)}
+    .note-box b{color:var(--text)}
+    .note-box a{color:var(--text);text-decoration:underline;text-underline-offset:2px}
+    .cta-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:28px;margin-top:26px}
+    .cta-box h3{font-size:20px;margin:0 0 10px}
+    .cta-box p{color:var(--text2);margin:0 0 16px;line-height:1.55}
+    .cta-box a{display:inline-block;background:var(--red);color:#fff;padding:11px 24px;border-radius:999px;font-weight:600;text-decoration:none;margin-right:10px}
+    .cta-box.near{padding:20px 24px;margin:0 0 22px}
+    .cta-box.near h3{font-size:17px;margin:0 0 6px}
+    .cta-box.near p{margin:0 0 12px}
+    .foot-note{font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:18px;margin-top:34px;line-height:1.6}
+    .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+    @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+    @media(max-width:480px){table.cmp{font-size:13.5px}table.cmp th,table.cmp td{padding:10px 6px}table.cmp th{font-size:10.5px;letter-spacing:.4px}}
+  </style>
+</head>
+<body class="su-rosso">
+
+<nav class="navbar navbar--solid" id="navbar">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">VS</a>
+    <button class="hamburger" id="hamburger" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/" class="nav-home" data-i18n="cnav.home">Home</a></li>
+      <li><a href="/#services" data-i18n="nav.services">Servizi</a></li>
+      <li><a href="/#chi-sono" data-i18n="cnav.about">Chi sono</a></li>
+      <li><a href="../blog/" data-i18n="nav.blog">Blog</a></li>
+      <li><a href="/#faq" data-i18n="cnav.faq">FAQ</a></li>
+      <li><a href="./" class="active" data-i18n="cnav.tools">Strumenti</a></li>
+      <li><a href="/cv" data-i18n="cnav.cv">CV</a></li>
+      <li><a href="/#contact" class="nav-cta" data-i18n="nav.contact">Contatti</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <!-- Social icons -->
+      <div class="nav-social">
+        <a href="https://www.linkedin.com/in/valeriosantoni" target="_blank" rel="noopener" class="nav-icon" title="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/valerio.swiss/" target="_blank" rel="noopener" class="nav-icon" title="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@valerio.swiss" target="_blank" rel="noopener" class="nav-icon" title="TikTok">
+          <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.84 4.84 0 01-1.01-.07z"/></svg>
+        </a>
+      </div>
+      <!-- Language toggle -->
+      <div class="lang-toggle">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')" aria-label="Switch to English">EN</button>
+        <button class="lang-btn" id="btn-it" onclick="setLang('it')" aria-label="Passa all'italiano">IT</button>
+      </div>
+      <!-- Theme toggle -->
+      <button class="theme-btn" id="theme-btn" onclick="toggleTheme()" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="#F59E0B"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0-5a1 1 0 011 1v1a1 1 0 01-2 0V3a1 1 0 011-1zm0 18a1 1 0 011 1v1a1 1 0 01-2 0v-1a1 1 0 011-1zM5.64 5.64a1 1 0 011.41 0l.71.71a1 1 0 01-1.41 1.41l-.71-.71a1 1 0 010-1.41zm12.02 12.02a1 1 0 011.41 0l.71.71a1 1 0 01-1.41 1.41l-.71-.71a1 1 0 010-1.41zM2 12a1 1 0 011-1h1a1 1 0 010 2H3a1 1 0 01-1-1zm18 0a1 1 0 011-1h1a1 1 0 010 2h-1a1 1 0 01-1-1zM5.64 18.36a1 1 0 010-1.41l.71-.71a1 1 0 011.41 1.41l-.71.71a1 1 0 01-1.41 0zm12.02-12.02a1 1 0 010-1.41l.71-.71a1 1 0 011.41 1.41l-.71.71a1 1 0 01-1.41 0z"/></svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M21.64 13a1 1 0 00-1.05-.14 8.05 8.05 0 01-3.37.73A8.15 8.15 0 019.08 5.49a8.59 8.59 0 01.25-2 1 1 0 00-1.28-1.18A10 10 0 1021.78 14.05a1 1 0 00-.14-1.05z"/></svg>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+<header class="tool-hero">
+  <span class="pill" data-en="Free tool">Strumento gratuito</span>
+  <h1 data-en-html="Which &lt;em&gt;deductible&lt;/em&gt; really pays off">Quale <em>franchigia</em> ti conviene davvero</h1>
+  <p data-en="Enter your health insurance premiums and the medical costs you expect: see the total cost of each deductible and the point where switching pays off.">Inserisci i premi della tua cassa malati e le spese mediche che prevedi: vedi il costo totale di ogni franchigia e il punto in cui conviene cambiare.</p>
+  <div class="privacy" data-en="Everything stays in your browser: no data sent, no sign-up.">Tutto nel tuo browser: nessun dato inviato, nessuna registrazione.</div>
+</header>
+
+<section class="tool">
+
+  <div class="card-box">
+    <h2 data-en="1 · Your monthly premiums">1 · I tuoi premi mensili</h2>
+    <p class="sub" data-en-html="You can find them on the official site &lt;b&gt;priminfo.admin.ch&lt;/b&gt; or in your insurer&#x27;s quote: look for the premium for your age, your municipality and the model you chose.">Li trovi sul sito ufficiale <b>priminfo.admin.ch</b> o sul preventivo della tua cassa: cerca il premio per la tua età, il tuo Comune e il modello che hai scelto.</p>
+    <div class="grid2">
+      <div class="field">
+        <label for="p300" data-en="Monthly premium with a CHF 300 deductible">Premio mensile con franchigia 300 CHF</label>
+        <input type="number" id="p300" value="420" min="0" step="1"/>
+      </div>
+      <div class="field">
+        <label for="p2500" data-en="Monthly premium with a CHF 2,500 deductible">Premio mensile con franchigia 2500 CHF</label>
+        <input type="number" id="p2500" value="330" min="0" step="1"/>
+      </div>
+    </div>
+
+    <details class="more">
+      <summary data-en="Add the intermediate deductibles too (optional)">Aggiungi anche le franchigie intermedie (facoltativo)</summary>
+      <div class="grid2">
+        <div class="field"><label for="p500" data-en="Premium with a 500 deductible">Premio con franchigia 500</label><input type="number" id="p500" min="0" step="1" placeholder="lascia vuoto per ignorarla" data-en-placeholder="leave empty to skip"/></div>
+        <div class="field"><label for="p1000" data-en="Premium with a 1,000 deductible">Premio con franchigia 1000</label><input type="number" id="p1000" min="0" step="1" placeholder="lascia vuoto per ignorarla" data-en-placeholder="leave empty to skip"/></div>
+        <div class="field"><label for="p1500" data-en="Premium with a 1,500 deductible">Premio con franchigia 1500</label><input type="number" id="p1500" min="0" step="1" placeholder="lascia vuoto per ignorarla" data-en-placeholder="leave empty to skip"/></div>
+        <div class="field"><label for="p2000" data-en="Premium with a 2,000 deductible">Premio con franchigia 2000</label><input type="number" id="p2000" min="0" step="1" placeholder="lascia vuoto per ignorarla" data-en-placeholder="leave empty to skip"/></div>
+      </div>
+    </details>
+  </div>
+
+  <div class="card-box">
+    <h2 data-en="2 · How much you expect to spend on healthcare this year">2 · Quanto prevedi di spendere in cure quest'anno</h2>
+    <p class="sub" data-en="Doctor visits, medicines, physiotherapy, tests: the total of your bills, before anything your insurer reimburses.">Visite, farmaci, fisioterapia, esami: la somma delle fatture, prima di quello che rimborsa la cassa.</p>
+    <div class="spesa-row"><span class="spesa-val" id="spesaLbl">600 CHF</span><span data-en="drag to change">trascina per cambiare</span></div>
+    <input type="range" id="spesa" min="0" max="10000" step="100" value="600" aria-label="Spesa per le cure in un anno, in CHF" data-en-aria="Healthcare spending in a year, in CHF" aria-describedby="spesaLbl"/>
+    <div class="quick">
+      <button data-v="0" data-en="Almost nothing">Quasi nulla</button>
+      <button data-v="600" data-en="A few visits">Qualche visita</button>
+      <button data-v="1500" data-en="Regular treatment">Cure regolari</button>
+      <button data-v="3000" data-en="A heavy year">Anno pesante</button>
+      <button data-v="6000" data-en="Surgery">Intervento</button>
+    </div>
+  </div>
+
+  <div class="result" id="res">
+    <div class="lead" data-en="Result">Risultato</div>
+    <div class="big" id="resBig">—</div>
+    <div class="det" id="resDet"></div>
+  </div>
+
+  <div class="l-it cta-box near">
+    <h3>La tua prima cassa malati in Svizzera?</h3>
+    <p>Nella guida gratuita c'è la checklist del primo mese: Comune, permesso, cassa malati entro 3 mesi e conto in banca.</p>
+    <a href="/negozio/guida">Scarica la guida gratuita</a>
+  </div>
+
+  <div class="cta-box near l-en" lang="en">
+    <h3>Your first health insurance in Switzerland?</h3>
+    <p>The free guide (in Italian) has the first-month checklist: municipality, permit, health insurance within 3 months and a bank account.</p>
+    <a href="/negozio/guida">Download the free guide</a>
+  </div>
+
+  <div class="card-box">
+    <h2 data-en="The full comparison">Il confronto completo</h2>
+    <p class="sub" data-en="Total cost over a year: premiums plus what you pay out of pocket.">Costo totale in un anno: premi più quello che paghi di tasca tua.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Confronto dei costi per franchigia" data-en-aria="Cost comparison by deductible"><table class="cmp" id="tab">
+      <thead><tr><th data-en="Deductible">Franchigia</th><th data-en="Premiums/year">Premi/anno</th><th data-en="Out of pocket">Di tasca tua</th><th data-en="Total">Totale</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </div>
+
+  <div class="card-box">
+    <h2 data-en="How it changes as your costs change">Come cambia al variare delle spese</h2>
+    <p class="sub" data-en="Where the lines cross, the cheapest deductible changes.">Dove le linee si incrociano, cambia la franchigia più conveniente.</p>
+    <div class="chart-wrap"><svg class="chart" id="chart" viewBox="0 0 720 340" role="img" aria-label="Costo annuo per franchigia al variare delle spese mediche" data-en-aria="Annual cost per deductible as medical costs change"></svg></div>
+    <div class="legend" id="legend"></div>
+  </div>
+
+  <div class="l-it note-box">
+    <b>Come funziona il conto.</b> Paghi i premi tutti i mesi, poi le prime spese mediche fino alla franchigia. Superata la franchigia paghi il <b>10% del resto</b>, fino a un massimo di <b>700 CHF all'anno</b> per gli adulti. Da lì in poi paga la cassa.<br/><br/>
+    <b>Attenzione alle scadenze.</b> <span id="scadenza-it">Per cambiare cassa o passare a una franchigia <b>più bassa</b> per l'anno successivo, la richiesta scritta deve arrivare alla cassa <b>entro il 30 novembre</b>. Per una franchigia <b>più alta</b> c'è tempo fino al <b>31 dicembre</b>, ma l'UFSP consiglia di avvisare la cassa per scritto entro metà dicembre</span> (<a href="https://www.bag.admin.ch/it/assicurazione-malattie-premi-e-partecipazione-ai-costi" target="_blank" rel="noopener">UFSP</a> · <a href="https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/it#art_7" target="_blank" rel="noopener">LAMal art. 7</a> · <a href="https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/it#art_94" target="_blank" rel="noopener">OAMal art. 94</a>).<br/><br/>
+    <b>Nel 2027.</b> Le regole non cambiano: franchigia minima di 300 CHF, 10% di partecipazione e massimo di 700 CHF all'anno. Il premio medio degli adulti sale a <b>487,60 CHF al mese</b> (+4,9%, <a href="https://www.admin.ch/it/newnsb/BfuGvedj0OOX" target="_blank" rel="noopener">comunicato del 29/9/2026</a>); gli aumenti del tuo Cantone sono nell'articolo sui <a href="/blog/premi-cassa-malati-2027">premi 2027</a>. L'aumento della franchigia minima a 400 CHF è solo una proposta in consultazione e non vale per il 2027.<br/><br/>
+    <b>Cosa non è incluso.</b> Il contributo giornaliero in caso di ricovero, le assicurazioni complementari e le franchigie ridotte per bambini e ragazzi.
+  </div>
+
+  <div class="note-box l-en" lang="en">
+    <b>How the maths works.</b> You pay the premiums every month, then your first medical costs up to the deductible. Above the deductible you pay <b>10% of the rest</b>, up to a maximum of <b>CHF 700 a year</b> for adults. After that, the insurer pays.<br/><br/>
+    <b>Mind the deadlines.</b> <span id="scadenza-en">To change insurer or move to a <b>lower</b> deductible for the following year, your written request must reach the insurer <b>by 30 November</b>. For a <b>higher</b> deductible you have until <b>31 December</b>, but the FOPH recommends telling your insurer in writing by mid-December</span> (<a href="https://www.bag.admin.ch/it/assicurazione-malattie-premi-e-partecipazione-ai-costi" target="_blank" rel="noopener">FOPH</a> · <a href="https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/it#art_7" target="_blank" rel="noopener">KVG/LAMal art. 7</a> · <a href="https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/it#art_94" target="_blank" rel="noopener">KVV/OAMal art. 94</a>).<br/><br/>
+    <b>In 2027.</b> The rules do not change: minimum deductible CHF 300, 10% cost share and a maximum of CHF 700 a year. The average adult premium rises to <b>CHF 487.60 a month</b> (+4.9%, <a href="https://www.admin.ch/it/newnsb/BfuGvedj0OOX" target="_blank" rel="noopener">press release of 29/9/2026</a>); the increases in your canton are in the article on <a href="/blog/premi-cassa-malati-2027">2027 premiums</a>. Raising the minimum deductible to CHF 400 is only a proposal under consultation and does not apply in 2027.<br/><br/>
+    <b>What is not included.</b> The daily contribution for hospital stays, supplementary insurance and the lower deductibles for children and young people.
+  </div>
+
+  <div class="l-it cta-box">
+    <h3>È la tua prima cassa malati in Svizzera?</h3>
+    <p>Nella guida gratuita trovi la checklist del primo mese: annuncio al Comune, permesso, cassa malati entro 3 mesi e conto in banca. Sedici pagine, senza giri di parole.</p>
+    <a href="/negozio/guida">Scarica la guida gratuita</a>
+  </div>
+
+  <div class="cta-box l-en" lang="en">
+    <h3>Is this your first health insurance in Switzerland?</h3>
+    <p>The free guide (in Italian) has the first-month checklist: registering with your municipality, your permit, health insurance within 3 months and a bank account. Sixteen pages, straight to the point.</p>
+    <a href="/negozio/guida">Download the free guide</a>
+  </div>
+
+  <p class="l-it foot-note">Questo strumento fa una stima con i dati che inserisci tu e non è consulenza assicurativa. I premi ufficiali si consultano su priminfo.admin.ch. Le opinioni sono personali e non rappresentano quelle del mio datore di lavoro.</p>
+
+  <p class="foot-note l-en" lang="en">This tool gives an estimate based on the data you enter and is not insurance advice. Official premiums are listed on priminfo.admin.ch. Opinions are my own and do not represent those of my employer.</p>
+</section>
+
+<script>
+(function(){
+  const $ = id => document.getElementById(id);
+  const FR = [[300,'p300'],[500,'p500'],[1000,'p1000'],[1500,'p1500'],[2000,'p2000'],[2500,'p2500']];
+  const COL = {300:'#C81E28',500:'#E8722C',1000:'#B8956A',1500:'#2FA38A',2000:'#3C86E8',2500:'#8A8178'};
+  const MAX_QUOTA = 700, QUOTA = 0.10;
+  // Lingua scelta sul sito (html data-lang): testi e numeri all'italiana o all'inglese
+  const EN = () => document.documentElement.dataset.lang === 'en';
+  const L = (it, en) => EN() ? en : it;
+  const fmt = n => Math.round(n).toLocaleString(EN() ? 'en-US' : 'it-IT', {useGrouping: 'always'});
+  const chf = n => fmt(n) + ' CHF';
+
+  function opzioni(){
+    return FR.map(([f,id]) => {
+      const v = parseFloat(($(id).value || '').replace(',','.'));
+      return (isFinite(v) && v > 0) ? {f, premio: v} : null;
+    }).filter(Boolean);
+  }
+  function costo(o, spese){
+    const propria = Math.min(spese, o.f) + Math.min(Math.max(spese - o.f, 0) * QUOTA, MAX_QUOTA);
+    return {premi: o.premio * 12, propria, tot: o.premio * 12 + propria};
+  }
+
+  function render(){
+    const ops = opzioni();
+    const spese = +$('spesa').value;
+    $('spesaLbl').textContent = chf(spese);
+    if (ops.length < 2){
+      $('resBig').textContent = L('Inserisci almeno due premi', 'Enter at least two premiums');
+      $('resDet').textContent = L('Servono i premi di almeno due franchigie per confrontarle.', 'You need the premiums for at least two deductibles to compare them.');
+      return;
+    }
+    const righe = ops.map(o => ({...o, ...costo(o, spese)})).sort((a,b) => a.tot - b.tot);
+    const best = righe[0], worst = righe[righe.length-1];
+
+    $('resBig').textContent = L('Franchigia ' + best.f + ': ' + chf(best.tot) + ' all\'anno', 'Deductible ' + fmt(best.f) + ': ' + chf(best.tot) + ' a year');
+    $('resDet').innerHTML = L('Con ' + chf(spese) + ' di spese mediche è l\'opzione più conveniente. ' +
+      'Rispetto alla peggiore (franchigia ' + worst.f + ') risparmi <b>' + chf(worst.tot - best.tot) + '</b> in un anno.',
+      'With ' + chf(spese) + ' of medical costs this is the cheapest option. ' +
+      'Compared with the worst one (deductible ' + fmt(worst.f) + ') you save <b>' + chf(worst.tot - best.tot) + '</b> a year.') +
+      pareggio(ops);
+
+    const tb = $('tab').querySelector('tbody'); tb.innerHTML = '';
+    righe.slice().sort((a,b) => a.f - b.f).forEach(r => {
+      const tr = document.createElement('tr');
+      if (r.f === best.f) tr.className = 'best';
+      tr.innerHTML = '<td>' + fmt(r.f) + ' CHF</td><td>' + chf(r.premi) + '</td><td>' + chf(r.propria) + '</td><td>' + chf(r.tot) + '</td>';
+      tb.appendChild(tr);
+    });
+    chart(ops, spese);
+  }
+
+  function pareggio(ops){
+    const bassa = ops.reduce((a,b) => a.f < b.f ? a : b);
+    const alta  = ops.reduce((a,b) => a.f > b.f ? a : b);
+    if (bassa.f === alta.f) return '';
+    let cross = null;
+    for (let s = 0; s <= 12000; s += 25){
+      const d = costo(alta, s).tot - costo(bassa, s).tot;
+      if (d >= 0){ cross = s; break; }
+    }
+    if (cross === null) return L(' Con questi premi la franchigia ' + alta.f + ' conviene sempre.', ' With these premiums the ' + fmt(alta.f) + ' deductible always pays off.');
+    if (cross === 0) return L(' Con questi premi la franchigia ' + bassa.f + ' conviene sempre.', ' With these premiums the ' + fmt(bassa.f) + ' deductible always pays off.');
+    return L(' Il punto di pareggio tra ' + bassa.f + ' e ' + alta.f + ' è intorno a <b>' + chf(cross) +
+           '</b> di spese: sotto conviene la ' + alta.f + ', sopra la ' + bassa.f + '.',
+           ' The break-even point between ' + fmt(bassa.f) + ' and ' + fmt(alta.f) + ' is around <b>' + chf(cross) +
+           '</b> of costs: below it the ' + fmt(alta.f) + ' deductible is cheaper, above it the ' + fmt(bassa.f) + '.');
+  }
+
+  function chart(ops, spese){
+    const W = 720, H = 340, mL = 62, mR = 14, mT = 16, mB = 34;
+    const maxX = 10000;
+    const maxY = Math.max(...ops.map(o => costo(o, maxX).tot)) * 1.05;
+    const x = v => mL + (v / maxX) * (W - mL - mR);
+    const y = v => H - mB - (v / maxY) * (H - mT - mB);
+    let g = '';
+    for (let i = 0; i <= 5; i++){
+      const val = maxY * i / 5, yy = y(val);
+      g += '<line x1="'+mL+'" y1="'+yy+'" x2="'+(W-mR)+'" y2="'+yy+'" stroke="currentColor" stroke-opacity=".12"/>' +
+           '<text x="'+(mL-8)+'" y="'+(yy+4)+'" text-anchor="end" font-size="11" fill="currentColor" fill-opacity=".55">'+Math.round(val/1000)+'k</text>';
+    }
+    for (let v = 0; v <= maxX; v += 2500){
+      g += '<text x="'+x(v)+'" y="'+(H-12)+'" text-anchor="middle" font-size="11" fill="currentColor" fill-opacity=".55">'+(v/1000)+'k</text>';
+    }
+    ops.forEach(o => {
+      let d = '';
+      for (let s = 0; s <= maxX; s += 100){ d += (s === 0 ? 'M' : 'L') + x(s).toFixed(1) + ' ' + y(costo(o, s).tot).toFixed(1); }
+      g += '<path d="'+d+'" fill="none" stroke="'+COL[o.f]+'" stroke-width="2.6" stroke-linejoin="round"/>';
+    });
+    g += '<line x1="'+x(spese)+'" y1="'+mT+'" x2="'+x(spese)+'" y2="'+(H-mB)+'" stroke="currentColor" stroke-opacity=".45" stroke-dasharray="5 5"/>';
+    g += '<text x="'+x(spese)+'" y="'+(mT+12)+'" text-anchor="middle" font-size="11" fill="currentColor" fill-opacity=".7">' + L('le tue spese', 'your costs') + '</text>';
+    $('chart').innerHTML = g;
+    $('legend').innerHTML = ops.map(o => '<span><i style="background:'+COL[o.f]+'"></i>' + L('Franchigia ', 'Deductible ') + fmt(o.f) + '</span>').join('');
+  }
+
+  ['p300','p500','p1000','p1500','p2000','p2500','spesa'].forEach(id => {
+    $(id).addEventListener('input', render);
+  });
+  document.querySelectorAll('.quick button').forEach(b => b.addEventListener('click', () => {
+    $('spesa').value = b.dataset.v; render();
+  }));
+  // Cambio di lingua: riscrive i testi generati qui
+  document.addEventListener('langchange', render);
+  render();
+})();
+</script>
+<script>
+/* Scadenze della cassa malati secondo la data di oggi (senza JavaScript resta la frase fissa) */
+(function(){
+  /* Fonti (link nella nota): UFSP; LAMal art. 7 cpv. 1 e 2 (cambio a fine semestre con 3 mesi di preavviso;
+     disdetta per fine anno entro il 30 novembre dopo la notifica dei premi); OAMal art. 94 e art. 100 cpv. 3
+     (franchigie opzionali e modelli alternativi: cambio solo per la fine dell'anno). Franchigia più alta:
+     vale dal 1° gennaio, quindi l'ultimo giorno è il 31 dicembre; l'UFSP consiglia di avvisare entro metà dicembre. */
+  function scadenza(oggi){
+    const y = oggi.getFullYear(), m = oggi.getMonth(), d = oggi.getDate(), y1 = y + 1;
+    const giorni = Math.round((Date.UTC(y, 10, 30) - Date.UTC(y, m, d)) / 864e5);
+    const altaIt = 'Per una franchigia <b>più alta</b> c\'è tempo fino al <b>31 dicembre</b>, ma l\'UFSP consiglia di avvisare la cassa per scritto entro metà dicembre';
+    const altaEn = 'For a <b>higher</b> deductible you have until <b>31 December</b>, but the FOPH recommends telling your insurer in writing by mid-December';
+    if (m >= 9 && giorni > 0) return {
+      it: (giorni === 1 ? 'Manca <b>1 giorno</b>' : 'Mancano <b>' + giorni + ' giorni</b>') + ' al 30 novembre. Per cambiare cassa o passare a una franchigia <b>più bassa</b> dal 1° gennaio ' + y1 + ', la richiesta scritta deve arrivare alla cassa <b>entro il 30 novembre</b> (non basta spedirla quel giorno). ' + altaIt,
+      en: '<b>' + giorni + (giorni === 1 ? ' day' : ' days') + ' left</b> until 30 November. To change insurer or move to a <b>lower</b> deductible from 1 January ' + y1 + ', your written request must reach the insurer <b>by 30 November</b> (posting it that day is not enough). ' + altaEn
+    };
+    if (giorni === 0) return {
+      it: '<b>Oggi è l\'ultimo giorno</b> per cambiare cassa o passare a una franchigia <b>più bassa</b> dal 1° gennaio ' + y1 + ': la richiesta scritta deve arrivare alla cassa oggi. ' + altaIt,
+      en: '<b>Today is the last day</b> to change insurer or move to a <b>lower</b> deductible from 1 January ' + y1 + ': your written request must reach the insurer today. ' + altaEn
+    };
+    if (m === 11) {
+      const passatoIt = 'La scadenza del 30 novembre è passata: dal 1° gennaio ' + y1 + ' non puoi più cambiare cassa né passare a una franchigia <b>più bassa</b>. ';
+      const passatoEn = 'The 30 November deadline has passed: from 1 January ' + y1 + ' you can no longer change insurer or move to a <b>lower</b> deductible. ';
+      if (d === 31) return {
+        it: passatoIt + '<b>Oggi è l\'ultimo giorno</b> per passare a una franchigia <b>più alta</b> dal 1° gennaio: scrivi subito alla cassa e chiedi una conferma',
+        en: passatoEn + '<b>Today is the last day</b> to move to a <b>higher</b> deductible from 1 January: write to your insurer now and ask for a confirmation'
+      };
+      if (d > 15) return {
+        it: passatoIt + 'Puoi ancora passare a una franchigia <b>più alta</b> fino al <b>31 dicembre</b>: la metà di dicembre consigliata dall\'UFSP è passata, quindi scrivi subito alla cassa e chiedi una conferma',
+        en: passatoEn + 'You can still move to a <b>higher</b> deductible until <b>31 December</b>: the mid-December date recommended by the FOPH has passed, so write to your insurer now and ask for a confirmation'
+      };
+      return {
+        it: passatoIt + 'Puoi ancora passare a una franchigia <b>più alta</b>: scrivi alla cassa il prima possibile. L\'ultimo giorno è il <b>31 dicembre</b>, ma l\'UFSP consiglia di farlo entro metà dicembre',
+        en: passatoEn + 'You can still move to a <b>higher</b> deductible: write to your insurer as soon as possible. The last day is <b>31 December</b>, but the FOPH recommends doing it by mid-December'
+      };
+    }
+    if (m <= 2) return {
+      it: 'Con la franchigia di 300 CHF e il modello standard la prossima scadenza è il <b>31 marzo</b>: se la disdetta arriva alla cassa entro quel giorno, puoi cambiare cassa dal 1° luglio. Per cambiare cassa o passare a una franchigia <b>più bassa</b> dal 1° gennaio ' + y1 + ', la richiesta scritta deve arrivare alla cassa entro il <b>30 novembre ' + y + '</b>. ' + altaIt,
+      en: 'With the CHF 300 deductible and the standard model the next deadline is <b>31 March</b>: if your notice reaches the insurer by then, you can change insurer from 1 July. To change insurer or move to a <b>lower</b> deductible from 1 January ' + y1 + ', your written request must reach the insurer by <b>30 November ' + y + '</b>. ' + altaEn
+    };
+    return {
+      it: 'La prossima scadenza è il <b>30 novembre ' + y + '</b>: entro quel giorno deve arrivare alla cassa la richiesta scritta per cambiare cassa o passare a una franchigia <b>più bassa</b> dal 1° gennaio ' + y1 + '. ' + altaIt,
+      en: 'The next deadline is <b>30 November ' + y + '</b>: by then your written request to change insurer or move to a <b>lower</b> deductible from 1 January ' + y1 + ' must reach the insurer. ' + altaEn
+    };
+  }
+  const s = scadenza(new Date());
+  const it = document.getElementById('scadenza-it'), en = document.getElementById('scadenza-en');
+  if (it) it.innerHTML = s.it;
+  if (en) en.innerHTML = s.en;
+})();
+</script>
+<script src="../script.js?v=59"></script>
+<!-- Statistiche senza cookie (Cloudflare Web Analytics, dal 26/10/2026; vedi /privacy) -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "af2e90f55a5d426983c303538f4f463f"}'></script>
+</body>
+</html>
