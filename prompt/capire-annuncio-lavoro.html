@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="it" data-default-lang="it" data-theme="light" data-title-en="Prompt to read a job ad: real requirements and what is missing | Valerio Santoni">
+<head>
+  <meta charset="UTF-8"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://assets.mailerlite.com https://cloudflareinsights.com https://formsubmit.co; form-action 'self' https://formsubmit.co; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'"/>
+  <script>/* lingua prima del primo disegno: niente lampo di italiano per chi ha scelto EN */try{var l=localStorage.getItem("lang");document.documentElement.dataset.lang=l==="en"?"en":"it";if(l==="en")document.documentElement.lang="en"}catch(e){}</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+
+  <title>Prompt per capire un annuncio di lavoro: requisiti veri e non detti</title>
+  <meta name="description" content="Incolla l&#x27;annuncio in ChatGPT, Claude o Gemini con questo prompt gratuito: requisiti indispensabili, cosa manca nel testo e se candidarti."/>
+  <meta name="author" content="Valerio Santoni"/>
+
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://valerioswiss.com/prompt/capire-annuncio-lavoro"/>
+  <meta property="og:title" content="Prompt per capire un annuncio di lavoro: requisiti veri e non detti"/>
+  <meta property="og:description" content="Incolla l&#x27;annuncio in ChatGPT, Claude o Gemini con questo prompt gratuito: requisiti indispensabili, cosa manca nel testo e se candidarti."/>
+  <meta property="og:image" content="https://valerioswiss.com/assets/og-image.png?v=2"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:locale" content="it_IT"/>
+  <meta property="og:site_name" content="Valerio Santoni · @valerio.swiss"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Prompt per capire un annuncio di lavoro: requisiti veri e non detti"/>
+  <meta name="twitter:description" content="Incolla l&#x27;annuncio in ChatGPT, Claude o Gemini con questo prompt gratuito: requisiti indispensabili, cosa manca nel testo e se candidarti."/>
+  <meta name="twitter:image" content="https://valerioswiss.com/assets/og-image.png?v=2"/>
+
+  <link rel="canonical" href="https://valerioswiss.com/prompt/capire-annuncio-lavoro"/>
+  <meta name="robots" content="index, follow, max-image-preview:large"/>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "name": "Prompt per capire un annuncio di lavoro: requisiti veri e non detti",
+      "url": "https://valerioswiss.com/prompt/capire-annuncio-lavoro",
+      "description": "Incolla l'annuncio in ChatGPT, Claude o Gemini con questo prompt gratuito: requisiti indispensabili, cosa manca nel testo e se candidarti.",
+      "inLanguage": [
+        "it",
+        "en"
+      ],
+      "isAccessibleForFree": true,
+      "datePublished": "2026-12-24",
+      "author": {
+        "@type": "Person",
+        "name": "Valerio Santoni",
+        "url": "https://valerioswiss.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://valerioswiss.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Prompt",
+          "item": "https://valerioswiss.com/prompt/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "L'annuncio, tra le righe"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preload" href="/assets/fonts/Inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/assets/fonts/PlayfairDisplay-italic-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css"/>
+  <link rel="stylesheet" href="/style.css?v=41"/>
+  <link rel="stylesheet" href="/rosso.css?v=1"/>
+  <link rel="stylesheet" href="/prompt/prompt.css?v=1"/>
+</head>
+<body class="su-rosso">
+
+<nav class="navbar navbar--solid" id="navbar">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">VS</a>
+    <button class="hamburger" id="hamburger" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/" class="nav-home" data-i18n="cnav.home">Home</a></li>
+      <li><a href="/#services" data-i18n="nav.services">Servizi</a></li>
+      <li><a href="/#chi-sono" data-i18n="cnav.about">Chi sono</a></li>
+      <li><a href="/blog/" data-i18n="nav.blog">Blog</a></li>
+      <li><a href="/#faq" data-i18n="cnav.faq">FAQ</a></li>
+      <li><a href="/strumenti/" class="active" data-i18n="cnav.tools">Strumenti</a></li>
+      <li><a href="/cv" data-i18n="cnav.cv">CV</a></li>
+      <li><a href="/#contact" class="nav-cta" data-i18n="nav.contact">Contatti</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <!-- Social icons -->
+      <div class="nav-social">
+        <a href="https://www.linkedin.com/in/valeriosantoni" target="_blank" rel="noopener" class="nav-icon" title="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/valerio.swiss/" target="_blank" rel="noopener" class="nav-icon" title="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@valerio.swiss" target="_blank" rel="noopener" class="nav-icon" title="TikTok">
+          <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.84 4.84 0 01-1.01-.07z"/></svg>
+        </a>
+      </div>
+      <!-- Language toggle -->
+      <div class="lang-toggle">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')" aria-label="Switch to English">EN</button>
+        <button class="lang-btn" id="btn-it" onclick="setLang('it')" aria-label="Passa all'italiano">IT</button>
+      </div>
+      <!-- Theme toggle -->
+      <button class="theme-btn" id="theme-btn" onclick="toggleTheme()" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="#F59E0B"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0-5a1 1 0 011 1v1a1 1 0 01-2 0V3a1 1 0 011-1zm0 18a1 1 0 011 1v1a1 1 0 01-2 0v-1a1 1 0 011-1zM5.64 5.64a1 1 0 011.41 0l.71.71a1 1 0 01-1.41 1.41l-.71-.71a1 1 0 010-1.41zm12.02 12.02a1 1 0 011.41 0l.71.71a1 1 0 01-1.41 1.41l-.71-.71a1 1 0 010-1.41zM2 12a1 1 0 011-1h1a1 1 0 010 2H3a1 1 0 01-1-1zm18 0a1 1 0 011-1h1a1 1 0 010 2h-1a1 1 0 01-1-1zM5.64 18.36a1 1 0 010-1.41l.71-.71a1 1 0 011.41 1.41l-.71.71a1 1 0 01-1.41 0zm12.02-12.02a1 1 0 010-1.41l.71-.71a1 1 0 011.41 1.41l-.71.71a1 1 0 01-1.41 0z"/></svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M21.64 13a1 1 0 00-1.05-.14 8.05 8.05 0 01-3.37.73A8.15 8.15 0 019.08 5.49a8.59 8.59 0 01.25-2 1 1 0 00-1.28-1.18A10 10 0 1021.78 14.05a1 1 0 00-.14-1.05z"/></svg>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+<header class="tool-hero">
+  <a class="indietro" href="/prompt/"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span data-en="All prompts">Tutti i prompt</span></a>
+  <h1 data-en-html="The job ad, &lt;em&gt;between the lines&lt;/em&gt;">L'annuncio, <em>tra le righe</em></h1>
+  <p data-en="What they really ask for, what you can learn later and whether applying makes sense.">Cosa chiedono davvero, cosa puoi imparare dopo e se ha senso candidarti.</p>
+</header>
+
+<main class="tool pp">
+  <div class="banco">
+    <form class="banco-campi" id="campi" onsubmit="return false">
+      <h2 data-en="Your details">I tuoi dati</h2>
+      <div class="field"><label for="f-profilo" data-en="Your profile in two lines">Il tuo profilo in due righe</label><textarea id="f-profilo" data-k="profilo" placeholder="es. laurea in economia, 2 anni in controllo di gestione, inglese C1" data-en-placeholder="e.g. economics degree, 2 years in management control, English C1" autocomplete="off" rows="3"></textarea></div>
+      <div class="field"><label for="f-annuncio" data-en="The job ad text">Il testo dell'annuncio</label><textarea id="f-annuncio" data-k="annuncio" placeholder="Incolla qui l&#x27;annuncio" data-en-placeholder="Paste the job ad here" autocomplete="off" rows="6"></textarea></div>
+      <p class="attenzione"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg><span data-en="The ad is public, your profile is not: studies, experience and languages are enough, no name or contact details.">L'annuncio è pubblico, il tuo profilo no: bastano studi, esperienza e lingue, senza nome né contatti.</span></p>
+    </form>
+    <div class="banco-foglio">
+      <div class="foglio-testa">
+        <h2 data-en="The prompt">Il prompt</h2>
+        <button type="button" class="copia" id="copia" data-en="Copy">Copia</button>
+      </div>
+      <div class="foglio" id="foglio" tabindex="0" role="region" aria-label="Testo del prompt" data-en-aria="Prompt text"></div>
+      <p class="apri"><span data-en="Then paste it into">Poi incollalo in</span> <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>, <a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a> <span data-en="or">o</span> <a href="https://gemini.google.com/app" target="_blank" rel="noopener">Gemini</a>.</p>
+      <p class="cat-status" id="copia-stato" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <section class="risposta">
+    <h2 data-en-html="What it &lt;em&gt;answers&lt;/em&gt;">Cosa ti <em>risponde</em></h2>
+    <p class="nota-es" data-en="Example written with Claude and shortened. Starting point: an invented ad for a &quot;Junior Financial Analyst&quot; in Amsterdam and the sample profile above. Your answer will be different.">Esempio scritto con Claude e accorciato. Punto di partenza: un annuncio inventato per "Junior Financial Analyst" ad Amsterdam e il profilo di esempio qui sopra. La tua risposta sarà diversa.</p>
+    <div class="es l-it">
+<h4>Requisiti</h4><table><tr><th>Requisito</th><th>Peso</th><th>Nel tuo profilo</th></tr><tr><td>Excel avanzato</td><td>indispensabile</td><td>c'è, ma non è scritto: aggiungilo</td></tr><tr><td>Report mensili ai responsabili</td><td>indispensabile</td><td>c'è</td></tr><tr><td>SQL ("a plus")</td><td>si impara lavorando</td><td>manca</td></tr><tr><td>Olandese ("nice to have")</td><td>utile</td><td>non si capisce</td></tr></table>
+<h4>Non detto</h4><p>Lo stipendio, la durata del contratto e i giorni da casa. "Fast-paced environment" può voler dire molte scadenze ravvicinate (mia interpretazione): chiedi com'è la settimana della chiusura del mese.</p>
+<h4>Decisione</h4><p>Mi candido, spiegando un punto debole: SQL. Scrivi che l'hai iniziato solo se è vero.</p>
+    </div>
+    <div class="es l-en" lang="en">
+<h4>Requirements</h4><table><tr><th>Requirement</th><th>Weight</th><th>In your profile</th></tr><tr><td>Advanced Excel</td><td>essential</td><td>you have it but it is not written: add it</td></tr><tr><td>Monthly reports to managers</td><td>essential</td><td>yes</td></tr><tr><td>SQL ("a plus")</td><td>can be learned on the job</td><td>missing</td></tr><tr><td>Dutch ("nice to have")</td><td>useful</td><td>unclear</td></tr></table>
+<h4>Not said</h4><p>Salary, contract length and days from home. "Fast-paced environment" may mean many tight deadlines (my interpretation): ask what the month-end closing week looks like.</p>
+<h4>Decision</h4><p>I apply and explain one weak spot: SQL. Say you have started learning it only if that is true.</p>
+    </div>
+  </section>
+
+  <section class="due">
+    <div>
+      <h2 data-en="Then ask">Poi chiedi</h2>
+      <ul class="poi">
+      <li><span data-en="Rewrite the 3 questions to ask at the interview, most important first.">Riscrivi le 3 domande da fare al colloquio, dalla più importante.</span></li>
+      <li><span data-en="Which line of my profile should I change for this ad?">Quale riga del mio profilo devo cambiare per questo annuncio?</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2 data-en="The limit">Il limite</h2>
+      <p data-en="AI only reads the text. It does not know whether there is an internal candidate, what the boss is like or whether the ad is old: check the date and, if you can, ask someone who works there.">L'AI legge solo il testo. Non sa se c'è già un candidato interno, com'è il capo o se l'annuncio è vecchio: controlla la data e, se puoi, chiedi a chi ci lavora.</p>
+    </div>
+  </section>
+
+  <div class="l-it cta-box red">
+    <h2>Il pezzo che manca: il tuo CV</h2>
+    <p>Nel CV Pack ci sono il template del CV svizzero, un esempio compilato, la guida di 20 pagine con 5 prompt (compresi LinkedIn e colloquio) e un mio feedback scritto sul tuo CV, via email.</p>
+    <a href="/negozio/cv-pack">Vedi il CV Pack, 19 €</a>
+  </div>
+
+  <div class="cta-box red l-en" lang="en">
+    <h2>The missing piece: your CV</h2>
+    <p>The CV Pack (in Italian) includes the Swiss CV template, a completed example, the 20-page guide with 5 prompts (including LinkedIn and interviews) and my written feedback on your CV, by email.</p>
+    <a href="/negozio/cv-pack">See the CV Pack, 19 €</a>
+  </div>
+
+  <section class="altri">
+    <h2 data-en="More prompts">Altri prompt</h2>
+    <div class="pl-grid">
+    <article class="pc" data-cat="candidarsi">
+      <div class="pv" aria-hidden="true"><div class="pv-in"><div class="m"><i data-en="Subject">Oggetto</i> Data Analyst</div><div class="b tu">Since then I have finished a Power BI course: your ad mentions it twice.</div><div class="b tu">Could you tell me when you expect to contact candidates?</div></div></div>
+      <div class="pc-t">
+        <span class="pc-cat" data-en="applying">candidarsi</span>
+        <h3><a href="/prompt/follow-up-candidatura" data-en-html="No reply? &lt;em&gt;Write this&lt;/em&gt;">Nessuna risposta? <em>Scrivi così</em></a></h3>
+        <p data-en="A short email after applying that adds something instead of just asking.">Una email breve dopo la candidatura, che aggiunge qualcosa invece di chiedere soltanto.</p>
+      </div>
+    </article>
+    <article class="pc" data-cat="cercare">
+      <div class="pv" aria-hidden="true"><div class="pv-in"><div class="r"><img src="/assets/flags/de.svg" alt="" width="20" height="15"/><span data-en="Buchhalter/in">Buchhalter/in</span><b class="ok" data-en="search">cerca</b></div><div class="r"><img src="/assets/flags/fr.svg" alt="" width="20" height="15"/><span data-en="comptable">comptable</span><b class="ok" data-en="search">cerca</b></div><div class="r"><img src="/assets/flags/nl.svg" alt="" width="20" height="15"/><span data-en="boekhouder">boekhouder</span><b class="ok" data-en="search">cerca</b></div><div class="r"><img src="/assets/flags/nl.svg" alt="" width="20" height="15"/><span data-en="registeraccountant">registeraccountant</span><b class="no" data-en="other job">altro lavoro</b></div></div></div>
+      <div class="pc-t">
+        <span class="pc-cat" data-en="searching">cercare</span>
+        <h3><a href="/prompt/nomi-lavoro-altri-paesi" data-en-html="What &lt;em&gt;your job&lt;/em&gt; is called elsewhere">Come si chiama <em>il tuo lavoro</em> altrove</a></h3>
+        <p data-en="The right titles to search in each country, and the ones that look the same but are not.">I titoli giusti da cercare in ogni Paese, e quelli che sembrano uguali ma non lo sono.</p>
+      </div>
+    </article>
+    <article class="pc" data-cat="cercare">
+      <div class="pv" aria-hidden="true"><div class="pv-in"><div class="b io" data-en="Hi Giulia, I studied in Bologna too. How much German did you need in your first six months in Munich?">Ciao Giulia, anch'io ho studiato a Bologna. Quanto tedesco ti è servito nei primi sei mesi a Monaco?</div><div class="n" data-en="one question, under 200 characters">una domanda sola, sotto i 200 caratteri</div></div></div>
+      <div class="pc-t">
+        <span class="pc-cat" data-en="searching">cercare</span>
+        <h3><a href="/prompt/messaggio-a-chi-lavora-li" data-en-html="Write to someone &lt;em&gt;already there&lt;/em&gt;">Scrivi a chi <em>ci lavora già</em></a></h3>
+        <p data-en="Three short messages to someone you do not know, with one real question.">Tre messaggi brevi per una persona che non conosci, con una domanda vera.</p>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <p class="l-it foot-note">Queste pagine non usano l'AI: preparano solo il testo, che incolli tu nello strumento che preferisci. Quello che scrivi nei campi resta nel tuo browser. Non ho accordi con ChatGPT, Claude o Gemini. Informazioni generali, non consulenza legale o fiscale. Opinioni personali, non del mio datore di lavoro.</p>
+  <p class="foot-note l-en" lang="en">These pages do not use AI: they only prepare the text, which you paste into the tool you prefer. What you type in the fields stays in your browser. I have no agreement with ChatGPT, Claude or Gemini. General information, not legal or tax advice. Opinions are my own, not my employer's.</p>
+</main>
+
+<script type="application/json" id="dati-prompt">{"it": "Leggi questo annuncio di lavoro come farebbe chi seleziona. Voglio capire se ha senso candidarmi, non sentirmi dire che sono perfetto.\n\nIl mio profilo: {profilo}\n\nRispondi in quattro blocchi brevi:\n1. COSA FARÒ DAVVERO: le 3 attività che occuperanno più tempo, secondo il testo.\n2. REQUISITI: una tabella con ogni requisito, quanto pesa (indispensabile, utile, si impara lavorando) e se nel mio profilo c'è, manca o non si capisce.\n3. NON DETTO: cosa l'annuncio non dice e dovrei chiedere (stipendio, contratto, lingua di lavoro, sede, giorni da casa). Solo quello che manca davvero.\n4. DECISIONE: mi candido, mi candido spiegando un punto debole, oppure no. Una riga di motivo.\n\nRegole: usa solo quello che c'è scritto nell'annuncio e nel mio profilo. Se interpreti una frase, citala tra virgolette e scrivi \"mia interpretazione\". Non inventare dati sull'azienda.\n\nANNUNCIO:\n{annuncio}", "en": "Read this job ad the way a recruiter would. I want to know whether applying makes sense, not to be told I am perfect.\n\nMy profile: {profilo}\n\nAnswer in four short blocks:\n1. WHAT I WILL REALLY DO: the 3 activities that will take most of the time, according to the text.\n2. REQUIREMENTS: a table with each requirement, how much it weighs (essential, useful, can be learned on the job) and whether my profile has it, lacks it or is unclear.\n3. NOT SAID: what the ad leaves out and I should ask (salary, contract, working language, office, days from home). Only what is really missing.\n4. DECISION: I apply, I apply and explain a weak spot, or I don't. One line of reasoning.\n\nRules: use only what is written in the ad and in my profile. If you interpret a sentence, quote it and write \"my interpretation\". Do not make up facts about the company.\n\nJOB AD:\n{annuncio}", "vuoti": {"profilo": ["[IL TUO PROFILO IN DUE RIGHE]", "[YOUR PROFILE IN TWO LINES]"], "annuncio": ["[INCOLLA QUI L'ANNUNCIO]", "[PASTE THE JOB AD HERE]"]}}</script>
+<script src="/script.js?v=59"></script>
+<script src="/prompt/prompt.js?v=1"></script>
+<!-- Statistiche senza cookie (Cloudflare Web Analytics, dal 26/10/2026; vedi /privacy) -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "af2e90f55a5d426983c303538f4f463f"}'></script>
+</body>
+</html>

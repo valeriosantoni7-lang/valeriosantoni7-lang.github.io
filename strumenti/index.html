@@ -42,6 +42,7 @@
     .moment-sub{color:var(--text2);line-height:1.55;margin:0 0 18px}
     .moment-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
     .moment-grid .tool-card{display:flex;flex-direction:column}
+    .moment-grid .larga{grid-column:1/-1}
     .moment-grid .tool-card .go{margin-top:auto;padding-top:14px}
     @media (max-width:720px){.moment-grid{grid-template-columns:1fr}}
     .tool-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);
@@ -111,7 +112,7 @@
 <header class="hub-hero">
   <div class="label" data-en="Free tools">Strumenti gratuiti</div>
   <h1 data-en-html="Things that &lt;em&gt;save you time&lt;/em&gt;">Cose che ti fanno <em>risparmiare tempo</em></h1>
-  <p data-en="Six practical tools, grouped by the moment you need them: from your job search to life in Switzerland. They are free, run in your browser and never ask for your data.">Sei strumenti pratici, divisi per il momento in cui ti servono: da quando cerchi lavoro a quando vivi in Svizzera. Sono gratuiti, funzionano nel browser e non chiedono nessun dato.</p>
+  <p data-en="Six practical tools and a library of AI prompts, grouped by the moment you need them: from your job search to life in Switzerland. They are free, run in your browser and never ask for your data.">Sei strumenti pratici e una libreria di prompt AI, divisi per il momento in cui ti servono: da quando cerchi lavoro a quando vivi in Svizzera. Sono gratuiti, funzionano nel browser e non chiedono nessun dato.</p>
 </header>
 
 <section class="tools">
@@ -128,6 +129,11 @@
         <h3 data-en="Net salary calculator">Calcolatore dello stipendio netto</h3>
         <p data-en="From gross to net pay: social contributions, 2nd pillar and 2026 withholding tax with the official tables of all 26 cantons. With the 13th salary and a comparison between cantons.">Da lordo a netto in busta paga: contributi, 2° pilastro e imposta alla fonte 2026 con le tabelle ufficiali di tutti i 26 Cantoni. Con la tredicesima e il confronto tra Cantoni.</p>
         <span class="go" data-en="Open the tool →">Apri lo strumento →</span>
+      </a>
+      <a class="tool-card larga" href="/prompt/">
+        <h3 data-en="Ready-made prompts to work abroad">Prompt pronti per lavorare all'estero</h3>
+        <p data-en="Read a job ad between the lines, write to someone who already works there, compare two countries, understand a contract or an official letter: fill in the blanks, copy, paste into ChatGPT, Claude or Gemini.">Leggere un annuncio tra le righe, scrivere a chi lavora già lì, confrontare due Paesi, capire un contratto o una lettera ufficiale: riempi gli spazi, copi e incolli in ChatGPT, Claude o Gemini.</p>
+        <span class="go" data-en="Open the library →">Apri la libreria →</span>
       </a>
     </div>
   </div>
