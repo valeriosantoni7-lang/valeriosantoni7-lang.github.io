@@ -122,7 +122,7 @@ const T = {
     "nav.services":"Services","nav.about":"About","nav.experience":"Experience","nav.highlights":"Highlights",
     "nav.education":"Education","nav.skills":"Skills","nav.blog":"Blog","nav.contact":"Contact",
     "hero.pill":"Coaching Italy → Switzerland","hero.first":"Valerio","hero.last":"Santoni",
-    "hero.lede":"I moved to Switzerland for work. I help other Italians do the same, without wasting thousands of francs on mistakes I already made.",
+    "hero.lede":"I'm Italian and I moved to Switzerland for work. Here you'll find real numbers and practical help if you want to do the same.",
     "hero.cta1":"See how I help","hero.cta2":"CV","hero.cta3":"Free guide",
     "cv.pill":"Based in Geneva, Switzerland",
     "cv.cta1":"View Experience","cv.cta2":"Download PDF","cv.cta3":"Compact CV",
