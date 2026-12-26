@@ -557,20 +557,27 @@ const T = {
    i18n ENGINE
    ============================================= */
 /* =============================================
-   AUTO-DETECT LANGUAGE
-   Priority: 1) user's saved choice, 2) browser language,
-   3) timezone (covers IT users with EN browser),
-   4) fallback to 'en'.
+   AUTO-DETECT LANGUAGE (26/12/2026: italiano in Italia, inglese all'estero)
+   1) la lingua scelta a mano con EN/IT vince sempre
+   2) i motori di ricerca leggono la versione italiana, quella di partenza
+   3) telefono o computer in italiano: italiano, ovunque sia
+   4) fuso orario dell'Italia: italiano
+   5) tutti gli altri: inglese
+   Il luogo si capisce dal fuso orario del dispositivo: non si legge l'indirizzo IP e non parte nessun dato.
    ============================================= */
+const MOTORI = /(google|bing|apple|duckduck|yandex|seznam|petal|ads)-?bot|google-|crawl|spider|slurp/i;
+
 function detectInitialLang() {
-  // 1) Honor user's explicit previous choice
-  const stored = localStorage.getItem('lang');
-  if (stored === 'en' || stored === 'it') return stored;
+  try {
+    const stored = localStorage.getItem('lang');
+    const scelta = localStorage.getItem('langScelta');
+    if (scelta === 'si' && (stored === 'en' || stored === 'it')) return stored;
+    // prima del 26/12/2026 partiva tutto in italiano: un "en" salvato allora è una scelta fatta a mano
+    if (scelta === null && stored === 'en') return 'en';
+  } catch (e) {}
 
-  // 1b) La home coaching parte in italiano: il pubblico è italiano, ed è la versione che legge Google
-  if (document.documentElement.dataset.defaultLang === 'it') return 'it';
+  if (document.documentElement.dataset.defaultLang === 'it' && MOTORI.test(navigator.userAgent)) return 'it';
 
-  // 2) Browser language(s)
   try {
     const langs = (navigator.languages && navigator.languages.length
                     ? navigator.languages
@@ -579,13 +586,11 @@ function detectInitialLang() {
     if (langs.some(l => l.startsWith('it'))) return 'it';
   } catch (e) {}
 
-  // 3) Timezone fallback, IT users with non-IT browser (e.g. UI in EN, living in IT)
   try {
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
     if (/^Europe\/(Rome|Vatican|San_Marino)$/.test(tz)) return 'it';
   } catch (e) {}
 
-  // 4) Default: English
   return 'en';
 }
 
@@ -677,7 +682,10 @@ function langNotice(lang) {
   document.body.appendChild(box);
 }
 
-function setLang(lang) { applyLang(lang); }
+function setLang(lang) {
+  try { localStorage.setItem('langScelta', 'si'); } catch (e) {}
+  applyLang(lang);
+}
 
 /* =============================================
    THEME TOGGLE
@@ -1061,6 +1069,7 @@ function openCert(src) {
    INIT
    ============================================= */
 applyTheme(currentTheme);
+try { if (localStorage.getItem('langScelta') !== 'si') localStorage.setItem('langScelta', 'no'); } catch (e) {}
 applyLang(currentLang);
 
 /* =============================================
