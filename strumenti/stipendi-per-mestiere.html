@@ -520,14 +520,14 @@
     <a href="https://www.bfs.admin.ch/asset/it/je-d-03.04.01.02.47" target="_blank" rel="noopener">Ufficio federale di statistica (UST), Salario mensile lordo per gruppo di professioni, età e sesso, Rilevazione della struttura dei salari 2024</a> ·
     <a href="https://www.pxweb.bfs.admin.ch/pxweb/it/px-x-0304010000_205/px-x-0304010000_205/px-x-0304010000_205.px" target="_blank" rel="noopener">la stessa tabella per regione</a> ·
     <a href="https://www.pxweb.bfs.admin.ch/pxweb/it/px-x-0304010000_203/px-x-0304010000_203/px-x-0304010000_203.px" target="_blank" rel="noopener">UST, salari per tipo di permesso 2024</a> ·
-    <a href="https://www.estv.admin.ch/de/quellensteuertarife-import-in-lohnbuchhaltungssysteme" target="_blank" rel="noopener">AFC, tabelle dell'imposta alla fonte 2026</a> ·
+    <a href="https://www.estv.admin.ch/de/quellensteuertarife-import-in-lohnbuchhaltungssysteme" target="_blank" rel="noopener">AFC, tabelle dell'imposta alla fonte 2027</a> ·
     <a href="https://www.ahv-iv.ch/p/2.01.i" target="_blank" rel="noopener">Centro d'informazione AVS/AI, opuscolo 2.01</a>
   </p>
   <p class="fonti l-en" lang="en">
     <a href="https://www.bfs.admin.ch/asset/en/je-d-03.04.01.02.47" target="_blank" rel="noopener">Federal Statistical Office (FSO), monthly gross salary by occupational group, age and sex, Earnings Structure Survey 2024</a> ·
     <a href="https://www.pxweb.bfs.admin.ch/pxweb/en/px-x-0304010000_205/px-x-0304010000_205/px-x-0304010000_205.px" target="_blank" rel="noopener">the same table by region</a> ·
     <a href="https://www.pxweb.bfs.admin.ch/pxweb/en/px-x-0304010000_203/px-x-0304010000_203/px-x-0304010000_203.px" target="_blank" rel="noopener">FSO, salaries by permit type 2024</a> ·
-    <a href="https://www.estv.admin.ch/de/quellensteuertarife-import-in-lohnbuchhaltungssysteme" target="_blank" rel="noopener">FTA, 2026 withholding tax tables</a> ·
+    <a href="https://www.estv.admin.ch/de/quellensteuertarife-import-in-lohnbuchhaltungssysteme" target="_blank" rel="noopener">FTA, 2027 withholding tax tables</a> ·
     <a href="https://www.ahv-iv.ch/p/2.01.e" target="_blank" rel="noopener">AHV/IV information centre, leaflet 2.01</a>
   </p>
 
@@ -549,9 +549,11 @@
     ["UR","Uri","Uri"],["VS","Vallese","Valais"],["VD","Vaud","Vaud"],["ZG","Zugo","Zug"],["ZH","Zurigo","Zurich"]];
   var NOMI = {}; CANTONI.forEach(function(c){ NOMI[c[0]] = c; });
   var nome = function(kt){ return NOMI[kt][EN() ? 2 : 1]; };
-  // Valori 2026: Centro d'informazione AVS/AI (opuscoli 2.01 e 2.08) e UFAS (importi validi dal 1° gennaio 2026).
+  // Valori 2027: UFAS, importi validi dal 1° gennaio 2027 (soglie LPP) e Centro d'informazione AVS/AI (opuscoli 2.01 e 2.08: AVS/AI/IPG 5,3% e AD 1,1% fino a 148.200, invariati).
+  // ANNO decide anche la cartella delle tabelle ESTV: strumenti/dati/qst-<ANNO>/ (come nel calcolatore del netto).
+  var ANNO = 2027;
   var AVS = 0.053, AD = 0.011, TETTO_AD = 148200;
-  var LPP_SOGLIA = 22680, LPP_COORD = 26460, LPP_MAX = 90720, LPP_MIN_COORD = 3780;
+  var LPP_SOGLIA = 23040, LPP_COORD = 26880, LPP_MAX = 92160, LPP_MIN_COORD = 3840;
   var ACCREDITI = {"18": 0, "25": 0.07, "35": 0.10, "45": 0.15, "55": 0.18};
 
   // Numeri all'italiana (5.507 CHF · 7,46%) o all'inglese (5,507 CHF · 7.46%)
@@ -572,7 +574,7 @@
   function json(url){ return fetch(url).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }); }
   function serveFigli(x){ return x.sit !== "A" && x.figli > 2; }
   function carica(kt, figli){
-    var base = "/strumenti/dati/qst-2026/" + kt.toLowerCase();
+    var base = "/strumenti/dati/qst-" + ANNO + "/" + kt.toLowerCase();
     if (!cache[kt]){
       cache[kt] = json(base + ".json")
         .then(function(d){ Object.keys(d.t).forEach(function(c){ prepara(d.t[c]); }); return d; })
@@ -739,7 +741,7 @@
   aggiorna();
 })();
 </script>
-<script src="../script.js?v=59"></script>
+<script src="../script.js?v=60"></script>
 <!-- Statistiche senza cookie (Cloudflare Web Analytics, dal 26/10/2026; vedi /privacy) -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "af2e90f55a5d426983c303538f4f463f"}'></script>
 </body>
