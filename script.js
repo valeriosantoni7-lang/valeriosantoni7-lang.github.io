@@ -23,7 +23,7 @@ const T = {
     "crev.src":"customer reviews (collected on Stan, in Italian)",
     "ctools.label":"Free tools",
     "ctools.title":"Run the numbers <em>before you move</em>",
-    "ctools.desc":"Six tools built on official 2026 data, grouped by moment. They run in your browser, they're free and they don't ask for any data.",
+    "ctools.desc":"Seven tools built on official data, grouped by moment. They run in your browser, they're free and they don't ask for any data.",
     "ctools.t1.tag":"Salary",
     "ctools.t1.title":"Net salary calculator",
     "ctools.t1.desc":"From gross to net: social contributions, 2nd pillar and withholding tax with the official tables of all 26 cantons. With the 13th salary and a canton comparison.",
@@ -56,7 +56,7 @@ const T = {
     "ctools.open2":"Open the checklist",
     "ctools.open3":"See all tools",
     "ctools.t6.title":"All tools",
-    "ctools.t6.desc":"Six tools grouped by moment, including the comparison of two job offers, the health-insurance deductible and the investment plan simulator.",
+    "ctools.t6.desc":"Seven tools grouped by moment, including salaries by job, the comparison of two job offers, the health-insurance deductible and the investment plan simulator.",
     "ctools.t6.m1":"Looking for a job",
     "ctools.t6.m2":"You have an offer",
     "ctools.t6.m3":"Living in Switzerland",
@@ -122,7 +122,7 @@ const T = {
     "nav.services":"Services","nav.about":"About","nav.experience":"Experience","nav.highlights":"Highlights",
     "nav.education":"Education","nav.skills":"Skills","nav.blog":"Blog","nav.contact":"Contact",
     "hero.pill":"Coaching Italy → Switzerland","hero.first":"Valerio","hero.last":"Santoni",
-    "hero.lede":"I moved to Switzerland for work. I help other Italians do the same, without wasting thousands of francs on mistakes I already made.",
+    "hero.lede":"I'm Italian and I moved to Switzerland for work. Here you'll find real numbers and practical help if you want to do the same.",
     "hero.cta1":"See how I help","hero.cta2":"CV","hero.cta3":"Free guide",
     "cv.pill":"Based in Geneva, Switzerland",
     "cv.cta1":"View Experience","cv.cta2":"Download PDF","cv.cta3":"Compact CV",
@@ -297,7 +297,7 @@ const T = {
     "crev.src":"recensioni dei clienti (raccolte su Stan)",
     "ctools.label":"Strumenti gratuiti",
     "ctools.title":"Fai i conti <em>prima di partire</em>",
-    "ctools.desc":"Sei strumenti con i dati ufficiali 2026, divisi per momento. Funzionano nel browser, sono gratuiti e non chiedono nessun dato.",
+    "ctools.desc":"Sette strumenti con i dati ufficiali, divisi per momento. Funzionano nel browser, sono gratuiti e non chiedono nessun dato.",
     "ctools.t1.tag":"Stipendio",
     "ctools.t1.title":"Calcolatore dello stipendio netto",
     "ctools.t1.desc":"Da lordo a netto: contributi, 2° pilastro e imposta alla fonte con le tabelle ufficiali di tutti i 26 Cantoni. Con la tredicesima e il confronto tra Cantoni.",
@@ -330,7 +330,7 @@ const T = {
     "ctools.open2":"Apri la checklist",
     "ctools.open3":"Vedi tutti gli strumenti",
     "ctools.t6.title":"Tutti gli strumenti",
-    "ctools.t6.desc":"Sei strumenti divisi per momento: ci sono anche il confronto tra due offerte, la franchigia della cassa malati e il simulatore di PAC.",
+    "ctools.t6.desc":"Sette strumenti divisi per momento: ci sono anche gli stipendi per mestiere, il confronto tra due offerte, la franchigia della cassa malati e il simulatore di PAC.",
     "ctools.t6.m1":"Cerchi lavoro",
     "ctools.t6.m2":"Hai un'offerta",
     "ctools.t6.m3":"Vivi in Svizzera",
@@ -557,20 +557,27 @@ const T = {
    i18n ENGINE
    ============================================= */
 /* =============================================
-   AUTO-DETECT LANGUAGE
-   Priority: 1) user's saved choice, 2) browser language,
-   3) timezone (covers IT users with EN browser),
-   4) fallback to 'en'.
+   AUTO-DETECT LANGUAGE (26/12/2026: italiano in Italia, inglese all'estero)
+   1) la lingua scelta a mano con EN/IT vince sempre
+   2) i motori di ricerca leggono la versione italiana, quella di partenza
+   3) telefono o computer in italiano: italiano, ovunque sia
+   4) fuso orario dell'Italia: italiano
+   5) tutti gli altri: inglese
+   Il luogo si capisce dal fuso orario del dispositivo: non si legge l'indirizzo IP e non parte nessun dato.
    ============================================= */
+const MOTORI = /(google|bing|apple|duckduck|yandex|seznam|petal|ads)-?bot|google-|crawl|spider|slurp/i;
+
 function detectInitialLang() {
-  // 1) Honor user's explicit previous choice
-  const stored = localStorage.getItem('lang');
-  if (stored === 'en' || stored === 'it') return stored;
+  try {
+    const stored = localStorage.getItem('lang');
+    const scelta = localStorage.getItem('langScelta');
+    if (scelta === 'si' && (stored === 'en' || stored === 'it')) return stored;
+    // prima del 26/12/2026 partiva tutto in italiano: un "en" salvato allora è una scelta fatta a mano
+    if (scelta === null && stored === 'en') return 'en';
+  } catch (e) {}
 
-  // 1b) La home coaching parte in italiano: il pubblico è italiano, ed è la versione che legge Google
-  if (document.documentElement.dataset.defaultLang === 'it') return 'it';
+  if (document.documentElement.dataset.defaultLang === 'it' && MOTORI.test(navigator.userAgent)) return 'it';
 
-  // 2) Browser language(s)
   try {
     const langs = (navigator.languages && navigator.languages.length
                     ? navigator.languages
@@ -579,13 +586,11 @@ function detectInitialLang() {
     if (langs.some(l => l.startsWith('it'))) return 'it';
   } catch (e) {}
 
-  // 3) Timezone fallback, IT users with non-IT browser (e.g. UI in EN, living in IT)
   try {
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
     if (/^Europe\/(Rome|Vatican|San_Marino)$/.test(tz)) return 'it';
   } catch (e) {}
 
-  // 4) Default: English
   return 'en';
 }
 
@@ -677,7 +682,10 @@ function langNotice(lang) {
   document.body.appendChild(box);
 }
 
-function setLang(lang) { applyLang(lang); }
+function setLang(lang) {
+  try { localStorage.setItem('langScelta', 'si'); } catch (e) {}
+  applyLang(lang);
+}
 
 /* =============================================
    THEME TOGGLE
@@ -1061,6 +1069,7 @@ function openCert(src) {
    INIT
    ============================================= */
 applyTheme(currentTheme);
+try { if (localStorage.getItem('langScelta') !== 'si') localStorage.setItem('langScelta', 'no'); } catch (e) {}
 applyLang(currentLang);
 
 /* =============================================
