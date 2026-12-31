@@ -2,9 +2,10 @@
 <html lang="it" data-default-lang="it" data-theme="light" data-title-en="Withdraw from a contract | Valerio Santoni">
 <head>
   <meta charset="UTF-8"/>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com; form-action 'self' https://formsubmit.co; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; form-action 'self' mailto:; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'"/>
   <script>/* lingua prima del primo disegno: niente lampo di italiano per chi ha scelto EN */try{var l=localStorage.getItem("lang");document.documentElement.dataset.lang=l==="en"?"en":"it";if(l==="en")document.documentElement.lang="en"}catch(e){}</script>
   <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <script src="../tema.js?v=1"></script>
 
   <title>Recedi dal contratto | Valerio Santoni</title>
   <meta name="description" content="Recesso dalla call 1:1 o dalla revisione del CV: modulo online con conferma, condizioni e tempi del rimborso."/>
@@ -23,7 +24,7 @@
   <link rel="preload" href="/assets/fonts/Inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="preload" href="/assets/fonts/PlayfairDisplay-italic-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/assets/fonts/fonts.css"/>
-  <link rel="stylesheet" href="../style.css?v=41"/>
+  <link rel="stylesheet" href="../style.css?v=42"/>
   <link rel="stylesheet" href="negozio.css?v=9"/>
   <link rel="stylesheet" href="/rosso.css?v=1"/>
   <style>
@@ -95,7 +96,7 @@
   <a href="/negozio/" class="pd-back" data-en="← Guide, CV Pack, CV review and 1:1 call">← Guida, CV Pack, revisione e call 1:1</a>
   <span class="pd-pill" data-en="Right of withdrawal">Diritto di recesso</span>
   <h1 data-en-html="Withdraw &lt;em&gt;from a contract&lt;/em&gt;">Recedi <em>dal contratto</em></h1>
-  <p class="pd-lead" data-en="If you bought the 1:1 call or the CV review, you can withdraw within 14 days of purchase, as long as the service hasn't been fully performed. Fill in the form: you get a confirmation with date and time straight away.">Se hai comprato la call 1:1 o la revisione del CV, puoi recedere entro 14 giorni dall'acquisto, finché il servizio non è stato svolto per intero. Compila il modulo: ricevi subito una conferma con data e ora.</p>
+  <p class="pd-lead" data-en="If you bought the 1:1 call or the CV review, you can withdraw within 14 days of purchase, as long as the service hasn't been fully performed. Fill in the form: you see a summary with date and time and send the request from your own email.">Se hai comprato la call 1:1 o la revisione del CV, puoi recedere entro 14 giorni dall'acquisto, finché il servizio non è stato svolto per intero. Compila il modulo: vedi subito il riepilogo con data e ora e mandi la richiesta dalla tua email.</p>
 </header>
 
 <main>
@@ -158,11 +159,11 @@
 
 <p class="pd-note" data-en="Content and services offered in a personal capacity: general information, not legal, tax or financial advice. Opinions are my own and do not represent those of my employer.">Contenuti e servizi offerti a titolo personale: informazioni generali, non consulenza legale, fiscale o finanziaria. Le opinioni sono personali e non rappresentano quelle del mio datore di lavoro.</p>
 
-<script src="../script.js?v=59"></script>
+<script src="../script.js?v=62"></script>
 <script>
 /* Funzione di recesso online (direttiva UE 2023/2673, art. 11a della direttiva 2011/83, dal 19/06/2026):
-   1) "Recedi dal contratto qui" 2) "Conferma il recesso" 3) conferma con data e ora a schermo e via email.
-   Se FormSubmit non risponde, la stessa richiesta parte come email già scritta: non si perde niente. */
+   1) "Recedi dal contratto qui" 2) "Conferma il recesso" 3) riepilogo con data e ora e invio via email.
+   Dal 31/12/2026 la richiesta parte come email già scritta dalla posta di chi recede (il servizio di prima, FormSubmit, non esiste più). */
 (function () {
   const $ = (id) => document.getElementById(id);
   const form = $('wd-form');
@@ -186,19 +187,18 @@
     return 'Recesso dal contratto\nProdotto: ' + d.prodotto + '\nData dell\'acquisto: ' + (day(d.data_acquisto) || '-') +
       '\nNome: ' + d.name + '\nEmail: ' + d.email + '\nData e ora della richiesta: ' + d.when + (d.note ? '\nNote: ' + d.note : '');
   }
-  function done(viaMail) {
-    $('wd-done-h').textContent = viaMail ? L('Ultimo passo: invia l\'email', 'Last step: send the email') : L('Recesso ricevuto', 'Withdrawal received');
+  function done() {
+    const href = 'mailto:ciao@valerioswiss.com?subject=' + encodeURIComponent('Recesso dal contratto · ' + data.prodotto) + '&body=' + encodeURIComponent(text(data));
+    $('wd-done-h').textContent = L('Ultimo passo: invia l\'email', 'Last step: send the email');
     $('wd-done-sum').innerHTML = summary(data);
-    $('wd-done-note').innerHTML = viaMail
-      ? L('Il modulo in questo momento non risponde: ', 'The form isn\'t responding right now: ') +
-        '<a href="mailto:ciao@valerioswiss.com?subject=' + encodeURIComponent('Recesso dal contratto · ' + data.prodotto) + '&body=' + encodeURIComponent(text(data)) + '">' +
-        L('invia la stessa richiesta via email →', 'send the same request by email →') + '</a> ' +
-        L('Vale allo stesso modo e ti resta una copia tra le email inviate.', 'It counts just the same and you keep a copy in your sent emails.')
-      : L('Ti ho mandato una conferma via email (guarda anche in Spam). Salva o stampa questa pagina: ti rispondo entro 5 giorni lavorativi e, se il rimborso è dovuto, parte entro 14 giorni.',
-          'I have sent you a confirmation by email (check Spam too). Save or print this page: I reply within 5 working days and, if a refund is due, it is issued within 14 days.');
+    $('wd-done-note').innerHTML = L('Si apre la tua email con la richiesta già scritta: premi invia. ', 'Your email app opens with the request ready: press send. ') +
+      '<a href="' + href + '">' + L('Se non si apre, usa questo link →', 'If it doesn\'t open, use this link →') + '</a> ' +
+      L('Il recesso vale dal momento in cui la mandi e ti resta una copia tra le email inviate. Ti rispondo entro 5 giorni lavorativi e, se il rimborso è dovuto, parte entro 14 giorni.',
+        'Your withdrawal counts from the moment you send it and you keep a copy in your sent emails. I reply within 5 working days and, if a refund is due, it is issued within 14 days.');
     form.hidden = true;
     $('wd-done').hidden = false;
     $('wd-done').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    window.location.href = href;
   }
 
   $('wd-next').addEventListener('click', function () {
@@ -228,27 +228,7 @@
     btn.disabled = true;
     btn.style.opacity = '0.6';
     data.when = new Date().toLocaleString('it-CH', { timeZone: 'Europe/Zurich', dateStyle: 'long', timeStyle: 'short' });
-    const payload = {
-      name: data.name, email: data.email, prodotto: data.prodotto,
-      'Data dell\'acquisto': day(data.data_acquisto) || '-', note: data.note || '-',
-      'Data e ora della richiesta': data.when,
-      _subject: 'Recesso dal contratto · ' + data.prodotto,
-      _template: 'table', _captcha: 'false',
-      _autoresponse: 'Ho ricevuto la tua richiesta di recesso (' + data.prodotto + ') del ' + data.when +
-        '. Ti rispondo entro 5 giorni lavorativi; se il rimborso è dovuto, parte entro 14 giorni sullo stesso metodo di pagamento. ' +
-        'Valerio Swiss · ciao@valerioswiss.com · Condizioni: valerioswiss.com/note-legali'
-    };
-    const timer = new AbortController();
-    setTimeout(() => timer.abort(), 15000);
-    fetch('https://formsubmit.co/ajax/ciao@valerioswiss.com', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify(payload),
-      signal: timer.signal
-    })
-      .then((r) => r.json().catch(() => ({})))
-      .then((res) => done(!(res && String(res.success) === 'true')))
-      .catch(() => done(true));
+    done();
   });
 })();
 </script>

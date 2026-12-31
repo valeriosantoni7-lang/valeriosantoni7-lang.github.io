@@ -10,7 +10,7 @@ const T = {
     "menu.guide":"Get the free guide","menu.note":"Work and life in Switzerland, with real data",
     "cnav.home":"Home",
     "chero.toolnew":"Free",
-    "chero.tool":"How much will you take home? Net salary calculator with 2026 withholding tax for every canton (in Italian)",
+    "chero.tool":"How much will you take home? Net salary calculator with 2027 withholding tax for every canton (in Italian)",
     "services.rating":"from customers",
     "services.s1.tag":"Step 1 · Start here",
     "services.s2.tag":"Step 2 · The right CV",
@@ -23,13 +23,13 @@ const T = {
     "crev.src":"customer reviews (collected on Stan, in Italian)",
     "ctools.label":"Free tools",
     "ctools.title":"Run the numbers <em>before you move</em>",
-    "ctools.desc":"Six tools built on official 2026 data, grouped by moment. They run in your browser, they're free and they don't ask for any data.",
+    "ctools.desc":"Seven tools built on official data, grouped by moment. They run in your browser, they're free and they don't ask for any data.",
     "ctools.t1.tag":"Salary",
     "ctools.t1.title":"Net salary calculator",
     "ctools.t1.desc":"From gross to net: social contributions, 2nd pillar and withholding tax with the official tables of all 26 cantons. With the 13th salary and a canton comparison.",
     "ctools.t1.gross":"Gross per year",
     "ctools.t1.net":"Net per month · Zurich",
-    "ctools.t1.note":"Example: single, 80,000 CHF, withholding tax 7.46%",
+    "ctools.t1.note":"Example: single, 80,000 CHF, withholding tax 7.15%",
     "ctools.t2.tag":"Health insurance",
     "ctools.t2.title":"Which deductible pays off",
     "ctools.t2.desc":"Enter your insurer's premiums and see the break-even point. Switch insurer or lower your deductible by 30 November for the following year.",
@@ -56,7 +56,7 @@ const T = {
     "ctools.open2":"Open the checklist",
     "ctools.open3":"See all tools",
     "ctools.t6.title":"All tools",
-    "ctools.t6.desc":"Six tools grouped by moment, including the comparison of two job offers, the health-insurance deductible and the investment plan simulator.",
+    "ctools.t6.desc":"Seven tools grouped by moment, including salaries by job, the comparison of two job offers, the health-insurance deductible and the investment plan simulator.",
     "ctools.t6.m1":"Looking for a job",
     "ctools.t6.m2":"You have an offer",
     "ctools.t6.m3":"Living in Switzerland",
@@ -107,22 +107,24 @@ const T = {
     "cblog.all":"Go to the blog",
     "cfaq.title":"The questions <em>I get asked all the time</em>",
     "cfaq.q1":"Do I need German to work in Switzerland?",
-    "cfaq.a1":"It depends on the city and the sector. In many multinationals, in tech and in international finance in Zurich and Geneva, English is enough to get in. German (or French in western Switzerland) opens many more doors, especially in client-facing roles.",
+    "cfaq.a1":"It depends on where you go. Geneva and Lausanne work in French, Zurich and Basel in German, Ticino in Italian. In many multinationals, in tech and in finance you can get in with English, but with the local language you can answer far more job ads.",
     "cfaq.q2":"How much does a graduate earn in Switzerland?",
-    "cfaq.a2":"It depends a lot on sector, city and role. As a reference, the Swiss median wage is CHF 7,024 gross a month full-time (FSO, 2024), and people starting out usually earn less. To see what is left from a real offer, use the free <a href=\"/strumenti/calcolatore-stipendio-netto\">net salary calculator</a>: with CHF 80,000 gross a year in Zurich you keep about CHF 5,507 a month.",
+    "cfaq.a2":"It depends on the job and the city. To give you an idea: half of the people aged up to 29 earn more than CHF 5,544 gross a month in the Lake Geneva region and more than CHF 5,750 in Zurich (all occupations, full-time, FSO 2024). Look yours up in <a href=\"/strumenti/stipendi-per-mestiere\">Salaries by job</a>, then get to the net figure with the <a href=\"/strumenti/calcolatore-stipendio-netto\">free calculator</a>: with CHF 80,000 gross a year, in 2027, you keep about CHF 5,276 a month in Geneva and 5,528 in Zurich.",
     "cfaq.q3":"Which permit do I need?",
-    "cfaq.a3":"As an EU citizen you can look for work in Switzerland. With a contract of at least one year you get a B permit, for shorter contracts an L permit. If you live in Italy near the border you can work as a cross-border commuter with a G permit. Once you arrive, you have 14 days to register with your municipality.",
-    "cfaq.q4":"How does the 1:1 coaching work?",
-    "cfaq.a4":"You book the call, answer 2 questions and then a short form, so I arrive already prepared on your case. In one hour we work on your profile, CV, where to apply and your target salary. Within 24 hours you get a written plan, and you have 7 days to ask me follow-up questions via DM.",
-    "cfaq.q5":"Does the coaching guarantee me a job?",
-    "cfaq.a5":"No, and be wary of anyone who promises that. I give you method, strategy and the mistakes to avoid, but the applications stay in your hands. My job is to get you there sooner, with fewer wasted attempts.",
-    "cfaq.q6":"How much does it cost to live in Zurich?",
-    "cfaq.a6":"For a single person, between 2,650 and 3,750 CHF a month including rent. The biggest item is rent (1,500-2,000 CHF), followed by health insurance (350-500 CHF).",
+    "cfaq.a3":"With an EU passport you don't need a visa. A contract of at least one year gets you a B permit, a shorter one an L permit. If you keep living in Italy and go home at least once a week, there is the G permit for cross-border commuters. When you move, register with your municipality within 14 days of arriving and before you start work.",
+    "cfaq.q4":"How much does it cost to live in Geneva or Zurich?",
+    "cfaq.a4":"In Geneva, people moving into a 3-room flat now (the kitchen counts as a room) pay CHF 1,624 a month on average (OCSTAT, 2026). Health insurance for an adult costs CHF 610.60 on average (FOPH, 2027) and the tram and bus pass 70. That is about CHF 2,300 before food, bills and free time. In Zurich, on your own, plan for CHF 2,650 to 3,750 in total, rent included: that one is my own estimate.",
+    "cfaq.q5":"Guide, CV Pack, review or call: where do I start?",
+    "cfaq.a5":"If you are just starting, with the <a href=\"/negozio/guida\">free guide</a>. If you want to write the CV yourself, the <a href=\"/negozio/cv-pack\">CV Pack</a> (€19) has the Word template, a filled-in example and my written feedback. If you'd rather have me rewrite it, there is the <a href=\"/negozio/revisione-cv\">CV review</a> (€39), with the CV Pack files included. The guide and the files are in Italian. The <a href=\"/negozio/call\">call</a> (€69) is for talking about your own case: an offer to weigh up, a city to choose.",
+    "cfaq.q6":"How does the 1:1 call work?",
+    "cfaq.a6":"You pick a day and time, pay, answer 2 questions and fill in a short form, so I arrive prepared. For one hour, on Google Meet, we work on your profile, your CV, where to apply and what salary to ask for. Within 24 hours I send you a document with the next steps, and for 7 days you can ask me questions via DM. Up to 24 hours before, you can move or cancel it for free.",
+    "cfaq.q7":"Do you guarantee me a job?",
+    "cfaq.a7":"No, and be wary of anyone who promises that. I tell you where to apply, what to change in your CV and how to prepare for the interview. You send the applications, and the company makes the choice.",
 
     "nav.services":"Services","nav.about":"About","nav.experience":"Experience","nav.highlights":"Highlights",
     "nav.education":"Education","nav.skills":"Skills","nav.blog":"Blog","nav.contact":"Contact",
     "hero.pill":"Coaching Italy → Switzerland","hero.first":"Valerio","hero.last":"Santoni",
-    "hero.lede":"I moved to Switzerland for work. I help other Italians do the same, without wasting thousands of francs on mistakes I already made.",
+    "hero.lede":"I'm Italian and I moved to Switzerland for work. Here you'll find real numbers and practical help if you want to do the same.",
     "hero.cta1":"See how I help","hero.cta2":"CV","hero.cta3":"Free guide",
     "cv.pill":"Based in Geneva, Switzerland",
     "cv.cta1":"View Experience","cv.cta2":"Download PDF","cv.cta3":"Compact CV",
@@ -270,8 +272,8 @@ const T = {
     "form.name":"Name","form.name.ph":"Your name",
     "form.email":"Email","form.email.ph":"your@email.com",
     "form.message":"Message","form.msg.ph":"What would you like to discuss?",
-    "form.privacy":"By sending this form you accept the <a href=\"/privacy\">privacy notice</a>: I use your name, email and message only to reply.","form.send":"Send Message →","form.sent":"✓ Message sent! I'll get back to you soon.","form.fail":"The form isn't responding right now, but your message isn't lost:","form.fail.link":"send it by email →","form.sending":"Sending…","form.error":"Something went wrong. Retry or email ciao@valerioswiss.com",
-    "footer.copy":"© 2026 Valerio Santoni · Built with passion in Switzerland 🇨🇭",
+    "form.privacy":"By sending this form you accept the <a href=\"/privacy\">privacy notice</a>: I use your name, email and message only to reply.","form.send":"Send Message →","form.mail":"Your email app opens with the message ready: press send. If it doesn't open,","form.mail.link":"write to me from here →","form.error":"Something went wrong. Retry or email ciao@valerioswiss.com",
+    "footer.copy":"© 2027 Valerio Santoni · Built with passion in Switzerland 🇨🇭",
     "footer.disclaimer":"The views expressed on this website are my own and do not represent those of my employer. Coaching services and content are provided in a personal capacity and are not affiliated with, sponsored or endorsed by any employer.",
     "floating.cta":"Free guide",
     "footer.cv":"CV →"
@@ -284,7 +286,7 @@ const T = {
     "menu.guide":"Scarica la guida gratuita","menu.note":"Lavoro e vita in Svizzera, con dati veri",
     "cnav.home":"Home",
     "chero.toolnew":"Gratis",
-    "chero.tool":"Quanto ti resta in busta paga? Il calcolatore del netto con l'imposta alla fonte 2026 di tutti i Cantoni",
+    "chero.tool":"Quanto ti resta in busta paga? Il calcolatore del netto con l'imposta alla fonte 2027 di tutti i Cantoni",
     "services.rating":"dai clienti",
     "services.s1.tag":"Passo 1 · Parti da qui",
     "services.s2.tag":"Passo 2 · Il CV giusto",
@@ -297,13 +299,13 @@ const T = {
     "crev.src":"recensioni dei clienti (raccolte su Stan)",
     "ctools.label":"Strumenti gratuiti",
     "ctools.title":"Fai i conti <em>prima di partire</em>",
-    "ctools.desc":"Sei strumenti con i dati ufficiali 2026, divisi per momento. Funzionano nel browser, sono gratuiti e non chiedono nessun dato.",
+    "ctools.desc":"Sette strumenti con i dati ufficiali, divisi per momento. Funzionano nel browser, sono gratuiti e non chiedono nessun dato.",
     "ctools.t1.tag":"Stipendio",
     "ctools.t1.title":"Calcolatore dello stipendio netto",
     "ctools.t1.desc":"Da lordo a netto: contributi, 2° pilastro e imposta alla fonte con le tabelle ufficiali di tutti i 26 Cantoni. Con la tredicesima e il confronto tra Cantoni.",
     "ctools.t1.gross":"Lordo annuo",
     "ctools.t1.net":"Netto al mese · Zurigo",
-    "ctools.t1.note":"Esempio: single, 80.000 CHF, imposta alla fonte 7,46%",
+    "ctools.t1.note":"Esempio: single, 80.000 CHF, imposta alla fonte 7,15%",
     "ctools.t2.tag":"Cassa malati",
     "ctools.t2.title":"Quale franchigia conviene",
     "ctools.t2.desc":"Metti i premi della tua cassa: ti mostra il punto di pareggio. Cassa e franchigia più bassa si cambiano entro il 30 novembre per l'anno dopo.",
@@ -330,7 +332,7 @@ const T = {
     "ctools.open2":"Apri la checklist",
     "ctools.open3":"Vedi tutti gli strumenti",
     "ctools.t6.title":"Tutti gli strumenti",
-    "ctools.t6.desc":"Sei strumenti divisi per momento: ci sono anche il confronto tra due offerte, la franchigia della cassa malati e il simulatore di PAC.",
+    "ctools.t6.desc":"Sette strumenti divisi per momento: ci sono anche gli stipendi per mestiere, il confronto tra due offerte, la franchigia della cassa malati e il simulatore di PAC.",
     "ctools.t6.m1":"Cerchi lavoro",
     "ctools.t6.m2":"Hai un'offerta",
     "ctools.t6.m3":"Vivi in Svizzera",
@@ -381,17 +383,19 @@ const T = {
     "cblog.all":"Vai al blog",
     "cfaq.title":"Le domande <em>che mi fate sempre</em>",
     "cfaq.q1":"Serve il tedesco per lavorare in Svizzera?",
-    "cfaq.a1":"Dipende da città e settore. In molte multinazionali, nel tech e nella finanza internazionale di Zurigo e Ginevra l'inglese basta per entrare. Il tedesco (o il francese nella Svizzera romanda) però apre molte più porte, soprattutto nei ruoli a contatto con i clienti.",
+    "cfaq.a1":"Dipende da dove vai. A Ginevra e Losanna serve il francese, a Zurigo e Basilea il tedesco, in Ticino si lavora in italiano. In molte multinazionali, nel tech e nella finanza si entra anche con l'inglese, ma con la lingua del posto puoi rispondere a molti più annunci.",
     "cfaq.q2":"Quanto guadagna un neolaureato in Svizzera?",
-    "cfaq.a2":"Dipende molto da settore, città e ruolo. Come riferimento, il salario mediano in Svizzera è di 7.024 CHF lordi al mese a tempo pieno (UST, 2024), e chi inizia di solito parte più in basso. Per sapere quanto ti resta da un'offerta vera usa il <a href=\"/strumenti/calcolatore-stipendio-netto\">calcolatore gratuito del netto</a>: con 80.000 CHF lordi l'anno a Zurigo restano circa 5.507 CHF al mese.",
+    "cfaq.a2":"Dipende da mestiere e città. Per farti un'idea: metà di chi ha fino a 29 anni prende più di 5.544 CHF lordi al mese nella regione del Lemano, dove c'è Ginevra, e più di 5.750 a Zurigo (tutte le professioni, a tempo pieno, UST 2024). Cerca il tuo in <a href=\"/strumenti/stipendi-per-mestiere\">Stipendi per mestiere</a>, poi passa al netto con il <a href=\"/strumenti/calcolatore-stipendio-netto\">calcolatore gratuito</a>: con 80.000 CHF lordi l'anno, nel 2027, restano circa 5.276 CHF al mese a Ginevra e 5.528 a Zurigo.",
     "cfaq.q3":"Che permesso mi serve?",
-    "cfaq.a3":"Da cittadino UE puoi cercare lavoro in Svizzera. Con un contratto di almeno un anno ottieni il permesso B, per contratti più brevi il permesso L. Se vivi in Italia vicino al confine puoi lavorare da frontaliere con il permesso G. Una volta arrivato, hai 14 giorni per registrarti al Comune.",
-    "cfaq.q4":"Come funziona il coaching 1:1?",
-    "cfaq.a4":"Prenoti la call, rispondi a 2 domande e poi a un breve form, così arrivo già preparato sul tuo caso. In un'ora lavoriamo su profilo, CV, dove candidarti e stipendio target. Entro 24 ore ricevi un documento con il piano, e hai 7 giorni per farmi domande in DM.",
-    "cfaq.q5":"Il coaching mi garantisce un lavoro?",
-    "cfaq.a5":"No, e diffida di chi te lo promette. Ti do metodo, strategia e gli errori da evitare, ma le candidature restano nelle tue mani. Il mio lavoro è farti arrivare prima, con meno tentativi a vuoto.",
-    "cfaq.q6":"Quanto costa vivere a Zurigo?",
-    "cfaq.a6":"Per un single, tra 2.650 e 3.750 CHF al mese, affitto compreso. La voce più pesante è l'affitto (1.500-2.000 CHF), poi l'assicurazione sanitaria (350-500 CHF).",
+    "cfaq.a3":"Con il passaporto italiano non ti serve un visto. Un contratto di almeno un anno ti dà il permesso B, uno più breve il permesso L. Se resti a vivere in Italia e torni a casa almeno una volta a settimana, c'è il permesso G da frontaliere. Quando ti trasferisci, annunciati al Comune entro 14 giorni dall'arrivo e prima di iniziare a lavorare.",
+    "cfaq.q4":"Quanto costa vivere a Ginevra o a Zurigo?",
+    "cfaq.a4":"A Ginevra chi entra ora in un 3 locali, cucina compresa, paga in media 1.624 CHF al mese (OCSTAT, 2026). La cassa malati di un adulto costa in media 610,60 CHF (UFSP, 2027), l'abbonamento a tram e bus 70. Sono circa 2.300 CHF prima di spesa, bollette e tempo libero. A Zurigo, da solo, metti in conto tra 2.650 e 3.750 CHF in tutto, affitto compreso: è una stima mia.",
+    "cfaq.q5":"Guida, CV Pack, revisione o call: da dove parto?",
+    "cfaq.a5":"Se sei all'inizio, dalla <a href=\"/negozio/guida\">guida gratuita</a>. Se il CV vuoi scriverlo tu, nel <a href=\"/negozio/cv-pack\">CV Pack</a> (19 €) trovi il modello in Word, un esempio compilato e un mio feedback scritto. Se preferisci che lo riscriva io, c'è la <a href=\"/negozio/revisione-cv\">revisione</a> (39 €), con i file del CV Pack già compresi. La <a href=\"/negozio/call\">call</a> (69 €) serve quando vuoi parlare del tuo caso: un'offerta da valutare, una città da scegliere.",
+    "cfaq.q6":"Come funziona la call 1:1?",
+    "cfaq.a6":"Scegli giorno e ora, paghi, rispondi a 2 domande e compili un breve form, così arrivo preparato. Per un'ora, su Google Meet, lavoriamo su profilo, CV, dove candidarti e che stipendio chiedere. Entro 24 ore ti mando un documento con i prossimi passi e per 7 giorni puoi farmi domande in DM. Fino a 24 ore prima la sposti o la annulli gratis.",
+    "cfaq.q7":"Mi garantisci un lavoro?",
+    "cfaq.a7":"No, e diffida di chi te lo promette. Ti dico dove candidarti, cosa cambiare nel CV e come prepararti al colloquio. Le candidature le mandi tu, e a scegliere è l'azienda.",
 
     "nav.about":"Chi sono","nav.experience":"Esperienza","nav.highlights":"Highlights",
     "nav.education":"Formazione","nav.skills":"Competenze","nav.contact":"Contatti",
@@ -545,8 +549,8 @@ const T = {
     "form.name":"Nome","form.name.ph":"Il tuo nome",
     "form.email":"Email","form.email.ph":"tua@email.com",
     "form.message":"Messaggio","form.msg.ph":"Di cosa vorresti parlare?",
-    "form.privacy":"Usando il modulo accetti l'<a href=\"/privacy\">informativa privacy</a>: uso nome, email e messaggio solo per risponderti.","form.send":"Invia messaggio →","form.sent":"✓ Messaggio inviato! Ti rispondo presto.","form.fail":"Il modulo in questo momento non risponde, ma il messaggio non è perso:","form.fail.link":"mandalo via email →","form.sending":"Invio in corso…","form.error":"Qualcosa è andato storto. Riprova o scrivi a ciao@valerioswiss.com",
-    "footer.copy":"© 2026 Valerio Santoni · Realizzato con passione in Svizzera 🇨🇭",
+    "form.privacy":"Usando il modulo accetti l'<a href=\"/privacy\">informativa privacy</a>: uso nome, email e messaggio solo per risponderti.","form.send":"Invia messaggio →","form.mail":"Si apre la tua email con il messaggio già pronto: premi invia. Se non si apre,","form.mail.link":"scrivimi da qui →","form.error":"Qualcosa è andato storto. Riprova o scrivi a ciao@valerioswiss.com",
+    "footer.copy":"© 2027 Valerio Santoni · Realizzato con passione in Svizzera 🇨🇭",
     "footer.disclaimer":"Le opinioni espresse in questo sito sono personali e non rappresentano quelle del mio datore di lavoro. Le attività di coaching e i contenuti sono svolti a titolo personale e non sono affiliati, sponsorizzati o approvati da alcun datore di lavoro.",
     "floating.cta":"Guida gratuita",
     "footer.cv":"CV →"
@@ -557,20 +561,27 @@ const T = {
    i18n ENGINE
    ============================================= */
 /* =============================================
-   AUTO-DETECT LANGUAGE
-   Priority: 1) user's saved choice, 2) browser language,
-   3) timezone (covers IT users with EN browser),
-   4) fallback to 'en'.
+   AUTO-DETECT LANGUAGE (26/12/2026: italiano in Italia, inglese all'estero)
+   1) la lingua scelta a mano con EN/IT vince sempre
+   2) i motori di ricerca leggono la versione italiana, quella di partenza
+   3) telefono o computer in italiano: italiano, ovunque sia
+   4) fuso orario dell'Italia: italiano
+   5) tutti gli altri: inglese
+   Il luogo si capisce dal fuso orario del dispositivo: non si legge l'indirizzo IP e non parte nessun dato.
    ============================================= */
+const MOTORI = /(google|bing|apple|duckduck|yandex|seznam|petal|ads)-?bot|google-|crawl|spider|slurp/i;
+
 function detectInitialLang() {
-  // 1) Honor user's explicit previous choice
-  const stored = localStorage.getItem('lang');
-  if (stored === 'en' || stored === 'it') return stored;
+  try {
+    const stored = localStorage.getItem('lang');
+    const scelta = localStorage.getItem('langScelta');
+    if (scelta === 'si' && (stored === 'en' || stored === 'it')) return stored;
+    // prima del 26/12/2026 partiva tutto in italiano: un "en" salvato allora è una scelta fatta a mano
+    if (scelta === null && stored === 'en') return 'en';
+  } catch (e) {}
 
-  // 1b) La home coaching parte in italiano: il pubblico è italiano, ed è la versione che legge Google
-  if (document.documentElement.dataset.defaultLang === 'it') return 'it';
+  if (document.documentElement.dataset.defaultLang === 'it' && MOTORI.test(navigator.userAgent)) return 'it';
 
-  // 2) Browser language(s)
   try {
     const langs = (navigator.languages && navigator.languages.length
                     ? navigator.languages
@@ -579,13 +590,11 @@ function detectInitialLang() {
     if (langs.some(l => l.startsWith('it'))) return 'it';
   } catch (e) {}
 
-  // 3) Timezone fallback, IT users with non-IT browser (e.g. UI in EN, living in IT)
   try {
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
     if (/^Europe\/(Rome|Vatican|San_Marino)$/.test(tz)) return 'it';
   } catch (e) {}
 
-  // 4) Default: English
   return 'en';
 }
 
@@ -677,22 +686,9 @@ function langNotice(lang) {
   document.body.appendChild(box);
 }
 
-function setLang(lang) { applyLang(lang); }
-
-/* =============================================
-   THEME TOGGLE
-   ============================================= */
-let currentTheme = localStorage.getItem('theme') ||
-  (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-
-function applyTheme(theme) {
-  currentTheme = theme;
-  document.documentElement.setAttribute('data-theme', theme);
-  localStorage.setItem('theme', theme);
-}
-
-function toggleTheme() {
-  applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
+function setLang(lang) {
+  try { localStorage.setItem('langScelta', 'si'); } catch (e) {}
+  applyLang(lang);
 }
 
 /* =============================================
@@ -922,63 +918,19 @@ document.querySelectorAll('.hl-grid .fade-in, .cert-grid .fade-in, .lang-grid .f
     // Campo nascosto anti-spam: se è compilato è un bot, non si invia niente
     const honey = form.elements['_honey'];
     if (honey && honey.value) { form.reset(); return; }
-    const btn  = form.querySelector('button[type="submit"]');
     const L    = currentLang || 'it';
 
-    note.textContent = T[L]['form.sending'] || T.en['form.sending'];
-    note.style.color = '#6B7280';
-    if (btn) { btn.disabled = true; btn.style.opacity = '0.6'; }
-
-    const payload = {
-      name: form.elements['name'].value,
-      email: form.elements['email'].value,
-      message: form.elements['message'].value,
-      _subject: 'Nuovo messaggio dal sito · valerioswiss',
-      _template: 'table',
-      _captcha: 'false',
-      _honey: ''
-    };
-
-    // Se FormSubmit non risponde o non è attivo (3/11/2026: errore 522 e indirizzo ciao@ da attivare)
-    // il messaggio non si perde: la nota offre un'email già scritta, invece di mandare
-    // il visitatore su una pagina di errore.
-    function mailFallback() {
-      const body = payload.message + '\n\n— ' + payload.name + ' (' + payload.email + ')';
-      const href = 'mailto:ciao@valerioswiss.com?subject=' + encodeURIComponent('Messaggio dal sito') + '&body=' + encodeURIComponent(body);
-      note.textContent = (T[L]['form.fail'] || T.en['form.fail']) + ' ';
-      const a = document.createElement('a');
-      a.href = href;
-      a.textContent = T[L]['form.fail.link'] || T.en['form.fail.link'];
-      note.appendChild(a);
-      note.style.color = '';
-      if (btn) { btn.disabled = false; btn.style.opacity = '1'; }
-    }
-
-    // Se dopo 12 secondi non risponde si passa all'email (un 522 può durare mezzo minuto)
-    const timer = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-    if (timer) setTimeout(function() { timer.abort(); }, 12000);
-    fetch('https://formsubmit.co/ajax/ciao@valerioswiss.com', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify(payload),
-      signal: timer ? timer.signal : undefined
-    })
-    .then(function(r) { return r.json().catch(function() { return {}; }); })
-    .then(function(data) {
-      // Formsubmit returns {success:"true"} on success, or {success:"false", message:"..."} if not yet activated
-      if (!data || String(data.success) !== 'true') {
-        mailFallback();
-        return;
-      }
-      note.textContent = T[L]['form.sent'] || T.en['form.sent'];
-      note.style.color = '#1A6F4A';
-      form.reset();
-      if (btn) { btn.disabled = false; btn.style.opacity = '1'; }
-      setTimeout(function() { note.textContent = ''; }, 7000);
-    })
-    .catch(function() {
-      mailFallback();
-    });
+    // Il messaggio parte dalla posta di chi scrive (31/12/2026: FormSubmit non esiste più,
+    // e un indirizzo libero potrebbe comprarlo chiunque). Niente servizi esterni.
+    const testo = form.elements['message'].value + '\n\n— ' + form.elements['name'].value + ' (' + form.elements['email'].value + ')';
+    const href = 'mailto:ciao@valerioswiss.com?subject=' + encodeURIComponent('Messaggio dal sito') + '&body=' + encodeURIComponent(testo);
+    note.textContent = (T[L]['form.mail'] || T.en['form.mail']) + ' ';
+    const a = document.createElement('a');
+    a.href = href;
+    a.textContent = T[L]['form.mail.link'] || T.en['form.mail.link'];
+    note.appendChild(a);
+    note.style.color = '';
+    window.location.href = href;
   });
 })();
 
@@ -1060,7 +1012,7 @@ function openCert(src) {
 /* =============================================
    INIT
    ============================================= */
-applyTheme(currentTheme);
+try { if (localStorage.getItem('langScelta') !== 'si') localStorage.setItem('langScelta', 'no'); } catch (e) {}
 applyLang(currentLang);
 
 /* =============================================
@@ -1267,7 +1219,7 @@ applyLang(currentLang);
   const ans = {};
   const GUIDA = '/negozio/guida'; // guida gratuita sul sito (MailerLite) dal lancio della guida
   const ITEMS = {
-    netto: ['cash', 'strumenti/calcolatore-stipendio-netto', ['Calcola il tuo netto', 'Work out your net pay'], ['Dal lordo al netto con l\'imposta alla fonte 2026 di tutti i Cantoni.', 'Gross to net with the 2026 withholding tax of every canton.']],
+    netto: ['cash', 'strumenti/calcolatore-stipendio-netto', ['Calcola il tuo netto', 'Work out your net pay'], ['Dal lordo al netto con l\'imposta alla fonte 2027 di tutti i Cantoni.', 'Gross to net with the 2027 withholding tax of every canton.']],
     franchigia: ['health', 'strumenti/calcolatore-franchigia', ['Scegli la franchigia giusta', 'Pick the right deductible'], ['Quanto ti costa davvero la cassa malati in un anno.', 'What health insurance really costs you in a year.']],
     checklist: ['list', 'strumenti/checklist-trasferimento-svizzera', ['Checklist del trasferimento', 'Moving checklist'], ['16 passi con scadenze e fonti ufficiali.', '16 steps with deadlines and official sources.']],
     permessi: ['badge', 'blog/permessi-lavoro-svizzera-italiani', ['Quale permesso ti serve', 'Which permit you need'], ['B, C, L e G spiegati, con le fonti.', 'B, C, L and G explained, with sources.']],

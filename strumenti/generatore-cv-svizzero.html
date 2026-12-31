@@ -2,9 +2,10 @@
 <html lang="it" data-default-lang="it" data-theme="light" data-title-en="Swiss CV prompt generator for ChatGPT, Claude and Gemini | Valerio Santoni">
 <head>
   <meta charset="UTF-8"/>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://assets.mailerlite.com https://cloudflareinsights.com https://formsubmit.co; form-action 'self' https://formsubmit.co; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://assets.mailerlite.com https://cloudflareinsights.com; form-action 'self' mailto:; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'"/>
   <script>/* lingua prima del primo disegno: niente lampo di italiano per chi ha scelto EN */try{var l=localStorage.getItem("lang");document.documentElement.dataset.lang=l==="en"?"en":"it";if(l==="en")document.documentElement.lang="en"}catch(e){}</script>
   <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <script src="../tema.js?v=1"></script>
 
   <title>Generatore di prompt per il CV svizzero, gratis</title>
   <meta name="description" content="Incolla l'annuncio, scegli ruolo e settore: ottieni i prompt per trasformare il CV italiano in un CV svizzero e scrivere la lettera. Gratis, nel tuo browser."/>
@@ -59,7 +60,7 @@
   <link rel="preload" href="/assets/fonts/Inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="preload" href="/assets/fonts/PlayfairDisplay-italic-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/assets/fonts/fonts.css"/>
-  <link rel="stylesheet" href="../style.css?v=41"/>
+  <link rel="stylesheet" href="../style.css?v=42"/>
   <link rel="stylesheet" href="/rosso.css?v=1"/>
 
   <style>
@@ -108,10 +109,10 @@
     .cta-box h3{color:#fff;font-size:21px;margin:0 0 10px}
     .cta-box p{color:rgba(255,255,255,.92);margin:0 0 18px;line-height:1.55}
     .cta-box a{display:inline-block;background:#fff;color:var(--red);padding:11px 24px;border-radius:999px;font-weight:600;
+      text-decoration:none;margin-right:10px;margin-bottom:8px}
     .cta-box.near{padding:20px 24px;margin:0 0 22px}
     .cta-box.near h3{font-size:17px;margin:0 0 6px}
     .cta-box.near p{margin:0 0 12px}
-      text-decoration:none;margin-right:10px;margin-bottom:8px}
     .foot-note{font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:18px;margin-top:36px;line-height:1.6}
     @media(max-width:700px){.grid2{grid-template-columns:1fr}}
   </style>
@@ -308,8 +309,8 @@
 Profile: ${exp}. CV language: ${lingua}.
 
 Rules:
-- Maximum 2 pages. Structure: header, professional profile, experience, education, languages with CEFR level, technical skills.
-- Header with city, nationality, residence permit if I mention it, phone, email. No tax code, marital status or date of birth.
+- Two pages early in a career, three at most. Structure: header, professional profile, experience, education, languages with CEFR level, technical skills.
+- Header with name, city, phone, email, date of birth, nationality and residence permit if I mention it. No tax code or marital status.
 - Professional profile in 3 lines: who I am, what I can do, what I am looking for. No motivational phrases.
 - Experience: 3-4 bullets per role, each with action, context and a measurable result. Past tense, real numbers.
 - Do not make anything up: if a piece of information is missing, write [TO COMPLETE] instead of estimating it.
@@ -363,8 +364,8 @@ MY CV:
 Profilo: ${exp}. Lingua del CV: ${lingua}.
 
 Regole:
-- Massimo 2 pagine. Struttura: header, profilo professionale, esperienza, formazione, lingue con livello CEFR, competenze tecniche.
-- Header con città, nazionalità, permesso di soggiorno se lo indico, telefono, email. Niente codice fiscale, stato civile o data di nascita.
+- Due pagine a inizio carriera, tre al massimo. Struttura: header, profilo professionale, esperienza, formazione, lingue con livello CEFR, competenze tecniche.
+- Header con nome, città, telefono, email, data di nascita, nazionalità e permesso di soggiorno se lo indico. Niente codice fiscale o stato civile.
 - Profilo professionale in 3 righe: chi sono, cosa so fare, cosa cerco. Niente frasi motivazionali.
 - Esperienza: 3-4 bullet per ruolo, ognuno con azione, contesto e risultato misurabile. Verbi al passato, numeri veri.
 - Non inventare nulla: se un dato non c'è, scrivi [DA COMPLETARE] invece di stimarlo.
@@ -449,7 +450,7 @@ IL MIO CV:
   });
 })();
 </script>
-<script src="../script.js?v=59"></script>
+<script src="../script.js?v=62"></script>
 <!-- Statistiche senza cookie (Cloudflare Web Analytics, dal 26/10/2026; vedi /privacy) -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "af2e90f55a5d426983c303538f4f463f"}'></script>
 </body>
