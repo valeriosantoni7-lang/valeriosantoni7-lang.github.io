@@ -1391,3 +1391,18 @@ applyLang(currentLang);
   }
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
 })();
+
+/* Il regalo a chi sta per uscire (31/12/2026): si carica solo dopo 8 secondi e solo dove serve. Tutto il resto è in regalo.js */
+(function () {
+  var p = location.pathname.replace(/\/$/, ''), prova = /[?&]regalo=/.test(location.search);
+  try {
+    if (/^\/negozio\/grazie/.test(p)) { localStorage.setItem('regaloFino', String(Date.now() + 3650 * 864e5)); return; }
+    if (!prova && Number(localStorage.getItem('regaloFino')) > Date.now()) return;
+  } catch (e) { return; }
+  if (!prova && /^\/(cv|cv-compatto|privacy|note-legali|come-si-finanzia)$|^\/negozio\/(guida|recesso|prima)/.test(p)) return;
+  setTimeout(function () {
+    var s = document.createElement('script');
+    s.src = '/regalo.js?v=1';
+    document.head.appendChild(s);
+  }, prova ? 0 : 8000);
+})();
