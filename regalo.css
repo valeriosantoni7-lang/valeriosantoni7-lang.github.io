@@ -1,0 +1,22 @@
+/* Il regalo a chi sta per uscire: un foglio di carta in basso, anche col tema scuro. Vedi regalo.js */
+.regalo{position:fixed;right:24px;bottom:24px;z-index:1200;width:min(420px,calc(100vw - 24px));max-height:calc(100dvh - 48px);overflow:auto;background:#fffdf9;color:#26221f;border-radius:6px;padding:26px 26px 20px;box-shadow:0 1px 0 #e6ddd0,0 24px 60px rgba(40,20,10,.34);font:400 15px/1.5 var(--font);opacity:0;transform:translateY(28px);transition:opacity .14s ease-out,transform .14s ease-out}
+.regalo.su{opacity:1;transform:none;transition:opacity .26s cubic-bezier(.23,1,.32,1),transform .26s cubic-bezier(.23,1,.32,1)}
+.regalo-guida{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px 18px;align-items:center}.regalo-guida form{grid-column:1/-1}
+.regalo h2{font-family:var(--serif);font-weight:700;font-size:25px;line-height:1.14;margin:0 30px 8px 0;color:#121110;letter-spacing:0;text-wrap:balance}.regalo h2 em{color:#C81E28;font-style:italic}
+.regalo p{margin:0;color:#4a423c}.regalo a{color:#A3161F;text-decoration:underline}
+.rg-foto{display:block;width:96px;height:128px;border-radius:3px;transform:rotate(-3deg);box-shadow:0 8px 20px rgba(60,30,15,.28)}
+.regalo .rg-prima{color:#6e645c;font-size:14px}.rg-prima s{text-decoration-color:#C81E28;text-decoration-thickness:1.5px}
+.regalo .rg-dopo{color:#121110;font-weight:700;margin:4px 0 14px}
+.rg-lab{display:block;font-size:13.5px;font-weight:700;color:#26221f;margin-bottom:6px}
+.regalo input,.regalo textarea{width:100%;min-width:0;font:400 16px/1.4 var(--font);color:#121110;background:#fff;border:1px solid #8f8379;border-radius:10px;padding:12px 13px;resize:none}
+.regalo input::placeholder,.regalo textarea::placeholder{color:#6e645c;opacity:1}
+.regalo :is(input,textarea,button,a):focus-visible{outline:2px solid #C81E28;outline-offset:2px}
+.rg-riga{display:flex;gap:8px}
+.regalo form button{flex:none;font:700 16px/1.2 var(--font);color:#fff;background:#C81E28;border:0;border-radius:999px;padding:13px 20px;cursor:pointer;transition:transform .15s ease-out,background-color .15s}
+.regalo form textarea+button{width:100%;margin-top:8px}.regalo form button:active{transform:scale(.97)}.regalo form button[disabled]{opacity:.6;cursor:default}
+@media(hover:hover) and (pointer:fine){.regalo form button:hover{background:#A3161F}.rg-x:hover{background:#efe6da}}
+.regalo .rg-msg{margin-top:10px;font-weight:600;color:#121110}.regalo .rg-pic{margin-top:10px;font-size:12.5px;line-height:1.45;color:#5d5048}
+.rg-x{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;border-radius:50%;background:none;color:#26221f;font-size:24px;line-height:1;cursor:pointer}
+@media(max-width:620px){.regalo{right:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:20px 18px 16px;max-height:62dvh}.regalo h2{font-size:22px}.regalo-guida{grid-template-columns:72px minmax(0,1fr);gap:12px 14px}.rg-foto{width:72px;height:96px}.regalo .rg-dopo{margin-bottom:10px}}
+@media(prefers-reduced-motion:reduce){.regalo,.regalo.su{transform:none;transition:opacity .2s}.regalo form button{transition:none}}
+@media print{.regalo{display:none}}
