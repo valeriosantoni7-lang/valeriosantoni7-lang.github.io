@@ -688,22 +688,6 @@ function setLang(lang) {
 }
 
 /* =============================================
-   THEME TOGGLE
-   ============================================= */
-let currentTheme = localStorage.getItem('theme') ||
-  (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-
-function applyTheme(theme) {
-  currentTheme = theme;
-  document.documentElement.setAttribute('data-theme', theme);
-  localStorage.setItem('theme', theme);
-}
-
-function toggleTheme() {
-  applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
-}
-
-/* =============================================
    NAVBAR
    ============================================= */
 const navbar    = document.getElementById('navbar');
@@ -1068,7 +1052,6 @@ function openCert(src) {
 /* =============================================
    INIT
    ============================================= */
-applyTheme(currentTheme);
 try { if (localStorage.getItem('langScelta') !== 'si') localStorage.setItem('langScelta', 'no'); } catch (e) {}
 applyLang(currentLang);
 
