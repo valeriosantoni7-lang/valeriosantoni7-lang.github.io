@@ -272,7 +272,7 @@ const T = {
     "form.name":"Name","form.name.ph":"Your name",
     "form.email":"Email","form.email.ph":"your@email.com",
     "form.message":"Message","form.msg.ph":"What would you like to discuss?",
-    "form.privacy":"By sending this form you accept the <a href=\"/privacy\">privacy notice</a>: I use your name, email and message only to reply.","form.send":"Send Message →","form.sent":"✓ Message sent! I'll get back to you soon.","form.fail":"The form isn't responding right now, but your message isn't lost:","form.fail.link":"send it by email →","form.sending":"Sending…","form.error":"Something went wrong. Retry or email ciao@valerioswiss.com",
+    "form.privacy":"By sending this form you accept the <a href=\"/privacy\">privacy notice</a>: I use your name, email and message only to reply.","form.send":"Send Message →","form.mail":"Your email app opens with the message ready: press send. If it doesn't open,","form.mail.link":"write to me from here →","form.error":"Something went wrong. Retry or email ciao@valerioswiss.com",
     "footer.copy":"© 2027 Valerio Santoni · Built with passion in Switzerland 🇨🇭",
     "footer.disclaimer":"The views expressed on this website are my own and do not represent those of my employer. Coaching services and content are provided in a personal capacity and are not affiliated with, sponsored or endorsed by any employer.",
     "floating.cta":"Free guide",
@@ -549,7 +549,7 @@ const T = {
     "form.name":"Nome","form.name.ph":"Il tuo nome",
     "form.email":"Email","form.email.ph":"tua@email.com",
     "form.message":"Messaggio","form.msg.ph":"Di cosa vorresti parlare?",
-    "form.privacy":"Usando il modulo accetti l'<a href=\"/privacy\">informativa privacy</a>: uso nome, email e messaggio solo per risponderti.","form.send":"Invia messaggio →","form.sent":"✓ Messaggio inviato! Ti rispondo presto.","form.fail":"Il modulo in questo momento non risponde, ma il messaggio non è perso:","form.fail.link":"mandalo via email →","form.sending":"Invio in corso…","form.error":"Qualcosa è andato storto. Riprova o scrivi a ciao@valerioswiss.com",
+    "form.privacy":"Usando il modulo accetti l'<a href=\"/privacy\">informativa privacy</a>: uso nome, email e messaggio solo per risponderti.","form.send":"Invia messaggio →","form.mail":"Si apre la tua email con il messaggio già pronto: premi invia. Se non si apre,","form.mail.link":"scrivimi da qui →","form.error":"Qualcosa è andato storto. Riprova o scrivi a ciao@valerioswiss.com",
     "footer.copy":"© 2027 Valerio Santoni · Realizzato con passione in Svizzera 🇨🇭",
     "footer.disclaimer":"Le opinioni espresse in questo sito sono personali e non rappresentano quelle del mio datore di lavoro. Le attività di coaching e i contenuti sono svolti a titolo personale e non sono affiliati, sponsorizzati o approvati da alcun datore di lavoro.",
     "floating.cta":"Guida gratuita",
@@ -918,63 +918,19 @@ document.querySelectorAll('.hl-grid .fade-in, .cert-grid .fade-in, .lang-grid .f
     // Campo nascosto anti-spam: se è compilato è un bot, non si invia niente
     const honey = form.elements['_honey'];
     if (honey && honey.value) { form.reset(); return; }
-    const btn  = form.querySelector('button[type="submit"]');
     const L    = currentLang || 'it';
 
-    note.textContent = T[L]['form.sending'] || T.en['form.sending'];
-    note.style.color = '#6B7280';
-    if (btn) { btn.disabled = true; btn.style.opacity = '0.6'; }
-
-    const payload = {
-      name: form.elements['name'].value,
-      email: form.elements['email'].value,
-      message: form.elements['message'].value,
-      _subject: 'Nuovo messaggio dal sito · valerioswiss',
-      _template: 'table',
-      _captcha: 'false',
-      _honey: ''
-    };
-
-    // Se FormSubmit non risponde o non è attivo (3/11/2026: errore 522 e indirizzo ciao@ da attivare)
-    // il messaggio non si perde: la nota offre un'email già scritta, invece di mandare
-    // il visitatore su una pagina di errore.
-    function mailFallback() {
-      const body = payload.message + '\n\n— ' + payload.name + ' (' + payload.email + ')';
-      const href = 'mailto:ciao@valerioswiss.com?subject=' + encodeURIComponent('Messaggio dal sito') + '&body=' + encodeURIComponent(body);
-      note.textContent = (T[L]['form.fail'] || T.en['form.fail']) + ' ';
-      const a = document.createElement('a');
-      a.href = href;
-      a.textContent = T[L]['form.fail.link'] || T.en['form.fail.link'];
-      note.appendChild(a);
-      note.style.color = '';
-      if (btn) { btn.disabled = false; btn.style.opacity = '1'; }
-    }
-
-    // Se dopo 12 secondi non risponde si passa all'email (un 522 può durare mezzo minuto)
-    const timer = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-    if (timer) setTimeout(function() { timer.abort(); }, 12000);
-    fetch('https://formsubmit.co/ajax/ciao@valerioswiss.com', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify(payload),
-      signal: timer ? timer.signal : undefined
-    })
-    .then(function(r) { return r.json().catch(function() { return {}; }); })
-    .then(function(data) {
-      // Formsubmit returns {success:"true"} on success, or {success:"false", message:"..."} if not yet activated
-      if (!data || String(data.success) !== 'true') {
-        mailFallback();
-        return;
-      }
-      note.textContent = T[L]['form.sent'] || T.en['form.sent'];
-      note.style.color = '#1A6F4A';
-      form.reset();
-      if (btn) { btn.disabled = false; btn.style.opacity = '1'; }
-      setTimeout(function() { note.textContent = ''; }, 7000);
-    })
-    .catch(function() {
-      mailFallback();
-    });
+    // Il messaggio parte dalla posta di chi scrive (31/12/2026: FormSubmit non esiste più,
+    // e un indirizzo libero potrebbe comprarlo chiunque). Niente servizi esterni.
+    const testo = form.elements['message'].value + '\n\n— ' + form.elements['name'].value + ' (' + form.elements['email'].value + ')';
+    const href = 'mailto:ciao@valerioswiss.com?subject=' + encodeURIComponent('Messaggio dal sito') + '&body=' + encodeURIComponent(testo);
+    note.textContent = (T[L]['form.mail'] || T.en['form.mail']) + ' ';
+    const a = document.createElement('a');
+    a.href = href;
+    a.textContent = T[L]['form.mail.link'] || T.en['form.mail.link'];
+    note.appendChild(a);
+    note.style.color = '';
+    window.location.href = href;
   });
 })();
 
