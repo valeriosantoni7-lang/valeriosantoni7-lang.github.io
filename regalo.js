@@ -9,9 +9,9 @@
   if (!prova && robots && /noindex/.test(robots.content)) return;
 
   var path = location.pathname, en = document.documentElement.lang === 'en';
-  // Chi guarda il CV o i servizi: una riga riscritta. Tutti gli altri: la guida (che è in italiano, quindi in inglese sempre la riga).
+  // Chi guarda il CV o i servizi: una riga riscritta. Tutti gli altri: la guida, nella lingua del sito.
   var suCV = /^\/negozio\/(cv-pack|revisione-cv|esempio-revisione|call)|curriculum|colloquio|lettera|generatore-prompt-cv|^\/prompt\//.test(path);
-  function quale() { en = document.documentElement.lang === 'en'; return prova || (en || suCV ? 'riga' : 'guida'); }
+  function quale() { en = document.documentElement.lang === 'en'; return prova || (suCV ? 'riga' : 'guida'); }
 
   var T = {
     it: {
@@ -30,7 +30,7 @@
     },
     en: {
       chiudi: 'Close', no: 'No, thanks',
-      gTit: 'Take <em>the guide</em> with you', gTxt: '16 pages: permits, where to look, CV, salaries and 2027 net pay. Free, by email, in Italian.',
+      gTit: 'Take <em>the guide</em> with you', gTxt: '16 pages: permits, where to look, CV, salaries and 2027 net pay. Free, by email.',
       gLab: 'Your email', gPh: 'name@email.com', gBtn: 'Send it to me',
       gPic: 'Then a few emails with free tools and at most one newsletter a month. Unsubscribe with one click. You confirm you are at least 16. <a href="/privacy">Privacy</a>.',
       gErr: 'Check your email address and try again, or write to me at <a href="mailto:ciao@valerioswiss.com?subject=Free%20guide">ciao@valerioswiss.com</a>.',
@@ -43,7 +43,7 @@
       ogg: 'One line of my CV', corpo: 'Hi Valerio,\n\nthis is the line:\n\n', coda: '\n\nThe role I am aiming for:\n'
     }
   };
-  var ML = 'https://assets.mailerlite.com/jsonp/2683285/forms/200487535580809020/subscribe'; // lo stesso modulo di /negozio/guida
+  var ML = { it: 'https://assets.mailerlite.com/jsonp/2683285/forms/200487535580809020/subscribe', en: 'MODULO-INGLESE-DA-CREARE' }; // gli stessi moduli di /negozio/guida
   var box = null, visto = false, tornaA = null;
 
   function segna(giorni) { try { localStorage.setItem('regaloFino', String(Date.now() + giorni * 864e5)); } catch (e) {} }
@@ -86,7 +86,7 @@
     var d = new FormData();
     d.append('fields[email]', c.value.trim()); d.append('ml-submit', '1'); d.append('anticsrf', 'true');
     btn.disabled = true;
-    fetch(ML, { method: 'POST', body: d }).then(function (r) { return r.json(); }).then(function (j) {
+    fetch(ML[en ? 'en' : 'it'], { method: 'POST', body: d }).then(function (r) { return r.json(); }).then(function (j) {
       if (!j || !j.success) throw new Error('ml');
       segna(3650);
       location.href = '/negozio/grazie-guida?da=regalo';

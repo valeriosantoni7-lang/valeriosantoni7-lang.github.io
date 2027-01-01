@@ -6,7 +6,7 @@ const T = {
     "legal.privacy":"Privacy","legal.terms":"Legal notice and terms","legal.withdraw":"Withdraw from a contract","legal.funding":"How this site is funded",
     "a11y.skip":"Skip to content",
     "chero.f1":"Countries lived in","chero.f2":"First job in Switzerland","chero.f3":"Languages","chero.bio":"Italian in Geneva · background in banking, data and AI · double degree between Italy and France",
-    "chero.leap":"I made the move","chero.where":"Italian in Geneva · work and career in Switzerland","chero.gt":"Free guide","chero.gs":"16 pages · PDF (in Italian)",
+    "chero.leap":"I made the move","chero.where":"Italian in Geneva · work and career in Switzerland","chero.gt":"Free guide","chero.gs":"16 pages · PDF, in English or Italian",
     "menu.guide":"Get the free guide","menu.note":"Work and life in Switzerland, with real data",
     "cnav.home":"Home",
     "chero.toolnew":"Free",
@@ -115,7 +115,7 @@ const T = {
     "cfaq.q4":"How much does it cost to live in Geneva or Zurich?",
     "cfaq.a4":"In Geneva, people moving into a 3-room flat now (the kitchen counts as a room) pay CHF 1,624 a month on average (OCSTAT, 2026). Health insurance for an adult costs CHF 610.60 on average (FOPH, 2027) and the tram and bus pass 70. That is about CHF 2,300 before food, bills and free time. In Zurich, on your own, plan for CHF 2,650 to 3,750 in total, rent included: that one is my own estimate.",
     "cfaq.q5":"Guide, CV Pack, review or call: where do I start?",
-    "cfaq.a5":"If you are just starting, with the <a href=\"/negozio/guida\">free guide</a>. If you want to write the CV yourself, the <a href=\"/negozio/cv-pack\">CV Pack</a> (€19) has the Word template, a filled-in example and my written feedback. If you'd rather have me rewrite it, there is the <a href=\"/negozio/revisione-cv\">CV review</a> (€39), with the CV Pack files included. The guide and the files are in Italian. The <a href=\"/negozio/call\">call</a> (€69) is for talking about your own case: an offer to weigh up, a city to choose.",
+    "cfaq.a5":"If you are just starting, with the <a href=\"/negozio/guida\">free guide</a>. If you want to write the CV yourself, the <a href=\"/negozio/cv-pack\">CV Pack</a> (€19) has the Word template, a filled-in example and my written feedback. If you'd rather have me rewrite it, there is the <a href=\"/negozio/revisione-cv\">CV review</a> (€39), with the CV Pack files included. The guide and the files come in English and Italian. The <a href=\"/negozio/call\">call</a> (€69) is for talking about your own case: an offer to weigh up, a city to choose.",
     "cfaq.q6":"How does the 1:1 call work?",
     "cfaq.a6":"You pick a day and time, pay, answer 2 questions and fill in a short form, so I arrive prepared. For one hour, on Google Meet, we work on your profile, your CV, where to apply and what salary to ask for. Within 24 hours I send you a document with the next steps, and for 7 days you can ask me questions via DM. Up to 24 hours before, you can move or cancel it for free.",
     "cfaq.q7":"Do you guarantee me a job?",
@@ -1327,7 +1327,7 @@ applyLang(currentLang);
    La pagina deve avere https://assets.mailerlite.com in connect-src della Content-Security-Policy:
    se manca, il link resta com'è. Stesso modulo, stessi testi e stessa pagina di arrivo di /negozio/guida. */
 (function () {
-  var ML = 'https://assets.mailerlite.com/jsonp/2683285/forms/200487535580809020/subscribe';
+  var ML = { it: 'https://assets.mailerlite.com/jsonp/2683285/forms/200487535580809020/subscribe', en: 'MODULO-INGLESE-DA-CREARE' };
   var MAIL = '<a href="mailto:ciao@valerioswiss.com?subject=Guida%20gratuita">ciao@valerioswiss.com</a>';
   var T = {
     it: { name: 'Nome', namePh: 'Il tuo nome', email: 'Email', emailPh: 'nome@email.com', hp: 'Lascia vuoto', btn: 'Mandami la guida',
@@ -1338,7 +1338,7 @@ applyLang(currentLang);
           err: 'Something went wrong. Check your email address and try again, or email me at ' + MAIL + ' and I will send it to you.' }
   };
   function build(link, i) {
-    var t = link.closest('.l-en, [lang="en"]') ? T.en : T.it;
+    var l = link.closest('.l-en, [lang="en"]') ? 'en' : 'it', t = T[l];
     var form = document.createElement('form');
     form.className = 'gf';
     form.noValidate = true;
@@ -1370,7 +1370,7 @@ applyLang(currentLang);
       data.append('ml-submit', '1');
       data.append('anticsrf', 'true');
       btn.disabled = true;
-      fetch(ML, { method: 'POST', body: data })
+      fetch(ML[l], { method: 'POST', body: data })
         .then(function (r) { return r.json(); })
         .then(function (j) {
           if (j && j.success) {
@@ -1402,7 +1402,7 @@ applyLang(currentLang);
   if (!prova && /^\/(cv|cv-compatto|privacy|note-legali|come-si-finanzia)$|^\/negozio\/(guida|recesso|prima)/.test(p)) return;
   setTimeout(function () {
     var s = document.createElement('script');
-    s.src = '/regalo.js?v=1';
+    s.src = '/regalo.js?v=2';
     document.head.appendChild(s);
   }, prova ? 0 : 8000);
 })();

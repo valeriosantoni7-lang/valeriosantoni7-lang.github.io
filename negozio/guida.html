@@ -27,7 +27,7 @@
   <link rel="preload" href="/assets/fonts/PlayfairDisplay-italic-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/assets/fonts/fonts.css"/>
   <link rel="stylesheet" href="../style.css?v=42"/>
-  <link rel="stylesheet" href="negozio.css?v=9"/>
+  <link rel="stylesheet" href="negozio.css?v=10"/>
   <link rel="stylesheet" href="/rosso.css?v=1"/>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "@id": "https://valerioswiss.com/negozio/guida#product", "name": "Guida gratuita · Cercare lavoro in Svizzera", "description": "16 pagine in PDF per cercare lavoro in Svizzera: città, settori e portali, CV svizzero, stipendi e i primi 30 giorni.", "image": "https://valerioswiss.com/assets/products/guida-1x1.png", "brand": {"@type": "Brand", "name": "@valerio.swiss"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://valerioswiss.com/negozio/guida"}}</script>
 </head>
@@ -83,18 +83,21 @@
     <div>
       <a href="/negozio/" class="pd-back" data-en="← Guide, CV Pack, CV review and 1:1 call">← Guida, CV Pack, revisione e call 1:1</a><br/>
       <h1 data-en-html="Looking for work in Switzerland: &lt;em&gt;where to start&lt;/em&gt;">Cercare lavoro in Svizzera: <em>da dove partire</em></h1>
-      <p class="pd-lead" data-en="The guide I wish I'd had when I started. 16 practical pages to get going from scratch without wasting months. It's in Italian.">La guida che avrei voluto avere quando ho iniziato. 16 pagine pratiche per partire da zero senza perdere mesi.</p>
+      <p class="pd-lead" data-en="The guide I wish I'd had when I started. 16 practical pages to get going from scratch without wasting months. In English or Italian.">La guida che avrei voluto avere quando ho iniziato. 16 pagine pratiche per partire da zero senza perdere mesi. In italiano o in inglese.</p>
 
       <div class="pd-box">
         <!-- Modulo di MailerLite (acceso dal 25/10/2026): gruppo Guida → automazione di benvenuto. -->
         <form class="pd-form" id="guide-form" novalidate
               data-ml-action="https://assets.mailerlite.com/jsonp/2683285/forms/200487535580809020/subscribe"
+              data-ml-it="https://assets.mailerlite.com/jsonp/2683285/forms/200487535580809020/subscribe"
+              data-ml-en="MODULO-INGLESE-DA-CREARE"
               data-attivo="si">
           <label for="g-name" data-en="First name">Nome</label>
           <input type="text" id="g-name" name="name" autocomplete="given-name" required placeholder="Il tuo nome" data-en-placeholder="Your first name"/>
           <label for="g-email" data-en="Email">Email</label>
           <input type="email" id="g-email" name="email" autocomplete="email" required placeholder="nome@email.com" data-en-placeholder="name@email.com"/>
           <div class="hp-field" aria-hidden="true"><label for="g-website">Lascia vuoto</label><input type="text" id="g-website" name="website" tabindex="-1" autocomplete="off"/></div>
+          <div data-lingua="guida"></div>
           <button type="submit" class="pd-btn" data-en="Send me the guide">Mandami la guida</button>
         </form>
         <p class="pd-small"><span class="l-it">Ricevi la guida via email, nei giorni dopo qualche email con strumenti gratuiti e consigli pratici, poi al massimo una newsletter al mese. Puoi cancellarti con un clic da ogni email. Niente spam, e il tuo indirizzo non viene ceduto a nessuno. Iscrivendoti confermi di avere almeno 16 anni. <a href="/privacy">Informativa privacy</a>.</span><span class="l-en" lang="en">You get the guide by email, a few emails with free tools and practical tips over the following days, then at most one newsletter a month. You can unsubscribe with one click from any email. No spam, and your address is never passed on. By signing up you confirm you are 16 or over. <a href="/privacy">Privacy notice</a>.</span></p>
@@ -159,7 +162,8 @@
 
 <p class="pd-note" data-en="Content and services offered in a personal capacity: general information, not legal, tax or financial advice. Opinions are my own and do not represent those of my employer.">Contenuti e servizi offerti a titolo personale: informazioni generali, non consulenza legale, fiscale o finanziaria. Le opinioni sono personali e non rappresentano quelle del mio datore di lavoro.</p>
 
-<script src="../script.js?v=62"></script>
+<script src="../script.js?v=63"></script>
+<script src="lingua.js?v=1"></script>
 <script>
 /* Iscrizione alla guida con MailerLite (passo 4.1).
    data-attivo="no": il modulo non invia nulla (spento).

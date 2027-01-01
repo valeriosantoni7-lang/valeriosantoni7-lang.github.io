@@ -25,7 +25,7 @@
   <link rel="preload" href="/assets/fonts/PlayfairDisplay-italic-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/assets/fonts/fonts.css"/>
   <link rel="stylesheet" href="../style.css?v=42"/>
-  <link rel="stylesheet" href="negozio.css?v=9"/>
+  <link rel="stylesheet" href="negozio.css?v=10"/>
   <link rel="stylesheet" href="/rosso.css?v=1"/>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "@id": "https://valerioswiss.com/negozio/revisione-cv#service", "name": "Revisione del CV in 48 ore", "description": "Revisione scritta del tuo CV in PDF entro 48 ore lavorative: diagnosi, titolo, profilo e le 3 esperienze principali riscritti, parole chiave per il ruolo.", "image": "https://valerioswiss.com/assets/products/revisione-1x1.png", "provider": {"@id": "https://valerioswiss.com/#person"}, "serviceType": "CV review", "offers": {"@type": "Offer", "price": "39", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://valerioswiss.com/negozio/revisione-cv"}}</script>
   <meta property="og:image" content="https://valerioswiss.com/assets/products/revisione-1x1.png"/>
@@ -82,11 +82,12 @@
     <div>
       <a href="/negozio/" class="pd-back" data-en="← Guide, CV Pack, CV review and 1:1 call">← Guida, CV Pack, revisione e call 1:1</a><br/>
       <h1 data-en-html="Your CV, &lt;em&gt;fixed by me&lt;/em&gt;">Il tuo CV, <em>sistemato da me</em></h1>
-      <p class="pd-lead" data-en="Send me your CV and within 48 working hours I'll send you back a written review, point by point, built for the Swiss market (or the country you choose). No call needed.">Mandami il tuo CV e entro 48 ore lavorative ti rimando una revisione scritta, punto per punto, pensata per il mercato svizzero (o per il Paese che scegli). Senza call.</p>
+      <p class="pd-lead" data-en="Send me your CV and within 48 working hours I'll send you back a written review, point by point, built for the Swiss market (or the country you choose). In English or Italian. No call needed.">Mandami il tuo CV e entro 48 ore lavorative ti rimando una revisione scritta, punto per punto, pensata per il mercato svizzero (o per il Paese che scegli). In italiano o in inglese. Senza call.</p>
 
       <div class="pd-box">
         <div class="price">39 € <small data-en="one-off payment">una tantum</small></div>
         <p class="pd-small" style="margin:6px 0 16px" data-en="Within 48 working hours of receiving your CV. If I'm late, you get a full refund. The CV Pack files are included.">Entro 48 ore lavorative da quando ho il tuo CV. Se arrivo in ritardo, ti rimborso per intero. I file del CV Pack sono compresi.</p>
+        <div data-lingua="stripe"></div>
         <!-- Link reale di Stripe (live, creato il 25/10/2026). -->
         <a class="pd-btn" id="buy-btn" data-stripe="live" href="https://buy.stripe.com/7sYfZjaVS3Pp4E47qm6J201" data-en="Get my CV reviewed · €39">Voglio la revisione · 39 €</a>
         <p class="pd-small" data-en="Secure payment with Stripe: card, Apple Pay, Google Pay or PayPal.">Pagamento sicuro con Stripe: carta, Apple Pay, Google Pay o PayPal.</p>
@@ -110,8 +111,8 @@
     <li class="l-en" lang="en"><b>The key parts rewritten</b>Headline, profile and your 3 most important experiences, rewritten by me.</li>
     <li class="l-it"><b>Le parole chiave che mancano</b>Quelle che servono per i filtri automatici (ATS) del ruolo a cui punti.</li>
     <li class="l-en" lang="en"><b>The missing keywords</b>The ones you need to get past the automatic filters (ATS) for the role you're targeting.</li>
-    <li class="l-it"><b>I file del CV Pack, compresi</b>Template del CV svizzero in Word, esempio compilato e guida di 20 pagine con 5 prompt AI: da soli costano 19 €.</li>
-    <li class="l-en" lang="en"><b>The CV Pack files, included</b>Swiss CV template in Word, a filled-in example and the 20-page guide with 5 AI prompts: €19 on their own. The files are in Italian.</li>
+    <li class="l-it"><b>I file del CV Pack, compresi</b>Template del CV svizzero in Word, esempio compilato e guida di 20 pagine con 5 prompt AI, in italiano e in inglese: da soli costano 19 €.</li>
+    <li class="l-en" lang="en"><b>The CV Pack files, included</b>Swiss CV template in Word, a filled-in example and the 20-page guide with 5 AI prompts: €19 on their own. In English and in Italian.</li>
     <li class="l-it"><b>Un giro di domande</b>Dopo la revisione, se hai dubbi rispondi all'email e ti chiarisco tutto.</li>
     <li class="l-en" lang="en"><b>One round of questions</b>After the review, if anything is unclear, reply to the email and I'll clear it up.</li>
   </ul>
@@ -165,7 +166,8 @@
 
 <p class="pd-note" data-en="Content and services offered in a personal capacity: general information, not legal, tax or financial advice. Opinions are my own and do not represent those of my employer.">Contenuti e servizi offerti a titolo personale: informazioni generali, non consulenza legale, fiscale o finanziaria. Le opinioni sono personali e non rappresentano quelle del mio datore di lavoro.</p>
 
-<script src="../script.js?v=62"></script>
+<script src="../script.js?v=63"></script>
+<script src="lingua.js?v=1"></script>
 <!-- Statistiche senza cookie (Cloudflare Web Analytics, dal 26/10/2026; vedi /privacy) -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "af2e90f55a5d426983c303538f4f463f"}'></script>
 </body>
