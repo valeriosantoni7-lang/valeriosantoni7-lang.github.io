@@ -105,6 +105,7 @@
   function occupato() {
     var a = document.activeElement;
     if (a && /^(INPUT|TEXTAREA|SELECT|IFRAME)$/.test(a.tagName)) return true;
+    if (document.querySelector('dialog[open]')) return true;
     if (document.body.classList.contains('menu-open') || document.getElementById('lang-notice')) return true;
     return Array.prototype.some.call(document.querySelectorAll('form.gf, .cal-embed, #cal-embed'), function (f) {
       var r = f.getBoundingClientRect(); return r.height > 0 && r.top < innerHeight && r.bottom > 0;

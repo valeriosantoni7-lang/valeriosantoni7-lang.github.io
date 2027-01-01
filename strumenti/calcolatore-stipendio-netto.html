@@ -113,6 +113,35 @@
     .result .big small{font-size:.42em;font-weight:600;opacity:.9}
     .result .det{font-size:16px;line-height:1.6;color:rgba(255,255,255,.94)}
     .result .det b{color:#fff}
+    .result .manda{display:inline-flex;align-items:center;gap:9px;margin-top:18px;background:#fff;color:#A3161F;border:0;font-family:var(--font);
+      font-size:15px;font-weight:700;padding:12px 22px;border-radius:999px;cursor:pointer;transition:transform .16s ease-out}
+    .result .manda:active{transform:scale(.97)}
+    .result .manda:focus-visible{outline:2px solid #fff;outline-offset:3px}
+    .result .manda svg{width:18px;height:18px;flex:none}
+    .result .manda[hidden]{display:none}
+
+    .cd{width:min(440px,calc(100vw - 24px));max-height:calc(100dvh - 24px);margin:auto;padding:22px;border:0;border-radius:20px;overflow:auto;overscroll-behavior:contain;
+      background:#FFFFFF;color:#141414;box-shadow:0 24px 70px rgba(18,17,16,.35);text-align:left}
+    .cd::backdrop{background:rgba(18,17,16,.62)}
+    .cd h2:focus{outline:none}
+    .cd h2{font-size:20px;font-weight:800;line-height:1.25;margin:0 44px 14px 0}
+    .cd-x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#3B3631;font-size:28px;line-height:1;cursor:pointer}
+    .cd-img{display:block;width:auto;max-width:100%;height:auto;max-height:46dvh;margin:0 auto 14px;border-radius:12px;box-shadow:0 2px 14px rgba(18,17,16,.16)}
+    .cd-nas{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;color:#3B3631;cursor:pointer;margin-bottom:16px}
+    .cd-nas input{width:20px;height:20px;accent-color:#C81E28;flex:none;margin:0}
+    .cd-azioni{display:flex;flex-direction:column;gap:9px}
+    .cd-azioni button,.cd-azioni a{display:block;box-sizing:border-box;width:100%;text-align:center;font-family:var(--font);font-size:15px;font-weight:600;line-height:1.3;
+      padding:12px 18px;border-radius:999px;cursor:pointer;text-decoration:none;background:#fff;color:#A3161F;border:1px solid #C81E28;transition:transform .16s ease-out}
+    .cd-azioni button:active,.cd-azioni a:active{transform:scale(.98)}
+    .cd-azioni .cd-manda,.cd-azioni .cd-primo{background:#C81E28;color:#fff}
+    .cd-azioni [hidden]{display:none}
+    .cd-msg{min-height:20px;margin:10px 0 0;font-size:14px;font-weight:600;text-align:center;overflow-wrap:anywhere}
+    .cd-pic{margin:4px 0 0;font-size:13px;color:#5F574F;text-align:center}
+    html[data-theme="dark"] .cd{background:#1E1B19;color:#F6F1EA}
+    html[data-theme="dark"] .cd-x,html[data-theme="dark"] .cd-nas{color:#DDD4C8}
+    html[data-theme="dark"] .cd-pic{color:#B7ADA0}
+    html[data-theme="dark"] .cd-azioni button:not(.cd-manda),html[data-theme="dark"] .cd-azioni a:not(.cd-primo){background:transparent;color:#F6F1EA;border-color:#8A7F74}
+    @media (prefers-reduced-motion:reduce){.result .manda,.cd-azioni button,.cd-azioni a{transition:none}}
 
     .bar{display:flex;height:22px;border-radius:999px;overflow:hidden;margin:6px 0 12px;background:var(--bg2)}
     .bar span{display:block;height:100%}
@@ -313,6 +342,7 @@
     <div class="lead" data-en="Net per month">Netto al mese</div>
     <div class="big" id="resBig">…</div>
     <div class="det" id="resDet">Carico le tabelle del Cantone…</div>
+    <button type="button" class="manda" id="manda" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3.5M7.5 8 12 3.5 16.5 8M5 13v6.5h14V13"/></svg><span data-en="Send it as an image">Mandalo come immagine</span></button>
   </div>
 
   <div class="l-it cta-box near">
@@ -427,6 +457,7 @@
   <p class="foot-note l-en" lang="en">An information-only estimate based on the data you enter and the official 2027 tables, not tax advice. This site is a personal project: the opinions are my own and do not represent those of my employer.</p>
 </main>
 
+<script src="/condividi.js?v=1" defer></script>
 <script>
 (function(){
   var $ = function(id){ return document.getElementById(id); };
@@ -571,7 +602,7 @@
   });
 
   // ---- risultato
-  var giro = 0;
+  var giro = 0, ultimo = null;  // ultimo = il calcolo mostrato, serve all'immagine da mandare (condividi.js)
   function aggiorna(){
     if (confrontoFatto) confronta();
     var x = leggi(), mio = ++giro;
@@ -580,10 +611,12 @@
       if (mio !== giro) return;
       notaChiesa(d);
       var r = calcola(d, x);
+      ultimo = r && x.lordo ? {r: r, x: x} : null; $("manda").hidden = !ultimo;
       if (!r || !x.lordo){ $("resBig").textContent = "—"; $("resDet").textContent = L("Inserisci lo stipendio lordo.", "Enter your gross salary."); return; }
       mostra(r, x);
     }).catch(function(){
       if (mio !== giro) return;
+      ultimo = null; $("manda").hidden = true;
       $("resBig").textContent = "—";
       $("resDet").innerHTML = '<span class="err">' + L("Non riesco a caricare le tabelle. Controlla la connessione e riprova.",
         "The tables could not be loaded. Check your connection and try again.") + '</span>';
@@ -649,6 +682,15 @@
     righe += '<tr class="tot"><td>' + L("Netto", "Net") + '</td><td>' + chf(m.netto) + '</td><td>' + chf(a.netto) + '</td></tr>';
     $("tab").querySelector("tbody").innerHTML = righe;
   }
+
+  // ---- il netto come immagine: solo quote e cifre già mostrate, disegnate sul dispositivo
+  $("manda").addEventListener("click", function(){
+    if (!ultimo || !window.Condividi) return;
+    var a = ultimo.r.anno, x = ultimo.x, scelto = function(id){ var s = $(id); return s.options[s.selectedIndex].textContent.trim(); };
+    Condividi.apri({cantone: nome(x.kt), lordo: a.lordo, netto: ultimo.r.mese.netto, tredicesima: x.n === 13, anno: ANNO,
+      profilo: scelto("sit") + (x.sit !== "A" && x.figli ? " · " + scelto("figli") : "") + " · " + scelto("eta"),
+      parti: {netto: a.netto / a.lordo, imposta: a.qst / a.lordo, contributi: (a.avs + a.ad + a.nbu + a.altre + a.lpp) / a.lordo}});
+  });
 
   // ---- confronto tra i Cantoni
   var confrontoFatto = false;
