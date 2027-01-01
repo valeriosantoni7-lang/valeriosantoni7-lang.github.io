@@ -1,6 +1,7 @@
 /* "Mandalo a chi ci sta pensando": una riga sotto il risultato degli strumenti, con WhatsApp e il link.
    Il link si apre sullo stesso conto. Le cifre stanno dopo il # dell'indirizzo: quella parte il browser non la manda
-   a nessun server, e qui si toglie subito dalla barra, prima che partano le statistiche. Niente viene salvato. */
+   a nessun server, e qui si toglie subito dalla barra, prima che partano le statistiche. Niente viene salvato.
+   Di partenza il link è senza cifre: ci vanno solo se chi manda mette la spunta. */
 (function () {
   'use strict';
   var pagina = (location.pathname.match(/\/strumenti\/([a-z-]+)/) || [])[1];
@@ -91,7 +92,7 @@
     var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
     box = document.createElement('div'); box.className = 'passa';
     box.innerHTML = '<p></p><div class="passa-az"><a href="https://wa.me/" target="_blank" rel="noopener noreferrer">' + FUMETTO + 'WhatsApp</a><button type="button">' + CATENA + '<span aria-live="polite"></span></button></div>' +
-      (T.campi ? '<label><input type="checkbox" checked/><span></span></label>' : '');
+      (T.campi ? '<label><input type="checkbox" autocomplete="off"/><span></span></label>' : '');
     riga = box.querySelector('p'); wa = box.querySelector('a'); copia = box.querySelector('button'); scritta = copia.querySelector('span');
     spunta = box.querySelector('input') || { checked: false }; nota = box.querySelector('label span');
     posto.insertAdjacentElement('afterend', box);
