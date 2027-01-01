@@ -1327,7 +1327,7 @@ applyLang(currentLang);
    La pagina deve avere https://assets.mailerlite.com in connect-src della Content-Security-Policy:
    se manca, il link resta com'è. Stesso modulo, stessi testi e stessa pagina di arrivo di /negozio/guida. */
 (function () {
-  var ML = { it: 'https://assets.mailerlite.com/jsonp/2683285/forms/200487535580809020/subscribe', en: 'MODULO-INGLESE-DA-CREARE' };
+  var ML = { it: 'https://assets.mailerlite.com/jsonp/2683285/forms/200487535580809020/subscribe', en: 'https://assets.mailerlite.com/jsonp/2683285/forms/208479576933795149/subscribe' };
   var MAIL = '<a href="mailto:ciao@valerioswiss.com?subject=Guida%20gratuita">ciao@valerioswiss.com</a>';
   var T = {
     it: { name: 'Nome', namePh: 'Il tuo nome', email: 'Email', emailPh: 'nome@email.com', hp: 'Lascia vuoto', btn: 'Mandami la guida',

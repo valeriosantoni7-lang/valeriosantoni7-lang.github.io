@@ -43,7 +43,7 @@
       ogg: 'One line of my CV', corpo: 'Hi Valerio,\n\nthis is the line:\n\n', coda: '\n\nThe role I am aiming for:\n'
     }
   };
-  var ML = { it: 'https://assets.mailerlite.com/jsonp/2683285/forms/200487535580809020/subscribe', en: 'MODULO-INGLESE-DA-CREARE' }; // gli stessi moduli di /negozio/guida
+  var ML = { it: 'https://assets.mailerlite.com/jsonp/2683285/forms/200487535580809020/subscribe', en: 'https://assets.mailerlite.com/jsonp/2683285/forms/208479576933795149/subscribe' }; // gli stessi moduli di /negozio/guida
   var box = null, visto = false, tornaA = null;
 
   function segna(giorni) { try { localStorage.setItem('regaloFino', String(Date.now() + giorni * 864e5)); } catch (e) {} }
